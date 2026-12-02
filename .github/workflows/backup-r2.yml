@@ -1,0 +1,52 @@
+# Second copy of the source and the latest zips in the Edge IT R2 bucket "edge-code-backups" (GitHub is the main copy).
+# Runs after every successful Build on main, when the backup setup changes, or by hand: Actions > Back up to R2 > Run workflow.
+name: Back up to R2
+
+on:
+  workflow_run:
+    workflows: [Build]
+    types: [completed]
+    branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/backup-r2.yml"
+      - "tools/backup-r2.mjs"
+      - "tools/backup.json"
+  workflow_dispatch:
+
+concurrency:
+  group: r2-backup
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Download the zips from the Build run
+        if: github.event_name == 'workflow_run'
+        uses: actions/download-artifact@v4
+        with:
+          name: edge-it-vault-zips
+          path: dist
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+      - name: Install Wrangler
+        run: npm install --no-save --no-audit --no-fund --ignore-scripts wrangler@4
+      - name: Back up source and zips
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          GITHUB_SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+          WRANGLER: node_modules/.bin/wrangler
+        run: node tools/backup-r2.mjs

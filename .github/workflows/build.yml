@@ -1,0 +1,36 @@
+# Builds the Chrome and Edge Manifest V3 zips and uploads them as an artifact.
+name: Build
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Install
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Build Chrome and Edge zips
+        run: node scripts/edge/package.mjs
+      - name: No upstream name in the extension text
+        run: |
+          if grep -rIi --include=messages.json -E '"(message|description)": ".*bitwarden' apps/browser/src/_locales; then
+            echo "Found the upstream name in a locale string"; exit 1
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: edge-it-vault-zips
+          path: dist/*.zip
+          if-no-files-found: error
