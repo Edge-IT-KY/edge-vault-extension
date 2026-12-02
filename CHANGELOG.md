@@ -9,6 +9,16 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.3.0 (2026-12-02)
+
+- New: client user guides in `docs/guides/` in the Edge IT letterhead style (navy header, white emblem, #436BE2 accent, Archivo + Instrument Sans, address and phone footer), as HTML pages plus printable US Letter PDFs in `docs/guides/pdf/`:
+  1. Install Edge IT Vault in Chrome or Edge
+  2. Sign in to Edge IT Vault (invitation, single sign-on, master password)
+  3. Move your saved passwords into Edge IT Vault (CSV export from Chrome/Edge, import, secure delete of the CSV)
+  4. Set up your emergency access backup (opt-in takeover access for vault-recovery@edgeitky.com)
+- New: `node scripts/edge/build-guides.mjs` regenerates the PDFs after a guide is edited.
+- No extension code changes.
+
 ## 0.2.0 (2026-12-02)
 
 - New: `deploy/` PowerShell scripts for Windows (see `deploy/README.md`). Logs go to `C:\temp`.

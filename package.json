@@ -1,6 +1,6 @@
 {
   "name": "edge-vault-extension",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Edge IT Vault browser extension (Chrome and Edge), a GPL-3.0 fork of the Bitwarden browser extension for use with Vaultwarden",
   "repository": {
     "type": "git",
