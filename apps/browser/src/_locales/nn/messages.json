@@ -1,20 +1,20 @@
 {
   "appName": {
-    "message": "Bitwarden"
+    "message": "Edge IT Vault"
   },
   "appLogoLabel": {
-    "message": "Bitwarden-kjennemerke"
+    "message": "Edge IT Vault-kjennemerke"
   },
   "extName": {
-    "message": "Bitwarden Password Manager",
+    "message": "Edge IT Vault",
     "description": "Extension name, MUST be less than 40 characters (Safari restriction)"
   },
   "extNameBeta": {
-    "message": "Bitwarden Password Manager Beta",
+    "message": "Edge IT Vault Beta",
     "description": "Extension name for the beta channel, MUST be less than 40 characters (Safari restriction)"
   },
   "extDesc": {
-    "message": "Er ein heime, på jobb eller på farten, so held Bitwarden trygt på alle passord, passlyklar og all ømtolug data",
+    "message": "Er ein heime, på jobb eller på farten, so held Edge IT Vault trygt på alle passord, passlyklar og all ømtolug data",
     "description": "Extension description, MUST be less than 112 characters (Safari restriction)"
   },
   "loginOrCreateNewAccount": {
@@ -27,7 +27,7 @@
     "message": "Opprett ein konto"
   },
   "newToBitwarden": {
-    "message": "Ny på Bitwarden?"
+    "message": "Ny på Edge IT Vault?"
   },
   "logInWithPasskey": {
     "message": "Logg inn med passnøkkel"
@@ -324,22 +324,22 @@
     "message": "Haldt fram til nett-app?"
   },
   "continueToWebAppDesc": {
-    "message": "Utforsk fleire funksjonar i Bitwarden-kontoen din i nettappen."
+    "message": "Utforsk fleire funksjonar i Edge IT Vault-kontoen din i nettappen."
   },
   "continueToHelpCenter": {
     "message": "Haldt fram til hjelpesenteret?"
   },
   "continueToHelpCenterDesc": {
-    "message": "Lær meir om korleis ein nyttar Bitwarden på hjelpesenteret."
+    "message": "Lær meir om korleis ein nyttar Edge IT Vault på hjelpesenteret."
   },
   "continueToBrowserExtensionStore": {
     "message": "Halde fram til nettlesarutvidingsbutikken?"
   },
   "continueToBrowserExtensionStoreDesc": {
-    "message": "Hjelp andre med å finne ut om Bitwarden passar for dei. Besøk utvidingsbutikken til nettlesaren din og gi ei vurdering no."
+    "message": "Hjelp andre med å finne ut om Edge IT Vault passar for dei. Besøk utvidingsbutikken til nettlesaren din og gi ei vurdering no."
   },
   "changeMasterPasswordOnWebConfirmation": {
-    "message": "Du kan endre hovudpassordet ditt i Bitwarden-nettappen."
+    "message": "Du kan endre hovudpassordet ditt i Edge IT Vault-nettappen."
   },
   "fingerprintPhrase": {
     "message": "Fingeravtrykksfrase",
@@ -356,43 +356,43 @@
     "message": "Logg ut"
   },
   "aboutBitwarden": {
-    "message": "Om Bitwarden"
+    "message": "Om Edge IT Vault"
   },
   "about": {
     "message": "Om"
   },
   "moreFromBitwarden": {
-    "message": "Meir frå Bitwarden"
+    "message": "Meir frå Edge IT Vault"
   },
   "continueToBitwardenDotCom": {
-    "message": "Haldt fram til bitwarden.com?"
+    "message": "Haldt fram til edgeitky.com?"
   },
   "bitwardenForBusiness": {
-    "message": "Bitwarden for verksemder"
+    "message": "Edge IT Vault for verksemder"
   },
   "bitwardenAuthenticator": {
-    "message": "Bitwarden Authenticator"
+    "message": "Edge IT Vault Authenticator"
   },
   "continueToAuthenticatorPageDesc": {
-    "message": "Bitwarden Authenticator lèt deg lagre autentiseringsnøklar og generere TOTP-kodar for tostegs stadfestingsflytar. Lær meir på bitwarden.com"
+    "message": "Edge IT Vault Authenticator lèt deg lagre autentiseringsnøklar og generere TOTP-kodar for tostegs stadfestingsflytar. Lær meir på edgeitky.com"
   },
   "bitwardenSecretsManager": {
-    "message": "Bitwarden Secrets Manager"
+    "message": "Edge IT Vault Secrets Manager"
   },
   "continueToSecretsManagerPageDesc": {
-    "message": "Lagre, handsam og del utviklarlynndomar trygt med Bitwarden Secrets Manager. Lær meir på bitwarden.com."
+    "message": "Lagre, handsam og del utviklarlynndomar trygt med Edge IT Vault Secrets Manager. Lær meir på edgeitky.com."
   },
   "passwordlessDotDev": {
     "message": "Passwordless.dev"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Skap smidige og trygge innloggingsopplevingar utan tradisjonelle passord med Passwordless.dev. Lær meir på bitwarden.com."
+    "message": "Skap smidige og trygge innloggingsopplevingar utan tradisjonelle passord med Passwordless.dev. Lær meir på edgeitky.com."
   },
   "freeBitwardenFamilies": {
-    "message": "Gratis Bitwarden Families"
+    "message": "Gratis Edge IT Vault Families"
   },
   "freeBitwardenFamiliesPageDesc": {
-    "message": "Du er kvalifisert for Gratis Bitwarden Families. Løys inn tilbodet i dag i nettappen."
+    "message": "Du er kvalifisert for Gratis Edge IT Vault Families. Løys inn tilbodet i dag i nettappen."
   },
   "version": {
     "message": "Versjon"
@@ -458,13 +458,13 @@
     "message": "Hjelp og tilbakemelding"
   },
   "helpCenter": {
-    "message": "Bitwarden-hjelpesenter"
+    "message": "Edge IT Vault-hjelpesenter"
   },
   "communityForums": {
-    "message": "Utforsk Bitwarden-samfunnsforum"
+    "message": "Utforsk Edge IT Vault-samfunnsforum"
   },
   "contactSupport": {
-    "message": "Kontakt Bitwarden-støtte"
+    "message": "Kontakt Edge IT Vault-støtte"
   },
   "sync": {
     "message": "Synkroniser"
@@ -486,7 +486,7 @@
     "message": "Generer automatisk sterke, unike passord for innloggingane dine."
   },
   "bitWebVaultApp": {
-    "message": "Bitwarden-nettapp"
+    "message": "Edge IT Vault-nettapp"
   },
   "select": {
     "message": "Vel"
@@ -864,8 +864,8 @@
     "message": "Last ned og del deretter diagnostikkrapporten med"
   },
   "bitwardenSupport": {
-    "message": "Bitwarden-støtte",
-    "description": "Link text following the troubleshooting description sentence. 'Bitwarden' should not be translated."
+    "message": "Edge IT Vault-støtte",
+    "description": "Link text following the troubleshooting description sentence. 'Edge IT Vault' should not be translated."
   },
   "download": {
     "message": "Lasta ned"
@@ -906,7 +906,7 @@
       },
       "hostname": {
         "content": "$2",
-        "example": "bitwarden.com"
+        "example": "vault.edgeitky.com"
       }
     }
   },
@@ -918,7 +918,7 @@
     "placeholders": {
       "host": {
         "content": "$1",
-        "example": "vault.bitwarden.com"
+        "example": "vault.edgeitky.com"
       }
     }
   },
@@ -1081,10 +1081,10 @@
     "message": "Gjer tostegs stadfesting sømlaus"
   },
   "totpHelper": {
-    "message": "Bitwarden kan lagre og fylle ut tostegs stadfestingskodar. Kopier og lim inn nøkkelen i dette feltet."
+    "message": "Edge IT Vault kan lagre og fylle ut tostegs stadfestingskodar. Kopier og lim inn nøkkelen i dette feltet."
   },
   "totpHelperWithCapture": {
-    "message": "Bitwarden kan lagre og fylle ut tostegs stadfestingskodar. Vel kameraikonet for å ta eit skjermbilete av autentiserings-QR-koden til denne nettsida, eller kopier og lim inn nøkkelen i dette feltet."
+    "message": "Edge IT Vault kan lagre og fylle ut tostegs stadfestingskodar. Vel kameraikonet for å ta eit skjermbilete av autentiserings-QR-koden til denne nettsida, eller kopier og lim inn nøkkelen i dette feltet."
   },
   "learnMoreAboutAuthenticators": {
     "message": "Lær meir om autentisering"
@@ -1171,10 +1171,10 @@
     "message": "Skriv inn eit namn."
   },
   "twoStepLoginConfirmation": {
-    "message": "Tostegsinnlogging gjer kontoen din tryggare ved å krevje at du stadfestar innlogginga di med ei anna eining, til dømes ein tryggingsnøkkel, autentiseringsapp, SMS, telefonsamtale eller e-post. Tostegsinnlogging kan setjast opp i nettkvelven på bitwarden.com. Vil du besøkje nettstaden no?"
+    "message": "Tostegsinnlogging gjer kontoen din tryggare ved å krevje at du stadfestar innlogginga di med ei anna eining, til dømes ein tryggingsnøkkel, autentiseringsapp, SMS, telefonsamtale eller e-post. Tostegsinnlogging kan setjast opp i nettkvelven på edgeitky.com. Vil du besøkje nettstaden no?"
   },
   "twoStepLoginConfirmationContent": {
-    "message": "Gjer kontoen din tryggare ved å setje opp tostegsinnlogging i Bitwarden-nettappen."
+    "message": "Gjer kontoen din tryggare ved å setje opp tostegsinnlogging i Edge IT Vault-nettappen."
   },
   "twoStepLoginConfirmationTitle": {
     "message": "Haldt fram til nettappen?"
@@ -1225,7 +1225,7 @@
   },
   "addDomain": {
     "message": "Legg til eit domene",
-    "description": "'Domain' here refers to an internet domain name (e.g. 'bitwarden.com') and the message in whole described the act of putting a domain value into the context."
+    "description": "'Domain' here refers to an internet domain name (e.g. 'edgeitky.com') and the message in whole described the act of putting a domain value into the context."
   },
   "addedItem": {
     "message": "Oppføringa er lagd til"
@@ -1333,7 +1333,7 @@
     "message": "Hopp til innstilling"
   },
   "notificationAddDesc": {
-    "message": "Skal Bitwarden hugse dette passordet for deg?"
+    "message": "Skal Edge IT Vault hugse dette passordet for deg?"
   },
   "notificationAddSave": {
     "message": "Lagre"
@@ -1369,11 +1369,11 @@
     }
   },
   "notificationLoginSaveConfirmation": {
-    "message": "lagra i Bitwarden.",
+    "message": "lagra i Edge IT Vault.",
     "description": "Shown to user after item is saved."
   },
   "notificationLoginUpdatedConfirmation": {
-    "message": "oppdatert i Bitwarden.",
+    "message": "oppdatert i Edge IT Vault.",
     "description": "Shown to user after item is updated."
   },
   "selectItemAriaLabel": {
@@ -1471,13 +1471,13 @@
     "message": "Spør om å lagre nye passnøklar eller logg inn med passnøklar lagra i kvelven din. Gjeld alle innlogga kontoar."
   },
   "notificationChangeDesc": {
-    "message": "Vil du oppdatere dette passordet i Bitwarden?"
+    "message": "Vil du oppdatere dette passordet i Edge IT Vault?"
   },
   "notificationChangeSave": {
     "message": "Oppdater"
   },
   "notificationUnlockDesc": {
-    "message": "Lås opp Bitwarden-kvelven din for å fullføre autofyllingsførespurnaden."
+    "message": "Lås opp Edge IT Vault-kvelven din for å fullføre autofyllingsførespurnaden."
   },
   "notificationUnlock": {
     "message": "Lås opp"
@@ -1786,10 +1786,10 @@
     "message": "Dette passordet vil bli brukt til å eksportere og importere denne fila"
   },
   "accountRestrictedOptionDescription": {
-    "message": "Bruk kontokrypteringsnøkkelen din, utleidd frå brukarnamnet og hovudpassordet til kontoen, for å kryptere eksporten og avgrense import til berre den gjeldande Bitwarden-kontoen."
+    "message": "Bruk kontokrypteringsnøkkelen din, utleidd frå brukarnamnet og hovudpassordet til kontoen, for å kryptere eksporten og avgrense import til berre den gjeldande Edge IT Vault-kontoen."
   },
   "passwordProtectedOptionDescription": {
-    "message": "Set eit filpassord for å kryptere eksporten og importere han til ein kvar Bitwarden-konto ved hjelp av passordet for dekryptering."
+    "message": "Set eit filpassord for å kryptere eksporten og importere han til ein kvar Edge IT Vault-konto ved hjelp av passordet for dekryptering."
   },
   "exportTypeHeading": {
     "message": "Eksporttype"
@@ -1818,7 +1818,7 @@
     "message": "Denne eksporten krypterer dataa dine med krypteringsnøkkelen til kontoen din. Dersom du nokon gong roterer krypteringsnøkkelen til kontoen, bør du eksportere på nytt, sidan du ikkje vil kunne dekryptere denne eksportfila."
   },
   "encExportAccountWarningDesc": {
-    "message": "Kontokrypteringsnøklar er unike for kvar Bitwarden-brukarkonto, så du kan ikkje importere ein kryptert eksport til ein annan konto."
+    "message": "Kontokrypteringsnøklar er unike for kvar Edge IT Vault-brukarkonto, så du kan ikkje importere ein kryptert eksport til ein annan konto."
   },
   "exportMasterPassword": {
     "message": "Skriv inn hovudpassordet ditt for å eksportere kvelvdataa dine."
@@ -1842,7 +1842,7 @@
     "message": "Legg til delt mappe"
   },
   "bitwardenForBusinessPageDesc": {
-    "message": "Bitwarden for Business lèt deg dele kvelvelementa dine med andre ved hjelp av ein organisasjon. Lær meir på bitwarden.com."
+    "message": "Edge IT Vault for Business lèt deg dele kvelvelementa dine med andre ved hjelp av ein organisasjon. Lær meir på edgeitky.com."
   },
   "moveToOrganization": {
     "message": "Flytt til organisasjon"
@@ -1996,7 +1996,7 @@
     "message": "Handsam medlemskap"
   },
   "premiumManageAlert": {
-    "message": "Du kan handsame medlemskapen din i nettkvelven på bitwarden.com. Vil du besøkje nettstaden no?"
+    "message": "Du kan handsame medlemskapen din i nettkvelven på edgeitky.com. Vil du besøkje nettstaden no?"
   },
   "premiumRefresh": {
     "message": "Oppdater medlemskap"
@@ -2044,7 +2044,7 @@
     "message": "Kjøp Premium"
   },
   "premiumPurchaseAlertV2": {
-    "message": "Du kan kjøpe Premium frå kontoinnstillingane dine i Bitwarden-nettappen."
+    "message": "Du kan kjøpe Premium frå kontoinnstillingane dine i Edge IT Vault-nettappen."
   },
   "premiumFeatures": {
     "message": "Oppgrader til Premium og få:"
@@ -2150,8 +2150,8 @@
     "message": "Autentiseringsapp"
   },
   "authenticatorAppDescV2": {
-    "message": "Skriv inn ein kode generert av ein autentiseringsapp som Bitwarden Authenticator.",
-    "description": "'Bitwarden Authenticator' is a product name and should not be translated."
+    "message": "Skriv inn ein kode generert av ein autentiseringsapp som Edge IT Vault Authenticator.",
+    "description": "'Edge IT Vault Authenticator' is a product name and should not be translated."
   },
   "yubiKeyTitleV2": {
     "message": "Yubico OTP-tryggingsnøkkel"
@@ -2183,7 +2183,7 @@
     "message": "Sjølvdriven maskinmiljø"
   },
   "selfHostedBaseUrlHint": {
-    "message": "Spesifiser basis-URL-en til den lokalt drivne Bitwarden-installasjonen din. Døme: https://bitwarden.company.com"
+    "message": "Spesifiser basis-URL-en til den lokalt drivne Edge IT Vault-installasjonen din. Døme: https://vault.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "For avansert konfigurasjon kan du spesifisere basis-URL-en til kvar teneste uavhengig."
@@ -2236,7 +2236,7 @@
     "message": "Finn autofyllingsforslag enkelt"
   },
   "autofillSpotlightDesc": {
-    "message": "Slå av autofyllingsinnstillingane i nettlesaren, slik at dei ikkje kjem i konflikt med Bitwarden."
+    "message": "Slå av autofyllingsinnstillingane i nettlesaren, slik at dei ikkje kjem i konflikt med Edge IT Vault."
   },
   "turnOffBrowserAutofill": {
     "message": "Slå av autofylling i $BROWSER$",
@@ -2293,7 +2293,7 @@
     "message": "Vis autofyllingsforslag på skjemafelt"
   },
   "howDoesBitwardenProtectFromPhishing": {
-    "message": "Korleis verner Bitwarden dataa dine mot nettfiske?"
+    "message": "Korleis verner Edge IT Vault dataa dine mot nettfiske?"
   },
   "currentWebsite": {
     "message": "Gjeldande nettstad"
@@ -3202,7 +3202,7 @@
     "message": "Svakt hovudpassord"
   },
   "weakMasterPasswordDesc": {
-    "message": "Hovudpassordet du har valt er svakt. Du bør bruke eit sterkt hovudpassord (eller ei passfrase) for å verna Bitwarden-kontoen din forsvarleg. Er du sikker på at du vil bruke dette hovudpassordet?"
+    "message": "Hovudpassordet du har valt er svakt. Du bør bruke eit sterkt hovudpassord (eller ei passfrase) for å verna Edge IT Vault-kontoen din forsvarleg. Er du sikker på at du vil bruke dette hovudpassordet?"
   },
   "rotateAccountEncKey": {
     "message": "Roter også krypteringsnøkkelen til kontoen min"
@@ -3214,7 +3214,7 @@
     "message": "Er du sikker på at du vil rotere krypteringsnøkkelen til kontoen din?"
   },
   "updateEncryptionKeyWarning": {
-    "message": "Etter å ha oppdatert krypteringsnøkkelen din, må du logge ut og inn igjen i alle Bitwarden-applikasjonar du brukar (som mobilappen eller nettlesarutvidingar). Viss du ikkje loggar ut og inn igjen (som lastar ned den nye krypteringsnøkkelen din), kan det føre til datakorrupsjon. Vi vil prøve å logge deg ut automatisk, men det kan bli forseinka."
+    "message": "Etter å ha oppdatert krypteringsnøkkelen din, må du logge ut og inn igjen i alle Edge IT Vault-applikasjonar du brukar (som mobilappen eller nettlesarutvidingar). Viss du ikkje loggar ut og inn igjen (som lastar ned den nye krypteringsnøkkelen din), kan det føre til datakorrupsjon. Vi vil prøve å logge deg ut automatisk, men det kan bli forseinka."
   },
   "updateEncryptionKeyAccountExportWarning": {
     "message": "Alle kontobegrensa eksportar du har lagra vil bli ugyldige."
@@ -3242,10 +3242,10 @@
     "message": "Set PIN"
   },
   "setYourPinCode": {
-    "message": "Set PIN-koden din for å låse opp Bitwarden. PIN-innstillingane dine vil bli nullstilte dersom du nokon gong loggar heilt ut av applikasjonen."
+    "message": "Set PIN-koden din for å låse opp Edge IT Vault. PIN-innstillingane dine vil bli nullstilte dersom du nokon gong loggar heilt ut av applikasjonen."
   },
   "setPinCode": {
-    "message": "Du kan bruke denne PIN-en til å låse opp Bitwarden. PIN-en din vil bli nullstilt dersom du nokon gong loggar heilt ut av applikasjonen."
+    "message": "Du kan bruke denne PIN-en til å låse opp Edge IT Vault. PIN-en din vil bli nullstilt dersom du nokon gong loggar heilt ut av applikasjonen."
   },
   "pinRequired": {
     "message": "PIN-kode er påkravd."
@@ -3266,7 +3266,7 @@
     "message": "Ventar på stadfesting frå skrivebord"
   },
   "awaitDesktopDesc": {
-    "message": "Stadfest med biometri i Bitwarden-skrivebordsapplikasjonen for å setje opp biometri for nettlesaren."
+    "message": "Stadfest med biometri i Edge IT Vault-skrivebordsapplikasjonen for å setje opp biometri for nettlesaren."
   },
   "lockWithMasterPassOnRestart": {
     "message": "Lås med hovudpassord ved omstart av nettlesar"
@@ -3381,7 +3381,7 @@
     "message": "Skjemaet vert drive av eit anna domene enn URI-en til den lagra innlogginga di. Vel OK for å autofylle likevel, eller Avbryt for å stoppe."
   },
   "autofillIframeWarningTip": {
-    "message": "For å unngå denne åtvaringa i framtida, lagre denne URI-en, $HOSTNAME$, til Bitwarden-innloggingselementet ditt for denne nettstaden.",
+    "message": "For å unngå denne åtvaringa i framtida, lagre denne URI-en, $HOSTNAME$, til Edge IT Vault-innloggingselementet ditt for denne nettstaden.",
     "placeholders": {
       "hostname": {
         "content": "$1",
@@ -3390,7 +3390,7 @@
     }
   },
   "topLayerHijackWarning": {
-    "message": "Denne sida forstyrrar Bitwarden-opplevinga. Bitwarden sin innebygde meny er mellombels deaktivert som ei tryggingstiltak."
+    "message": "Denne sida forstyrrar Edge IT Vault-opplevinga. Edge IT Vault sin innebygde meny er mellombels deaktivert som ei tryggingstiltak."
   },
   "setMasterPassword": {
     "message": "Set hovudpassord"
@@ -3447,7 +3447,7 @@
     "message": "Det nye hovudpassordet ditt oppfyller ikkje retningslinjekrava."
   },
   "receiveMarketingEmails": {
-    "message": "Få oppdateringar frå Bitwarden i innboksen din."
+    "message": "Få oppdateringar frå Edge IT Vault i innboksen din."
   },
   "unsubscribe": {
     "message": "Meld av"
@@ -3492,13 +3492,13 @@
     "message": "Nettlesarintegrering er ikkje sett opp"
   },
   "desktopIntegrationDisabledDesc": {
-    "message": "Nettlesarintegrering er ikkje sett opp i Bitwarden-skrivebordsapplikasjonen. Set det opp i innstillingane i skrivebordsapplikasjonen."
+    "message": "Nettlesarintegrering er ikkje sett opp i Edge IT Vault-skrivebordsapplikasjonen. Set det opp i innstillingane i skrivebordsapplikasjonen."
   },
   "startDesktopTitle": {
-    "message": "Start Bitwarden-skrivebordsapplikasjonen"
+    "message": "Start Edge IT Vault-skrivebordsapplikasjonen"
   },
   "startDesktopDesc": {
-    "message": "Bitwarden-skrivebordsapplikasjonen må startast før opplåsing med biometri kan brukast."
+    "message": "Edge IT Vault-skrivebordsapplikasjonen må startast før opplåsing med biometri kan brukast."
   },
   "errorEnableBiometricTitle": {
     "message": "Klarte ikkje setje opp biometri"
@@ -3552,13 +3552,13 @@
     "message": "Biometri mislykkast"
   },
   "biometricsFailedDesc": {
-    "message": "Biometri kan ikkje fullførast, vurder å bruke eit hovudpassord eller logge ut. Dersom dette held fram, kontakt Bitwarden-støtte."
+    "message": "Biometri kan ikkje fullførast, vurder å bruke eit hovudpassord eller logge ut. Dersom dette held fram, kontakt Edge IT Vault-støtte."
   },
   "nativeMessagingPermissionErrorTitle": {
     "message": "Løyve ikkje gitt"
   },
   "nativeMessagingPermissionErrorDesc": {
-    "message": "Utan løyve til å kommunisere med Bitwarden skrivebordsapplikasjon kan vi ikkje tilby biometri i nettlesarutvidinga. Prøv igjen."
+    "message": "Utan løyve til å kommunisere med Edge IT Vault skrivebordsapplikasjon kan vi ikkje tilby biometri i nettlesarutvidinga. Prøv igjen."
   },
   "nativeMessagingPermissionSidebarTitle": {
     "message": "Feil ved løyveførespurnad"
@@ -3595,7 +3595,7 @@
     "message": "Ekskluderte domene"
   },
   "excludedDomainsDesc": {
-    "message": "Bitwarden vil ikkje spørje om å lagre innloggingsdetaljar for desse domenea. Du må oppdatere sida for at endringane skal tre i kraft."
+    "message": "Edge IT Vault vil ikkje spørje om å lagre innloggingsdetaljar for desse domenea. Du må oppdatere sida for at endringane skal tre i kraft."
   },
   "blockedDomainsDesc": {
     "message": "Autofylling og andre relaterte funksjonar vil ikkje bli tilbodne for desse nettstadane. Du må oppdatere sida for at endringane skal tre i kraft."
@@ -3727,24 +3727,24 @@
     "message": "Illustrasjon av ei liste med innloggingar som er risikable."
   },
   "welcomeDialogGraphicAlt": {
-    "message": "Illustrasjon av utforminga av Bitwarden-kvelvsida."
+    "message": "Illustrasjon av utforminga av Edge IT Vault-kvelvsida."
   },
   "generatePasswordSlideDesc": {
-    "message": "Generer raskt eit sterkt, unikt passord med Bitwarden-autofyllingsmenyen på den risikable nettstaden.",
+    "message": "Generer raskt eit sterkt, unikt passord med Edge IT Vault-autofyllingsmenyen på den risikable nettstaden.",
     "description": "Description of the generate password slide on the at-risk password page carousel"
   },
   "generatePasswordSlideImgAltPeriod": {
-    "message": "Illustrasjon av Bitwarden-autofyllingsmenyen som viser eit generert passord."
+    "message": "Illustrasjon av Edge IT Vault-autofyllingsmenyen som viser eit generert passord."
   },
   "updateInBitwarden": {
-    "message": "Oppdater i Bitwarden"
+    "message": "Oppdater i Edge IT Vault"
   },
   "updateInBitwardenSlideDesc": {
-    "message": "Bitwarden vil deretter be deg oppdatere passordet i passordhandsamaren.",
-    "description": "Description of the update in Bitwarden slide on the at-risk password page carousel"
+    "message": "Edge IT Vault vil deretter be deg oppdatere passordet i passordhandsamaren.",
+    "description": "Description of the update in Edge IT Vault slide on the at-risk password page carousel"
   },
   "updateInBitwardenSlideImgAltPeriod": {
-    "message": "Illustrasjon av eit Bitwarden-varsel som ber brukaren oppdatere innlogginga."
+    "message": "Illustrasjon av eit Edge IT Vault-varsel som ber brukaren oppdatere innlogginga."
   },
   "turnOnAutofill": {
     "message": "Slå på autofylling"
@@ -3798,11 +3798,11 @@
   },
   "send": {
     "message": "Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDetails": {
     "message": "Send detaljar",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendTypeText": {
     "message": "Tekst"
@@ -3815,7 +3815,7 @@
   },
   "allSends": {
     "message": "Alle Sendar",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "maxAccessCountReached": {
     "message": "Maksimal tilgangsteljing nådd",
@@ -3835,7 +3835,7 @@
   },
   "copySendLink": {
     "message": "Kopier Send-lenke",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "removePassword": {
     "message": "Fjern passord"
@@ -3848,11 +3848,11 @@
   },
   "deletedSend": {
     "message": "Send sletta",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendLink": {
     "message": "Send-lenke",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "disabled": {
     "message": "Deaktivert"
@@ -3862,26 +3862,26 @@
   },
   "deleteSend": {
     "message": "Slett Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deleteSendConfirmation": {
     "message": "Er du sikker på at du vil slette denne Senden?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deleteSendPermanentConfirmation": {
     "message": "Er du sikker på at du vil slette denne Senden permanent?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "editSend": {
     "message": "Rediger Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deletionDate": {
     "message": "Slettedato"
   },
   "deletionDateDescV2": {
     "message": "Senden vil bli permanent sletta på denne datoen.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "expirationDate": {
     "message": "Utløpsdato"
@@ -3903,38 +3903,38 @@
   },
   "createSend": {
     "message": "Ny Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createSendV2": {
     "message": "Opprett Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "newPassword": {
     "message": "Nytt passord"
   },
   "sendDisabled": {
     "message": "Send fjerna",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDisabledWarning": {
     "message": "På grunn av ein verksemdsretningslinje kan du berre slette ein eksisterande Send.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createdSend": {
     "message": "Send oppretta",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createdSendSuccessfully": {
     "message": "Send oppretta!",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInHoursSingle": {
     "message": "Senden vil vere tilgjengeleg for alle med lenka i den neste 1 timen.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInHours": {
     "message": "Senden vil vere tilgjengeleg for alle med lenka i dei neste $HOURS$ timane.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "hours": {
         "content": "$1",
@@ -3944,11 +3944,11 @@
   },
   "sendExpiresInDaysSingle": {
     "message": "Senden vil vere tilgjengeleg for alle med lenka i den neste 1 dagen.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInDays": {
     "message": "Senden vil vere tilgjengeleg for alle med lenka i dei neste $DAYS$ dagane.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "days": {
         "content": "$1",
@@ -3967,7 +3967,7 @@
   },
   "sendCreatedDescriptionV2": {
     "message": "Kopier og del denne Send-lenka. Senden vil vere tilgjengeleg for alle med lenka i dei neste $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3977,7 +3977,7 @@
   },
   "sendCreatedDescriptionPassword": {
     "message": "Kopier og del denne Send-lenka. Senden vil vere tilgjengeleg for alle med lenka og passordet du sette i dei neste $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3987,7 +3987,7 @@
   },
   "sendCreatedDescriptionEmail": {
     "message": "Kopier og del denne Send-lenka. Ho kan sjåast av personane du spesifiserte i dei neste $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3997,11 +3997,11 @@
   },
   "sendLinkCopied": {
     "message": "Send-lenke kopiert",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "editedSend": {
     "message": "Send lagra",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "popOut": {
     "message": "Sprett ut"
@@ -4259,10 +4259,10 @@
     "message": "Feil ved henting av autofyllingsdata"
   },
   "couldNotDecryptVaultItem": {
-    "message": "Bitwarden klarte ikkje dekryptere kvelvelementet som er lista opp nedanfor. Kontakt Bitwarden kundestøtte og oppgi element-ID-en nedanfor for å sjå om det kan gjenopprettast."
+    "message": "Edge IT Vault klarte ikkje dekryptere kvelvelementet som er lista opp nedanfor. Kontakt Edge IT Vault kundestøtte og oppgi element-ID-en nedanfor for å sjå om det kan gjenopprettast."
   },
   "couldNotDecryptVaultItems": {
-    "message": "Bitwarden klarte ikkje dekryptere kvelvelementa som er lista opp nedanfor. Kontakt Bitwarden kundestøtte og oppgi element-ID-ane nedanfor for å sjå om dei kan gjenopprettast."
+    "message": "Edge IT Vault klarte ikkje dekryptere kvelvelementa som er lista opp nedanfor. Kontakt Edge IT Vault kundestøtte og oppgi element-ID-ane nedanfor for å sjå om dei kan gjenopprettast."
   },
   "itemId": {
     "message": "Element-ID",
@@ -4372,11 +4372,11 @@
     }
   },
   "forwarderGeneratedBy": {
-    "message": "Generert av Bitwarden.",
+    "message": "Generert av Edge IT Vault.",
     "description": "Displayed with the address on the forwarding service's configuration screen."
   },
   "forwarderGeneratedByWithWebsite": {
-    "message": "Nettstad: $WEBSITE$. Generert av Bitwarden.",
+    "message": "Nettstad: $WEBSITE$. Generert av Edge IT Vault.",
     "description": "Displayed with the address on the forwarding service's configuration screen.",
     "placeholders": {
       "WEBSITE": {
@@ -4598,7 +4598,7 @@
     "message": "Eit varsel er sendt til eininga di."
   },
   "notificationSentDevicePart1": {
-    "message": "Lås opp Bitwarden på eininga di eller på"
+    "message": "Lås opp Edge IT Vault på eininga di eller på"
   },
   "notificationSentDeviceAnchor": {
     "message": "nettappen"
@@ -4956,11 +4956,11 @@
   },
   "sendsTitleNoItems": {
     "message": "Send sensitive opplysningar trygt",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendsBodyNoItems": {
     "message": "Del filer og data trygt med alle, på alle plattformer. Informasjonen din vil halde fram med å vere ende-til-ende-kryptert medan eksponeringa blir avgrensa.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "inputRequired": {
     "message": "Inndata er påkravd."
@@ -5098,15 +5098,15 @@
     "message": "Hopp til innhald"
   },
   "bitwardenOverlayButton": {
-    "message": "Bitwarden autofyllingsmenyknapp",
+    "message": "Edge IT Vault autofyllingsmenyknapp",
     "description": "Page title for the iframe containing the overlay button"
   },
   "toggleBitwardenVaultOverlay": {
-    "message": "Veksle Bitwarden autofyllingsmeny",
+    "message": "Veksle Edge IT Vault autofyllingsmeny",
     "description": "Screen reader and tool tip label for the overlay button"
   },
   "bitwardenVault": {
-    "message": "Bitwarden autofyllingsmeny",
+    "message": "Edge IT Vault autofyllingsmeny",
     "description": "Page title in overlay"
   },
   "unlockYourAccountToViewMatchingLogins": {
@@ -5178,7 +5178,7 @@
     "description": "Screen reader text (aria-label) for new identity button within inline menu"
   },
   "bitwardenOverlayMenuAvailable": {
-    "message": "Bitwarden autofyllingsmeny tilgjengeleg. Trykk pil ned for å velje.",
+    "message": "Edge IT Vault autofyllingsmeny tilgjengeleg. Trykk pil ned for å velje.",
     "description": "Screen reader text for announcing when the overlay opens on the page"
   },
   "turnOn": {
@@ -5550,7 +5550,7 @@
     "message": "Secure by design"
   },
   "importDataSecureByDesignBody": {
-    "message": "End-to-end encrypted handoff. Bitwarden never sees your $VENDOR$ login details.",
+    "message": "End-to-end encrypted handoff. Edge IT Vault never sees your $VENDOR$ login details.",
     "placeholders": {
       "vendor": {
         "content": "$1",
@@ -5725,7 +5725,7 @@
     "description": "Followed by a literal filename (my_passwords.json) rendered as code."
   },
   "importGnomeInstructionsFileHere": {
-    "message": "fila her til Bitwarden.",
+    "message": "fila her til Edge IT Vault.",
     "description": "Follows the my_passwords.json filename."
   },
   "importPasswordagentInstructions": {
@@ -6392,7 +6392,7 @@
     "message": "Aktiv konto"
   },
   "bitwardenAccount": {
-    "message": "Bitwarden-konto"
+    "message": "Edge IT Vault-konto"
   },
   "availableAccounts": {
     "message": "Tilgjengelege kontoar"
@@ -6438,8 +6438,8 @@
     "description": "Label indicating the most common import formats"
   },
   "uriMatchDefaultStrategyHint": {
-    "message": "URI-samsvarsgjenkjenning er korleis Bitwarden identifiserer autofyllingsforslag.",
-    "description": "Explains to the user that URI match detection determines how Bitwarden suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
+    "message": "URI-samsvarsgjenkjenning er korleis Edge IT Vault identifiserer autofyllingsforslag.",
+    "description": "Explains to the user that URI match detection determines how Edge IT Vault suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
   },
   "regExAdvancedOptionWarning": {
     "message": "«Regulært uttrykk» er eit avansert val med auka risiko for å eksponere påloggingsdetaljar.",
@@ -6482,24 +6482,24 @@
     "description": "Body content for dialog which asks if the user wants to proceed to the browser's keyboard shortcut settings page"
   },
   "overrideDefaultBrowserAutofillTitle": {
-    "message": "Gjere Bitwarden til standard passordhandsamar?",
+    "message": "Gjere Edge IT Vault til standard passordhandsamar?",
     "description": "Dialog title facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutofillDescription": {
-    "message": "Viss du ignorerer dette valet, kan det oppstå konfliktar mellom Bitwarden sine autofyllingsforslag og nettlesaren sine.",
+    "message": "Viss du ignorerer dette valet, kan det oppstå konfliktar mellom Edge IT Vault sine autofyllingsforslag og nettlesaren sine.",
     "description": "Dialog message facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutoFillSettings": {
-    "message": "Gjer Bitwarden til standard passordhandsamar",
+    "message": "Gjer Edge IT Vault til standard passordhandsamar",
     "description": "Label for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerCalloutTitle": {
     "message": "Gjer autofyllingsopplevinga di betre",
-    "description": "Title for the callout that prompts users to set Bitwarden as their default password manager"
+    "description": "Title for the callout that prompts users to set Edge IT Vault as their default password manager"
   },
   "defaultPasswordManagerCalloutDesc": {
-    "message": "Du vil bli beden om å gi $BROWSER$-nettlesaren løyve til å gjere Bitwarden til standard passordhandsamaren din.",
-    "description": "Description for the callout that prompts users to set Bitwarden as their default password manager",
+    "message": "Du vil bli beden om å gi $BROWSER$-nettlesaren løyve til å gjere Edge IT Vault til standard passordhandsamaren din.",
+    "description": "Description for the callout that prompts users to set Edge IT Vault as their default password manager",
     "placeholders": {
       "browser": {
         "content": "$1",
@@ -6508,11 +6508,11 @@
     }
   },
   "privacyPermissionAdditionNotGrantedTitle": {
-    "message": "Klarte ikkje setje Bitwarden som standard passordhandsamar",
+    "message": "Klarte ikkje setje Edge IT Vault som standard passordhandsamar",
     "description": "Title for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "privacyPermissionAdditionNotGrantedDescription": {
-    "message": "Du må gi Bitwarden nettlesarpersonvernløyve for å setje det som standard passordhandsamar.",
+    "message": "Du må gi Edge IT Vault nettlesarpersonvernløyve for å setje det som standard passordhandsamar.",
     "description": "Description for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "makeDefault": {
@@ -6520,11 +6520,11 @@
     "description": "Button text for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerPromptTitle": {
-    "message": "Gjer Bitwarden til nettlesarens standard passordhandsamar"
+    "message": "Gjer Edge IT Vault til nettlesarens standard passordhandsamar"
   },
   "defaultPasswordManagerPromptTitleV2": {
-    "message": "Gjer Bitwarden til standard passordhandsamaren din",
-    "description": "Label for the setting to make Bitwarden the default password manager"
+    "message": "Gjer Edge IT Vault til standard passordhandsamaren din",
+    "description": "Label for the setting to make Edge IT Vault the default password manager"
   },
   "defaultPasswordManagerSettingHintV2": {
     "message": "Slå av autofyllingsinnstillingane i nettlesaren for å unngå konfliktar.",
@@ -6535,13 +6535,13 @@
     "description": "Link text to browser autofill settings in the default password manager setting hint."
   },
   "defaultPasswordManagerPromptStep2AfterAllow": {
-    "message": "frå nettlesarførespurnaden for å gi Bitwarden løyve til å endre innstillingane dine."
+    "message": "frå nettlesarførespurnaden for å gi Edge IT Vault løyve til å endre innstillingane dine."
   },
   "defaultPasswordManagerPromptStep3": {
     "message": "Vi vil slå av den innebygde passordhandsamaren i nettlesaren din slik at du kan nyte ei trygg innloggingsoppleving."
   },
   "defaultPasswordManagerSuccessToast": {
-    "message": "Gjorde Bitwarden til standard passordhandsamar i nettlesaren"
+    "message": "Gjorde Edge IT Vault til standard passordhandsamar i nettlesaren"
   },
   "allow": {
     "message": "Tillat",
@@ -6952,16 +6952,16 @@
     "message": "Last ned vedlegg"
   },
   "downloadBitwarden": {
-    "message": "Last ned Bitwarden"
+    "message": "Last ned Edge IT Vault"
   },
   "downloadBitwardenOnAllDevices": {
-    "message": "Last ned Bitwarden på alle einingar"
+    "message": "Last ned Edge IT Vault på alle einingar"
   },
   "getTheMobileApp": {
     "message": "Få mobilappen"
   },
   "getTheMobileAppDesc": {
-    "message": "Få tilgang til passorda dine på farten med Bitwarden-mobilappen."
+    "message": "Få tilgang til passorda dine på farten med Edge IT Vault-mobilappen."
   },
   "getTheDesktopApp": {
     "message": "Få skrivebordsappen"
@@ -6970,7 +6970,7 @@
     "message": "Få tilgang til kvelven din utan ein nettlesar, og set deretter opp opplåsing med biometri for å framskynde opplåsing i både skrivebordsappen og nettlesarutvidinga."
   },
   "downloadFromBitwardenNow": {
-    "message": "Last ned frå bitwarden.com no"
+    "message": "Last ned frå edgeitky.com no"
   },
   "getItOnGooglePlay": {
     "message": "Få det på Google Play"
@@ -7401,15 +7401,15 @@
   },
   "fileSends": {
     "message": "Fil-sendar",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "textSends": {
     "message": "Tekst-sendar",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "itemSends": {
     "message": "Element-sendar",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "accountActions": {
     "message": "Kontohandlingar"
@@ -7514,10 +7514,10 @@
     "message": "Biometrisk opplåsing er utilgjengeleg på grunn av feilkonfigurerte systemfiler."
   },
   "biometricsStatusHelptextDesktopDisconnected": {
-    "message": "Biometrisk opplåsing er utilgjengeleg fordi Bitwarden-skrivebordsappen er lukka."
+    "message": "Biometrisk opplåsing er utilgjengeleg fordi Edge IT Vault-skrivebordsappen er lukka."
   },
   "biometricsStatusHelptextNotEnabledInDesktop": {
-    "message": "Biometrisk opplåsing er utilgjengeleg fordi det ikkje er aktivert for $EMAIL$ i Bitwarden-skrivebordsappen.",
+    "message": "Biometrisk opplåsing er utilgjengeleg fordi det ikkje er aktivert for $EMAIL$ i Edge IT Vault-skrivebordsappen.",
     "placeholders": {
       "email": {
         "content": "$1",
@@ -7549,8 +7549,8 @@
     "description": "Notification message for when a password has been regenerated"
   },
   "saveToBitwarden": {
-    "message": "Lagre til Bitwarden",
-    "description": "Confirmation message for saving a login to Bitwarden"
+    "message": "Lagre til Edge IT Vault",
+    "description": "Confirmation message for saving a login to Edge IT Vault"
   },
   "spaceCharacterDescriptor": {
     "message": "Mellomrom",
@@ -7793,13 +7793,13 @@
     "message": "Use folders to organize vault items. They're just for you. No one else will see or use them."
   },
   "introCarouselLabel": {
-    "message": "Velkomen til Bitwarden"
+    "message": "Velkomen til Edge IT Vault"
   },
   "securityPrioritized": {
     "message": "Tryggleik, prioritert"
   },
   "securityPrioritizedBody": {
-    "message": "Lagre innloggingar, kort og identitetar i den sikre kvelven din. Bitwarden brukar nullkunnskaps, ende-til-ende-kryptering for å verne det som er viktig for deg."
+    "message": "Lagre innloggingar, kort og identitetar i den sikre kvelven din. Edge IT Vault brukar nullkunnskaps, ende-til-ende-kryptering for å verne det som er viktig for deg."
   },
   "quickLogin": {
     "message": "Rask og enkel innlogging"
@@ -7817,7 +7817,7 @@
     "message": "Dataa dine, når og der du treng dei"
   },
   "secureDevicesBody": {
-    "message": "Lagre ubegrensa med passord på tvers av ubegrensa einingar med Bitwarden mobil-, nettlesar- og skrivebordsappar."
+    "message": "Lagre ubegrensa med passord på tvers av ubegrensa einingar med Edge IT Vault mobil-, nettlesar- og skrivebordsappar."
   },
   "nudgeBadgeAria": {
     "message": "1 varsel"
@@ -7826,7 +7826,7 @@
     "message": "Importer eksisterande passord"
   },
   "emptyVaultNudgeBody": {
-    "message": "Bruk importøren til å raskt overføre innloggingar til Bitwarden utan å leggje dei til manuelt."
+    "message": "Bruk importøren til å raskt overføre innloggingar til Edge IT Vault utan å leggje dei til manuelt."
   },
   "emptyVaultNudgeButton": {
     "message": "Importer no"
@@ -7945,7 +7945,7 @@
     "message": "Om denne innstillinga"
   },
   "permitCipherDetailsDescription": {
-    "message": "Bitwarden vil bruke lagra innloggings-URI-ar for å identifisere kva ikon eller URL for passordendring som bør brukast for å forbetre opplevinga di. Ingen informasjon vert samla inn eller lagra når du brukar denne tenesta."
+    "message": "Edge IT Vault vil bruke lagra innloggings-URI-ar for å identifisere kva ikon eller URL for passordendring som bør brukast for å forbetre opplevinga di. Ingen informasjon vert samla inn eller lagra når du brukar denne tenesta."
   },
   "showQuickCopyActionsDetailsDescription": {
     "message": "Legg til 3 snøggkopieringsknappar ved sida av element for å kopiere brukarnamnet, passordet eller stadfestingskoden din til utklippstavla."
@@ -7954,7 +7954,7 @@
     "message": "Du har ikkje løyve til å sjå denne sida. Prøv å logge inn med ein annan konto."
   },
   "wasmNotSupported": {
-    "message": "WebAssembly er ikkje støtta i nettlesaren din eller er ikkje aktivert. WebAssembly er påkravd for å bruke Bitwarden-appen.",
+    "message": "WebAssembly er ikkje støtta i nettlesaren din eller er ikkje aktivert. WebAssembly er påkravd for å bruke Edge IT Vault-appen.",
     "description": "'WebAssembly' is a technical term and should not be translated."
   },
   "showMore": {
@@ -8042,7 +8042,7 @@
     "message": "Feil: Kan ikkje dekryptere"
   },
   "removeMasterPasswordForOrgUserKeyConnector": {
-    "message": "Organisasjonen din brukar ikkje lenger hovudpassord for å logge inn på Bitwarden. Stadfest organisasjonen og domenet for å halde fram."
+    "message": "Organisasjonen din brukar ikkje lenger hovudpassord for å logge inn på Edge IT Vault. Stadfest organisasjonen og domenet for å halde fram."
   },
   "continueWithLogIn": {
     "message": "Hald fram med innlogging"
@@ -8128,7 +8128,7 @@
     "message": "Set ein opplåsingsmetode for å endre tidsavbrotshandlinga di"
   },
   "sessionTimeoutSuppressedByConnectedDevice": {
-    "message": "Handsama av Bitwarden-skrivebordsappen. Opne skrivebordsappen for å redigere."
+    "message": "Handsama av Edge IT Vault-skrivebordsappen. Opne skrivebordsappen for å redigere."
   },
   "percentageCompleted": {
     "message": "$PERCENT$% fullført",
@@ -8224,20 +8224,20 @@
     "message": "Skriv inn fleire e-postar ved å skilje dei med komma."
   },
   "emailPlaceholder": {
-    "message": "brukar@bitwarden.com , brukar@acme.com"
+    "message": "brukar@edgeitky.com , brukar@acme.com"
   },
   "emailPlaceholderMultiple": {
-    "message": "brukar@bitwarden.com, brukar@acme.com"
+    "message": "brukar@edgeitky.com, brukar@acme.com"
   },
   "downloadBitwardenApps": {
-    "message": "Last ned Bitwarden-appar"
+    "message": "Last ned Edge IT Vault-appar"
   },
   "emailProtected": {
     "message": "E-post verna"
   },
   "sendPasswordHelperText": {
     "message": "Personar må skrive inn passordet for å sjå denne Senden",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "userVerificationFailed": {
     "message": "Brukarstadfesting mislykkast."
@@ -8249,7 +8249,7 @@
     "message": "Synchronize unlock with desktop"
   },
   "syncUnlockWithDesktopDescription1": {
-    "message": "The Bitwarden browser extension and desktop app lock and unlock together. Biometrics will be used if available."
+    "message": "The Edge IT Vault browser extension and desktop app lock and unlock together. Biometrics will be used if available."
   },
   "sharedUnlockUnavailableUntrustedDevice": {
     "message": "Delt opplåsing er ikkje tilgjengeleg fordi du valde å ikkje hugse denne eininga. Prøv å logge inn igjen for å aktivere denne innstillinga."
@@ -8258,13 +8258,13 @@
     "message": "Nytt løyve naudsynt"
   },
   "sharedUnlockDesktopPermissionDesc": {
-    "message": "For å bruke delt opplåsing treng Bitwarden løyve til å kommunisere med skrivebordsappen. Når du held fram, vil nettlesaren din be deg godkjenne det."
+    "message": "For å bruke delt opplåsing treng Edge IT Vault løyve til å kommunisere med skrivebordsappen. Når du held fram, vil nettlesaren din be deg godkjenne det."
   },
   "sharedUnlockDesktopPermissionWarning": {
-    "message": "Bitwarden vil låse og laste på nytt. Etter at du godkjenner, lastar utvidinga på nytt og vil låse kvelven din."
+    "message": "Edge IT Vault vil låse og laste på nytt. Etter at du godkjenner, lastar utvidinga på nytt og vil låse kvelven din."
   },
   "biometricPermissionDesc": {
-    "message": "For å bruke biometrisk opplåsing treng Bitwarden løyve til å kommunisere med skrivebordsappen. Når du held fram, vil nettlesaren din be deg godkjenne det."
+    "message": "For å bruke biometrisk opplåsing treng Edge IT Vault løyve til å kommunisere med skrivebordsappen. Når du held fram, vil nettlesaren din be deg godkjenne det."
   },
   "enterMonth": {
     "message": "Skriv inn månad."
@@ -8387,7 +8387,7 @@
   },
   "sendCreated": {
     "message": "Send oppretta",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "numericInputError": {
     "message": "Inndata må vere numerisk"
@@ -8422,26 +8422,26 @@
   },
   "sendNotCompliantWithYourOrgsPolicy": {
     "message": "Ikkje i samsvar med organisasjonens Send-retningslinje",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDisabledNonCompliantBannerMessage": {
     "message": "For å redigere denne Senden, lag ein kopi. Dersom denne Senden kan utløpe på den sette slettedatoen, er inga handling naudsynt",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "makeACopy": {
     "message": "Lag ein kopi"
   },
   "orgDoesNotAllowTextSends": {
     "message": "Tekst-sendar er ikkje tillatne for organisasjonen din",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "orgDoesNotAllowFileSends": {
     "message": "Fil-sendar er ikkje tillatne for organisasjonen din",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendWillAutomaticallyExpire": {
     "message": "Denne Senden vil automatisk utløpe på den sette slettedatoen",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "errorImportingMyItemsMultiCollection": {
     "message": "Du kan ikkje importere element til Mine element som er del av fleire samlingar"
@@ -8767,15 +8767,15 @@
     "message": "Unable to determine item ID"
   },
   "newExperienceDialogTitle": {
-    "message": "Bitwarden has a new look",
+    "message": "Edge IT Vault has a new look",
     "description": "Title of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogDesc": {
-    "message": "Better experience, same trusted security. The Bitwarden vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
+    "message": "Better experience, same trusted security. The Edge IT Vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
     "description": "Body copy of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogImgAlt": {
-    "message": "A preview of the redesigned Bitwarden vault.",
+    "message": "A preview of the redesigned Edge IT Vault.",
     "description": "Alt text for the screenshot shown in the dialog that introduces the redesigned vault."
   },
   "exploreTheNewVault": {

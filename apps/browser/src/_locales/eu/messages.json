@@ -1,20 +1,20 @@
 {
   "appName": {
-    "message": "Bitwarden"
+    "message": "Edge IT Vault"
   },
   "appLogoLabel": {
-    "message": "Bitwardenen logoa"
+    "message": "Edge IT Vaulten logoa"
   },
   "extName": {
-    "message": "Bitwarden pasahitz kudeatzailea",
+    "message": "Edge IT Vault pasahitz kudeatzailea",
     "description": "Extension name, MUST be less than 40 characters (Safari restriction)"
   },
   "extNameBeta": {
-    "message": "Bitwarden Password Manager Beta",
+    "message": "Edge IT Vault Beta",
     "description": "Extension name for the beta channel, MUST be less than 40 characters (Safari restriction)"
   },
   "extDesc": {
-    "message": "Etxean, lanean edo bidean, Bitwardenek zure pasahitz, giltz orokor edo informazio delikatua erraz gordetzen du",
+    "message": "Etxean, lanean edo bidean, Edge IT Vaultek zure pasahitz, giltz orokor edo informazio delikatua erraz gordetzen du",
     "description": "Extension description, MUST be less than 112 characters (Safari restriction)"
   },
   "loginOrCreateNewAccount": {
@@ -27,7 +27,7 @@
     "message": "Sortu kontua"
   },
   "newToBitwarden": {
-    "message": "Berria Bitwardenen?"
+    "message": "Berria Edge IT Vaulten?"
   },
   "logInWithPasskey": {
     "message": "Sartu giltz orokorrarekin"
@@ -324,22 +324,22 @@
     "message": "Web aplikaziora jarraitu?"
   },
   "continueToWebAppDesc": {
-    "message": "Esploratu zure Bitwarden kontuaren funtzio gehiago web-aplikazioan."
+    "message": "Esploratu zure Edge IT Vault kontuaren funtzio gehiago web-aplikazioan."
   },
   "continueToHelpCenter": {
     "message": "Jarraitu Laguntza Zentrora?"
   },
   "continueToHelpCenterDesc": {
-    "message": "Ikasi gehiago Bitwarden nola erabili Laguntza Zentroan."
+    "message": "Ikasi gehiago Edge IT Vault nola erabili Laguntza Zentroan."
   },
   "continueToBrowserExtensionStore": {
     "message": "Jarraitu nabigatzailearen luzapenen dendara?"
   },
   "continueToBrowserExtensionStoreDesc": {
-    "message": "Lagundu besteei Bitwarden egokia den jakiten. Bisitatu zure nabigatzailearen luzapenen denda eta utzi balorazioa orain."
+    "message": "Lagundu besteei Edge IT Vault egokia den jakiten. Bisitatu zure nabigatzailearen luzapenen denda eta utzi balorazioa orain."
   },
   "changeMasterPasswordOnWebConfirmation": {
-    "message": "Zure master pasahitza Bitwarden web aplikazioan alda dezakezu."
+    "message": "Zure master pasahitza Edge IT Vault web aplikazioan alda dezakezu."
   },
   "fingerprintPhrase": {
     "message": "Hatz-marka digitalaren esaldia",
@@ -356,43 +356,43 @@
     "message": "Itxi saioa"
   },
   "aboutBitwarden": {
-    "message": "Bitwardeni buruz"
+    "message": "Edge IT Vaulti buruz"
   },
   "about": {
     "message": "Honi buruz"
   },
   "moreFromBitwarden": {
-    "message": "Gehiago Bitwarden-etik"
+    "message": "Gehiago Edge IT Vault-etik"
   },
   "continueToBitwardenDotCom": {
-    "message": "Jarraitu bitwarden.com-era?"
+    "message": "Jarraitu edgeitky.com-era?"
   },
   "bitwardenForBusiness": {
-    "message": "Bitwarden Enpresentzat"
+    "message": "Edge IT Vault Enpresentzat"
   },
   "bitwardenAuthenticator": {
-    "message": "Bitwarden Authenticator"
+    "message": "Edge IT Vault Authenticator"
   },
   "continueToAuthenticatorPageDesc": {
-    "message": "Bitwarden Authenticator-ek autentifikatzaile gakoak gordetzen eta TOTP kodeak sortzen ditu 2 urratseko egiaztapen fluxuetarako. Ikasi gehiago bitwarden.com webgunean."
+    "message": "Edge IT Vault Authenticator-ek autentifikatzaile gakoak gordetzen eta TOTP kodeak sortzen ditu 2 urratseko egiaztapen fluxuetarako. Ikasi gehiago edgeitky.com webgunean."
   },
   "bitwardenSecretsManager": {
-    "message": "Bitwarden Secrets Manager"
+    "message": "Edge IT Vault Secrets Manager"
   },
   "continueToSecretsManagerPageDesc": {
-    "message": "Modu seguruan gorde, kudeatu eta partekatu garatzaileen sekretuak Bitwarden Secrets Manager-ekin. Ikasi gehiago bitwarden.com webgunean."
+    "message": "Modu seguruan gorde, kudeatu eta partekatu garatzaileen sekretuak Edge IT Vault Secrets Manager-ekin. Ikasi gehiago edgeitky.com webgunean."
   },
   "passwordlessDotDev": {
     "message": "Passwordless.dev"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Sortu saio-hasiera esperientzia leun eta seguruak pasahitz tradizionalik gabe Passwordless.dev-rekin. Ikasi gehiago bitwarden.com webgunean."
+    "message": "Sortu saio-hasiera esperientzia leun eta seguruak pasahitz tradizionalik gabe Passwordless.dev-rekin. Ikasi gehiago edgeitky.com webgunean."
   },
   "freeBitwardenFamilies": {
-    "message": "Doako Bitwarden Familiak"
+    "message": "Doako Edge IT Vault Familiak"
   },
   "freeBitwardenFamiliesPageDesc": {
-    "message": "Doako Bitwarden Familiak jasotzeko eskubidea duzu. Trukatu eskaintza hau gaur web aplikazioan."
+    "message": "Doako Edge IT Vault Familiak jasotzeko eskubidea duzu. Trukatu eskaintza hau gaur web aplikazioan."
   },
   "version": {
     "message": "\nBertsioa"
@@ -458,13 +458,13 @@
     "message": "Laguntza eta iritziak"
   },
   "helpCenter": {
-    "message": "Bitwarden Laguntza zentroa"
+    "message": "Edge IT Vault Laguntza zentroa"
   },
   "communityForums": {
-    "message": "Esploratu Bitwarden komunitatearen foroak"
+    "message": "Esploratu Edge IT Vault komunitatearen foroak"
   },
   "contactSupport": {
-    "message": "Jarri harremanetan Bitwardeneko laguntza taldearekin"
+    "message": "Jarri harremanetan Edge IT Vaulteko laguntza taldearekin"
   },
   "sync": {
     "message": "Sinkronizatu"
@@ -486,7 +486,7 @@
     "message": "Automatikoki pasahitz sendo eta bakarrak sortzen ditu zure saio-hasieratarako."
   },
   "bitWebVaultApp": {
-    "message": "Bitwarden web aplikazioa"
+    "message": "Edge IT Vault web aplikazioa"
   },
   "select": {
     "message": "Hautatu"
@@ -864,8 +864,8 @@
     "message": "Deskargatu eta gero partekatu diagnostiko-txostena honekin"
   },
   "bitwardenSupport": {
-    "message": "Bitwarden laguntza",
-    "description": "Link text following the troubleshooting description sentence. 'Bitwarden' should not be translated."
+    "message": "Edge IT Vault laguntza",
+    "description": "Link text following the troubleshooting description sentence. 'Edge IT Vault' should not be translated."
   },
   "download": {
     "message": "Deskargatu"
@@ -906,7 +906,7 @@
       },
       "hostname": {
         "content": "$2",
-        "example": "bitwarden.com"
+        "example": "vault.edgeitky.com"
       }
     }
   },
@@ -918,7 +918,7 @@
     "placeholders": {
       "host": {
         "content": "$1",
-        "example": "vault.bitwarden.com"
+        "example": "vault.edgeitky.com"
       }
     }
   },
@@ -1081,10 +1081,10 @@
     "message": "Egin 2 urratseko egiaztapena jariakorra"
   },
   "totpHelper": {
-    "message": "Bitwarden-ek 2 urratseko egiaztapen-kodeak gorde eta bete ditzake. Kopiatu eta itsatsi gakoa eremu honetan."
+    "message": "Edge IT Vault-ek 2 urratseko egiaztapen-kodeak gorde eta bete ditzake. Kopiatu eta itsatsi gakoa eremu honetan."
   },
   "totpHelperWithCapture": {
-    "message": "Bitwarden-ek 2 urratseko egiaztapen-kodeak gorde eta bete ditzake. Hautatu kamera ikonoa webgune honen autentifikatzailearen QR kodearen pantaila-argazkia egiteko, edo kopiatu eta itsatsi gakoa eremu honetan."
+    "message": "Edge IT Vault-ek 2 urratseko egiaztapen-kodeak gorde eta bete ditzake. Hautatu kamera ikonoa webgune honen autentifikatzailearen QR kodearen pantaila-argazkia egiteko, edo kopiatu eta itsatsi gakoa eremu honetan."
   },
   "learnMoreAboutAuthenticators": {
     "message": "Ikasi gehiago autentifikatzaileei buruz"
@@ -1171,10 +1171,10 @@
     "message": "Sartu izen bat."
   },
   "twoStepLoginConfirmation": {
-    "message": "Bi urratseko saio hasiera dela eta, zure kontua seguruagoa da, beste aplikazio/gailu batekin saioa hastea eskatzen baitizu; adibidez, segurtasun-gako, autentifikazio-aplikazio, SMS, telefono dei edo email bidez. Bi urratseko saio hasiera bitwarden.com webgunean aktibatu daiteke. Orain joan nahi duzu webgunera?"
+    "message": "Bi urratseko saio hasiera dela eta, zure kontua seguruagoa da, beste aplikazio/gailu batekin saioa hastea eskatzen baitizu; adibidez, segurtasun-gako, autentifikazio-aplikazio, SMS, telefono dei edo email bidez. Bi urratseko saio hasiera edgeitky.com webgunean aktibatu daiteke. Orain joan nahi duzu webgunera?"
   },
   "twoStepLoginConfirmationContent": {
-    "message": "Egin zure kontua seguruagoa bi urratseko saio-hasiera Bitwarden web aplikazioan konfiguratuz."
+    "message": "Egin zure kontua seguruagoa bi urratseko saio-hasiera Edge IT Vault web aplikazioan konfiguratuz."
   },
   "twoStepLoginConfirmationTitle": {
     "message": "Jarraitu web aplikaziora?"
@@ -1225,7 +1225,7 @@
   },
   "addDomain": {
     "message": "Gehitu domeinua",
-    "description": "'Domain' here refers to an internet domain name (e.g. 'bitwarden.com') and the message in whole described the act of putting a domain value into the context."
+    "description": "'Domain' here refers to an internet domain name (e.g. 'edgeitky.com') and the message in whole described the act of putting a domain value into the context."
   },
   "addedItem": {
     "message": "Elementua gehituta"
@@ -1333,7 +1333,7 @@
     "message": "Joan ezarpenera"
   },
   "notificationAddDesc": {
-    "message": "Bitwardenek pasahitz hau gogoratu beharko lizuke?"
+    "message": "Edge IT Vaultek pasahitz hau gogoratu beharko lizuke?"
   },
   "notificationAddSave": {
     "message": "Gorde"
@@ -1369,11 +1369,11 @@
     }
   },
   "notificationLoginSaveConfirmation": {
-    "message": "Bitwarden-en gordeta.",
+    "message": "Edge IT Vault-en gordeta.",
     "description": "Shown to user after item is saved."
   },
   "notificationLoginUpdatedConfirmation": {
-    "message": "Bitwarden-en eguneratuta.",
+    "message": "Edge IT Vault-en eguneratuta.",
     "description": "Shown to user after item is updated."
   },
   "selectItemAriaLabel": {
@@ -1471,13 +1471,13 @@
     "message": "Eskatu pasagako berriak gordetzea edo zure kutxan gordetako pasagakoekin saioa hastea. Saioa hasita duten kontu guztiei aplikatzen zaie."
   },
   "notificationChangeDesc": {
-    "message": "Bitwardenen pasahitz hau eguneratu nahi duzu?"
+    "message": "Edge IT Vaulten pasahitz hau eguneratu nahi duzu?"
   },
   "notificationChangeSave": {
     "message": "Eguneratu"
   },
   "notificationUnlockDesc": {
-    "message": "Desblokeatu zure Bitwarden kutxa autobetetze-eskaera osatzeko."
+    "message": "Desblokeatu zure Edge IT Vault kutxa autobetetze-eskaera osatzeko."
   },
   "notificationUnlock": {
     "message": "Desblokeatu"
@@ -1786,10 +1786,10 @@
     "message": "Pasahitz hau fitxategi hau esportatzeko eta inportatzeko erabiliko da"
   },
   "accountRestrictedOptionDescription": {
-    "message": "Erabili zure kontuaren zifratze-gakoa, zure kontuaren erabiltzaile-izenetik eta Master Pasahitzetik eratorria, esportazioa zifratzeko eta inportazioa uneko Bitwarden kontura mugatzeko."
+    "message": "Erabili zure kontuaren zifratze-gakoa, zure kontuaren erabiltzaile-izenetik eta Master Pasahitzetik eratorria, esportazioa zifratzeko eta inportazioa uneko Edge IT Vault kontura mugatzeko."
   },
   "passwordProtectedOptionDescription": {
-    "message": "Ezarri fitxategiko pasahitz bat esportazioa zifratzeko eta edozein Bitwarden kontutara inportatzeko pasahitza deszifratzeko erabiliz."
+    "message": "Ezarri fitxategiko pasahitz bat esportazioa zifratzeko eta edozein Edge IT Vault kontutara inportatzeko pasahitza deszifratzeko erabiliz."
   },
   "exportTypeHeading": {
     "message": "Esportazio mota"
@@ -1818,7 +1818,7 @@
     "message": "Esportazio honek zure datuak zifratzen ditu zure kontuaren zifratze-gakoa erabiliz. Inoiz zure kontuko zifratze-gakoa aldatuz gero, berriro esportatu beharko duzu, ezin izango baituzu fitxategi hori deszifratu."
   },
   "encExportAccountWarningDesc": {
-    "message": "Kontua zifratzeko gakoak Bitwarden erabiltzaile bakoitzarentzako bakarrik dira; beraz, ezin da inportatu beste kontu batean zifratutako esportazio bat."
+    "message": "Kontua zifratzeko gakoak Edge IT Vault erabiltzaile bakoitzarentzako bakarrik dira; beraz, ezin da inportatu beste kontu batean zifratutako esportazio bat."
   },
   "exportMasterPassword": {
     "message": "Sartu pasahitz nagusia kutxa gotorreko datuak esportatzeko."
@@ -1842,7 +1842,7 @@
     "message": "Gehitu partekatutako karpeta"
   },
   "bitwardenForBusinessPageDesc": {
-    "message": "Bitwarden Enpresentzat-ek zure kutxako elementuak beste batzuekin partekatzeko aukera ematen dizu erakunde bat erabiliz. Ikasi gehiago bitwarden.com webgunean."
+    "message": "Edge IT Vault Enpresentzat-ek zure kutxako elementuak beste batzuekin partekatzeko aukera ematen dizu erakunde bat erabiliz. Ikasi gehiago edgeitky.com webgunean."
   },
   "moveToOrganization": {
     "message": "Mugitu erakundera"
@@ -1996,7 +1996,7 @@
     "message": "Bazkidetza kudeatu"
   },
   "premiumManageAlert": {
-    "message": "Zure bazkidetza bitwarden.com webguneko kutxa gotorrean kudeatu dezakezu. Orain bisitatu nahi duzu webgunea?"
+    "message": "Zure bazkidetza edgeitky.com webguneko kutxa gotorrean kudeatu dezakezu. Orain bisitatu nahi duzu webgunea?"
   },
   "premiumRefresh": {
     "message": "Eguneratu bazkidetza"
@@ -2044,7 +2044,7 @@
     "message": "Premium erosi"
   },
   "premiumPurchaseAlertV2": {
-    "message": "Premium zure kontu-ezarpenetatik eros dezakezu Bitwarden web aplikazioan."
+    "message": "Premium zure kontu-ezarpenetatik eros dezakezu Edge IT Vault web aplikazioan."
   },
   "premiumFeatures": {
     "message": "Eguneratu Premiumera eta jaso:"
@@ -2150,8 +2150,8 @@
     "message": "Autentifikazio aplikazioa"
   },
   "authenticatorAppDescV2": {
-    "message": "Sartu Bitwarden Authenticator bezalako autentifikatzaile aplikazio batek sortutako kodea.",
-    "description": "'Bitwarden Authenticator' is a product name and should not be translated."
+    "message": "Sartu Edge IT Vault Authenticator bezalako autentifikatzaile aplikazio batek sortutako kodea.",
+    "description": "'Edge IT Vault Authenticator' is a product name and should not be translated."
   },
   "yubiKeyTitleV2": {
     "message": "Yubico OTP segurtasun-gakoa"
@@ -2183,7 +2183,7 @@
     "message": "Ostatze ingurune propioa"
   },
   "selfHostedBaseUrlHint": {
-    "message": "Zehaztu zure instalazio lokaleko Bitwarden-en oinarrizko URLa. Adibidea: https://bitwarden.company.com"
+    "message": "Zehaztu zure instalazio lokaleko Edge IT Vault-en oinarrizko URLa. Adibidea: https://vault.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "Konfigurazio aurreraturako, zerbitzu bakoitzaren oinarrizko URLa independenteki zehaztu dezakezu."
@@ -2236,7 +2236,7 @@
     "message": "Aurkitu autobetetze-iradokizunak erraz"
   },
   "autofillSpotlightDesc": {
-    "message": "Itzali zure nabigatzailearen autobetetze-ezarpenak, Bitwarden-ekin gatazkan ez daitezen."
+    "message": "Itzali zure nabigatzailearen autobetetze-ezarpenak, Edge IT Vault-ekin gatazkan ez daitezen."
   },
   "turnOffBrowserAutofill": {
     "message": "Itzali $BROWSER$ autobetetzea",
@@ -2293,7 +2293,7 @@
     "message": "Erakutsi autobetetze-iradokizunak formulario-eremuetan"
   },
   "howDoesBitwardenProtectFromPhishing": {
-    "message": "Nola babesten du Bitwarden-ek zure datuak phishing-etik?"
+    "message": "Nola babesten du Edge IT Vault-ek zure datuak phishing-etik?"
   },
   "currentWebsite": {
     "message": "Uneko webgunea"
@@ -3202,7 +3202,7 @@
     "message": "Pasahitz nagusi ahula"
   },
   "weakMasterPasswordDesc": {
-    "message": "Aukeratu duzun pasahitza ahula da. Pasahitz nagusi sendo bat (edo pasaesaldi bat) erabili beharko zenuke Bitwarden kontua behar bezala babesteko. Ziur zaude pasahitz nagusi hau erabili nahi duzula?"
+    "message": "Aukeratu duzun pasahitza ahula da. Pasahitz nagusi sendo bat (edo pasaesaldi bat) erabili beharko zenuke Edge IT Vault kontua behar bezala babesteko. Ziur zaude pasahitz nagusi hau erabili nahi duzula?"
   },
   "rotateAccountEncKey": {
     "message": "Baita nire kontuaren zifratze-gakoa biratu"
@@ -3214,7 +3214,7 @@
     "message": "Ziur zaude zure kontuaren zifratze-gakoa biratu nahi duzula?"
   },
   "updateEncryptionKeyWarning": {
-    "message": "Zure zifratze-gakoa eguneratu ondoren, oraingo Bitwarden aplikazio guztietan (hala nola mugikorreko aplikazioa edo nabigatzailearen luzapenak) saioa amaitu eta berriro hasi behar duzu. Saioa amaitu eta berriro hasten ez baduzu (zure zifratze-gako berria deskargatzen duena), datuak hondatu daitezke. Automatikoki saioa amaitzen saiatuko gara, baina atzeratu daiteke."
+    "message": "Zure zifratze-gakoa eguneratu ondoren, oraingo Edge IT Vault aplikazio guztietan (hala nola mugikorreko aplikazioa edo nabigatzailearen luzapenak) saioa amaitu eta berriro hasi behar duzu. Saioa amaitu eta berriro hasten ez baduzu (zure zifratze-gako berria deskargatzen duena), datuak hondatu daitezke. Automatikoki saioa amaitzen saiatuko gara, baina atzeratu daiteke."
   },
   "updateEncryptionKeyAccountExportWarning": {
     "message": "Gorde dituzun kontura mugatutako esportazioak baliogabeak bihurtuko dira."
@@ -3242,10 +3242,10 @@
     "message": "Ezarri PINa"
   },
   "setYourPinCode": {
-    "message": "Ezarri zure PIN kodea Bitwarden desblokeatzeko. Zure PIN-aren konfigurazioa berrezarriko da, noizbait aplikaziotik erabat saioa ixten baduzu."
+    "message": "Ezarri zure PIN kodea Edge IT Vault desblokeatzeko. Zure PIN-aren konfigurazioa berrezarriko da, noizbait aplikaziotik erabat saioa ixten baduzu."
   },
   "setPinCode": {
-    "message": "PIN hau Bitwarden desblokeatzeko erabil dezakezu. Zure PINa berrezarriko da aplikaziotik guztiz saioa amaitzen baduzu."
+    "message": "PIN hau Edge IT Vault desblokeatzeko erabil dezakezu. Zure PINa berrezarriko da aplikaziotik guztiz saioa amaitzen baduzu."
   },
   "pinRequired": {
     "message": "PIN-a beharrezkoa da."
@@ -3266,7 +3266,7 @@
     "message": "Mahaigainaren aldetiko berrespenaren zain"
   },
   "awaitDesktopDesc": {
-    "message": "Mesedez, egiaztatu biometrikoen erabilera Mahaigaineko Bitwarden aplikazioan, nabigatzailerako biometrikoak gaitzeko."
+    "message": "Mesedez, egiaztatu biometrikoen erabilera Mahaigaineko Edge IT Vault aplikazioan, nabigatzailerako biometrikoak gaitzeko."
   },
   "lockWithMasterPassOnRestart": {
     "message": "Nabigatzailea berrabiaraztean pasahitz nagusiarekin blokeatu"
@@ -3381,7 +3381,7 @@
     "message": "Formularioa zure gordetako saio-hasieraren URIaren domeinu ezberdin batean ostatatzen da. Aukeratu Ados autobetetzeko, edo Utzi gelditzeko."
   },
   "autofillIframeWarningTip": {
-    "message": "Etorkizunean abisu hau saihesteko, gorde URI hau, $HOSTNAME$, gune honetarako zure Bitwarden saio-hasierako elementuan.",
+    "message": "Etorkizunean abisu hau saihesteko, gorde URI hau, $HOSTNAME$, gune honetarako zure Edge IT Vault saio-hasierako elementuan.",
     "placeholders": {
       "hostname": {
         "content": "$1",
@@ -3390,7 +3390,7 @@
     }
   },
   "topLayerHijackWarning": {
-    "message": "Orri hau Bitwarden esperientziarekin interferitzen ari da. Bitwarden lineako menua aldi baterako desgaitu da segurtasun-neurri gisa."
+    "message": "Orri hau Edge IT Vault esperientziarekin interferitzen ari da. Edge IT Vault lineako menua aldi baterako desgaitu da segurtasun-neurri gisa."
   },
   "setMasterPassword": {
     "message": "Ezarri pasahitz nagusia"
@@ -3447,7 +3447,7 @@
     "message": "Zure pasahitz nagusi berriak ez ditu baldintzak betetzen."
   },
   "receiveMarketingEmails": {
-    "message": "Jaso Bitwarden-en eguneraketak zure sarrera-ontzian."
+    "message": "Jaso Edge IT Vault-en eguneraketak zure sarrera-ontzian."
   },
   "unsubscribe": {
     "message": "Harpidetza utzi"
@@ -3492,13 +3492,13 @@
     "message": "Nabigatzailearen integrazioa ez dago gaituta"
   },
   "desktopIntegrationDisabledDesc": {
-    "message": "Nabigatzailearen integrazioa ez dago gaituta mahaigaineko Bitwarden aplikazioan. Mesedez, gaitu mahaigaineko aplikazioko ezarpenetan."
+    "message": "Nabigatzailearen integrazioa ez dago gaituta mahaigaineko Edge IT Vault aplikazioan. Mesedez, gaitu mahaigaineko aplikazioko ezarpenetan."
   },
   "startDesktopTitle": {
-    "message": "Hasi mahaigaineko Bitwarden aplikazioa"
+    "message": "Hasi mahaigaineko Edge IT Vault aplikazioa"
   },
   "startDesktopDesc": {
-    "message": "Biometria bidez desblokeatu aurretik mahaigaineko Bitwarden aplikazioak hasita egon behar du."
+    "message": "Biometria bidez desblokeatu aurretik mahaigaineko Edge IT Vault aplikazioak hasita egon behar du."
   },
   "errorEnableBiometricTitle": {
     "message": "Ezin izan da biometria gaitu"
@@ -3552,13 +3552,13 @@
     "message": "Biometriak huts egin du"
   },
   "biometricsFailedDesc": {
-    "message": "Biometria ezin da osatu, kontuan hartu master pasahitz bat erabiltzea edo saioa amaitzea. Honek jarraitzen badu, mesedez, jarri harremanetan Bitwarden laguntzarekin."
+    "message": "Biometria ezin da osatu, kontuan hartu master pasahitz bat erabiltzea edo saioa amaitzea. Honek jarraitzen badu, mesedez, jarri harremanetan Edge IT Vault laguntzarekin."
   },
   "nativeMessagingPermissionErrorTitle": {
     "message": "Baimena ez da eman"
   },
   "nativeMessagingPermissionErrorDesc": {
-    "message": "Bitwarden mahaigaineko aplikazioarekin komunikatzeko baimenik gabe ezin dugu biometria eskaini nabigatzailearen luzapenean. Mesedez, saiatu berriro."
+    "message": "Edge IT Vault mahaigaineko aplikazioarekin komunikatzeko baimenik gabe ezin dugu biometria eskaini nabigatzailearen luzapenean. Mesedez, saiatu berriro."
   },
   "nativeMessagingPermissionSidebarTitle": {
     "message": "Baimen-eskaeraren errorea"
@@ -3595,7 +3595,7 @@
     "message": "Kanporatutako domeinuak"
   },
   "excludedDomainsDesc": {
-    "message": "Bitwardenek ez du eskatuko domeinu horietarako saio-hasierako xehetasunak gordetzea. Orrialdea eguneratu behar duzu aldaketek eragina izan dezaten."
+    "message": "Edge IT Vaultek ez du eskatuko domeinu horietarako saio-hasierako xehetasunak gordetzea. Orrialdea eguneratu behar duzu aldaketek eragina izan dezaten."
   },
   "blockedDomainsDesc": {
     "message": "Autobetetzea eta beste erlazionatutako funtzioak ez dira webgune hauetan eskainiko. Orria freskatu behar duzu aldaketak indarrean jartzeko."
@@ -3727,24 +3727,24 @@
     "message": "Arriskuan dauden saio-hasieren zerrenda baten ilustrazioa."
   },
   "welcomeDialogGraphicAlt": {
-    "message": "Bitwarden kutxa orriaren diseinuaren ilustrazioa."
+    "message": "Edge IT Vault kutxa orriaren diseinuaren ilustrazioa."
   },
   "generatePasswordSlideDesc": {
-    "message": "Azkar sortu pasahitz sendo eta bakarra Bitwarden autobetetze-menuarekin arriskuan dagoen gunean.",
+    "message": "Azkar sortu pasahitz sendo eta bakarra Edge IT Vault autobetetze-menuarekin arriskuan dagoen gunean.",
     "description": "Description of the generate password slide on the at-risk password page carousel"
   },
   "generatePasswordSlideImgAltPeriod": {
-    "message": "Bitwarden autobetetze-menuak sortutako pasahitz bat erakusten duen ilustrazioa."
+    "message": "Edge IT Vault autobetetze-menuak sortutako pasahitz bat erakusten duen ilustrazioa."
   },
   "updateInBitwarden": {
-    "message": "Eguneratu Bitwarden-en"
+    "message": "Eguneratu Edge IT Vault-en"
   },
   "updateInBitwardenSlideDesc": {
-    "message": "Bitwarden-ek pasahitza pasahitz-kudeatzailean eguneratzeko eskatuko dizu.",
-    "description": "Description of the update in Bitwarden slide on the at-risk password page carousel"
+    "message": "Edge IT Vault-ek pasahitza pasahitz-kudeatzailean eguneratzeko eskatuko dizu.",
+    "description": "Description of the update in Edge IT Vault slide on the at-risk password page carousel"
   },
   "updateInBitwardenSlideImgAltPeriod": {
-    "message": "Bitwarden-en jakinarazpen baten ilustrazioa, erabiltzaileari saio-hasiera eguneratzeko eskatzen diona."
+    "message": "Edge IT Vault-en jakinarazpen baten ilustrazioa, erabiltzaileari saio-hasiera eguneratzeko eskatzen diona."
   },
   "turnOnAutofill": {
     "message": "Aktibatu autobetetzea"
@@ -3798,11 +3798,11 @@
   },
   "send": {
     "message": "Bidali",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDetails": {
     "message": "Send xehetasunak",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendTypeText": {
     "message": "Testua"
@@ -3815,7 +3815,7 @@
   },
   "allSends": {
     "message": "Send guztiak",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "maxAccessCountReached": {
     "message": "Gehienezko sarbide-kopurua lortu da",
@@ -3835,7 +3835,7 @@
   },
   "copySendLink": {
     "message": "Send esteka kopiatu",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "removePassword": {
     "message": "Kendu pasahitza"
@@ -3848,11 +3848,11 @@
   },
   "deletedSend": {
     "message": "Send-a ezabatua",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendLink": {
     "message": "Send esteka",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "disabled": {
     "message": "Desgaitua"
@@ -3862,26 +3862,26 @@
   },
   "deleteSend": {
     "message": "Ezabatu Send-a",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deleteSendConfirmation": {
     "message": "Ziur al zaude Send hau ezabatu nahi duzula?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deleteSendPermanentConfirmation": {
     "message": "Ziur zaude Send hau behin betiko ezabatu nahi duzula?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "editSend": {
     "message": "Editatu Send-a",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deletionDate": {
     "message": "Ezabatze data"
   },
   "deletionDateDescV2": {
     "message": "Send behin betiko ezabatuko da data honetan.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "expirationDate": {
     "message": "Iraungitze data"
@@ -3903,38 +3903,38 @@
   },
   "createSend": {
     "message": "Sortu Send berria",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createSendV2": {
     "message": "Sortu Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "newPassword": {
     "message": "Pasahitz berria"
   },
   "sendDisabled": {
     "message": "Send-a desgaitua",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDisabledWarning": {
     "message": "Enpresa-politika baten ondorioz, lehendik dagoen Send-a bakarrik ezaba dezakezu.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createdSend": {
     "message": "Send-a sortua",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createdSendSuccessfully": {
     "message": "Send arrakastaz sortu da!",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInHoursSingle": {
     "message": "Send esteka duen edonorentzat erabilgarri egongo da hurrengo ordubetean.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInHours": {
     "message": "Send esteka duen edonorentzat erabilgarri egongo da hurrengo $HOURS$ orduetan.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "hours": {
         "content": "$1",
@@ -3944,11 +3944,11 @@
   },
   "sendExpiresInDaysSingle": {
     "message": "Send esteka duen edonorentzat erabilgarri egongo da hurrengo egunean.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInDays": {
     "message": "Send esteka duen edonorentzat erabilgarri egongo da hurrengo $DAYS$ egunetan.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "days": {
         "content": "$1",
@@ -3967,7 +3967,7 @@
   },
   "sendCreatedDescriptionV2": {
     "message": "Kopiatu eta partekatu Send esteka hau. Send esteka duen edonorentzat erabilgarri egongo da hurrengo $TIME$ aldian.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3977,7 +3977,7 @@
   },
   "sendCreatedDescriptionPassword": {
     "message": "Kopiatu eta partekatu Send esteka hau. Send esteka duen edonorentzat eta zuk ezarritako pasahitzarentzat erabilgarri egongo da hurrengo $TIME$ aldian.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3987,7 +3987,7 @@
   },
   "sendCreatedDescriptionEmail": {
     "message": "Kopiatu eta partekatu Send esteka hau. Zuk zehaztutako pertsonek ikusi ahal izango dute hurrengo $TIME$ aldian.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3997,11 +3997,11 @@
   },
   "sendLinkCopied": {
     "message": "Send esteka kopiatuta",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "editedSend": {
     "message": "Send-a editatua",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "popOut": {
     "message": "Atera"
@@ -4259,10 +4259,10 @@
     "message": "Errorea autobetetze-datuak lortzean"
   },
   "couldNotDecryptVaultItem": {
-    "message": "Bitwarden-ek ezin izan du behean zerrendatutako kutxako elementua deszifratu. Jarri harremanetan Bitwarden bezero-laguntzarekin eta eman beheko elementu IDa berreskura daitekeen ikusteko."
+    "message": "Edge IT Vault-ek ezin izan du behean zerrendatutako kutxako elementua deszifratu. Jarri harremanetan Edge IT Vault bezero-laguntzarekin eta eman beheko elementu IDa berreskura daitekeen ikusteko."
   },
   "couldNotDecryptVaultItems": {
-    "message": "Bitwarden-ek ezin izan ditu behean zerrendatutako kutxako elementuak deszifratu. Jarri harremanetan Bitwarden bezero-laguntzarekin eta eman beheko elementu IDak berreskura daitezkeen ikusteko."
+    "message": "Edge IT Vault-ek ezin izan ditu behean zerrendatutako kutxako elementuak deszifratu. Jarri harremanetan Edge IT Vault bezero-laguntzarekin eta eman beheko elementu IDak berreskura daitezkeen ikusteko."
   },
   "itemId": {
     "message": "Elementu IDa",
@@ -4372,11 +4372,11 @@
     }
   },
   "forwarderGeneratedBy": {
-    "message": "Bitwarden-ek sortua.",
+    "message": "Edge IT Vault-ek sortua.",
     "description": "Displayed with the address on the forwarding service's configuration screen."
   },
   "forwarderGeneratedByWithWebsite": {
-    "message": "Webgunea: $WEBSITE$. Bitwarden-ek sortua.",
+    "message": "Webgunea: $WEBSITE$. Edge IT Vault-ek sortua.",
     "description": "Displayed with the address on the forwarding service's configuration screen.",
     "placeholders": {
       "WEBSITE": {
@@ -4598,7 +4598,7 @@
     "message": "Jakinarazpen bat bidali da zure gailura."
   },
   "notificationSentDevicePart1": {
-    "message": "Desblokeatu Bitwarden zure gailuan edo"
+    "message": "Desblokeatu Edge IT Vault zure gailuan edo"
   },
   "notificationSentDeviceAnchor": {
     "message": "web aplikazioan"
@@ -4956,11 +4956,11 @@
   },
   "sendsTitleNoItems": {
     "message": "Bidali informazio sentikorra modu seguruan",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendsBodyNoItems": {
     "message": "Partekatu fitxategiak eta datuak modu seguruan edonorekin, edozein plataformatan. Zure informazioa muturretik muturrera zifratuta egongo da esposizioa mugatuz.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "inputRequired": {
     "message": "Sarrera beharrezkoa da."
@@ -5098,15 +5098,15 @@
     "message": "Joan edukira"
   },
   "bitwardenOverlayButton": {
-    "message": "Bitwarden autobetetze-menuaren botoia",
+    "message": "Edge IT Vault autobetetze-menuaren botoia",
     "description": "Page title for the iframe containing the overlay button"
   },
   "toggleBitwardenVaultOverlay": {
-    "message": "Txandakatu Bitwarden autobetetze-menua",
+    "message": "Txandakatu Edge IT Vault autobetetze-menua",
     "description": "Screen reader and tool tip label for the overlay button"
   },
   "bitwardenVault": {
-    "message": "Bitwarden autobetetze-menua",
+    "message": "Edge IT Vault autobetetze-menua",
     "description": "Page title in overlay"
   },
   "unlockYourAccountToViewMatchingLogins": {
@@ -5178,7 +5178,7 @@
     "description": "Screen reader text (aria-label) for new identity button within inline menu"
   },
   "bitwardenOverlayMenuAvailable": {
-    "message": "Bitwarden autobetetze-menua erabilgarri. Sakatu behera gezia hautatzeko.",
+    "message": "Edge IT Vault autobetetze-menua erabilgarri. Sakatu behera gezia hautatzeko.",
     "description": "Screen reader text for announcing when the overlay opens on the page"
   },
   "turnOn": {
@@ -5550,7 +5550,7 @@
     "message": "Secure by design"
   },
   "importDataSecureByDesignBody": {
-    "message": "End-to-end encrypted handoff. Bitwarden never sees your $VENDOR$ login details.",
+    "message": "End-to-end encrypted handoff. Edge IT Vault never sees your $VENDOR$ login details.",
     "placeholders": {
       "vendor": {
         "content": "$1",
@@ -5725,7 +5725,7 @@
     "description": "Followed by a literal filename (my_passwords.json) rendered as code."
   },
   "importGnomeInstructionsFileHere": {
-    "message": "fitxategia hemen Bitwarden-era.",
+    "message": "fitxategia hemen Edge IT Vault-era.",
     "description": "Follows the my_passwords.json filename."
   },
   "importPasswordagentInstructions": {
@@ -6392,7 +6392,7 @@
     "message": "Kontu aktiboa"
   },
   "bitwardenAccount": {
-    "message": "Bitwarden kontua"
+    "message": "Edge IT Vault kontua"
   },
   "availableAccounts": {
     "message": "Eskuragarri dauden kontuak"
@@ -6438,8 +6438,8 @@
     "description": "Label indicating the most common import formats"
   },
   "uriMatchDefaultStrategyHint": {
-    "message": "URI bat etortzearen detekzioa da Bitwarden-ek autobetetze-iradokizunak nola identifikatzen dituen.",
-    "description": "Explains to the user that URI match detection determines how Bitwarden suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
+    "message": "URI bat etortzearen detekzioa da Edge IT Vault-ek autobetetze-iradokizunak nola identifikatzen dituen.",
+    "description": "Explains to the user that URI match detection determines how Edge IT Vault suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
   },
   "regExAdvancedOptionWarning": {
     "message": "\"Adierazpen erregularra\" aukera aurreratua da, kredentzialak agertzeko arrisku handiagoa duena.",
@@ -6482,24 +6482,24 @@
     "description": "Body content for dialog which asks if the user wants to proceed to the browser's keyboard shortcut settings page"
   },
   "overrideDefaultBrowserAutofillTitle": {
-    "message": "Egin Bitwarden zure pasahitz-kudeatzaile lehenetsia?",
+    "message": "Egin Edge IT Vault zure pasahitz-kudeatzaile lehenetsia?",
     "description": "Dialog title facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutofillDescription": {
-    "message": "Aukera hau ez ikusteak gatazkak eragin ditzake Bitwarden autobetetze-iradokizunen eta zure nabigatzailearen artean.",
+    "message": "Aukera hau ez ikusteak gatazkak eragin ditzake Edge IT Vault autobetetze-iradokizunen eta zure nabigatzailearen artean.",
     "description": "Dialog message facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutoFillSettings": {
-    "message": "Egin Bitwarden zure pasahitz-kudeatzaile lehenetsia",
+    "message": "Egin Edge IT Vault zure pasahitz-kudeatzaile lehenetsia",
     "description": "Label for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerCalloutTitle": {
     "message": "Hobetu zure autobetetze-esperientzia",
-    "description": "Title for the callout that prompts users to set Bitwarden as their default password manager"
+    "description": "Title for the callout that prompts users to set Edge IT Vault as their default password manager"
   },
   "defaultPasswordManagerCalloutDesc": {
-    "message": "$BROWSER$ nabigatzaileari baimena emateko eskatuko zaizu Bitwarden zure pasahitz-kudeatzaile lehenetsi gisa ezartzeko.",
-    "description": "Description for the callout that prompts users to set Bitwarden as their default password manager",
+    "message": "$BROWSER$ nabigatzaileari baimena emateko eskatuko zaizu Edge IT Vault zure pasahitz-kudeatzaile lehenetsi gisa ezartzeko.",
+    "description": "Description for the callout that prompts users to set Edge IT Vault as their default password manager",
     "placeholders": {
       "browser": {
         "content": "$1",
@@ -6508,11 +6508,11 @@
     }
   },
   "privacyPermissionAdditionNotGrantedTitle": {
-    "message": "Ezin izan da Bitwarden pasahitz-kudeatzaile lehenetsi gisa ezarri",
+    "message": "Ezin izan da Edge IT Vault pasahitz-kudeatzaile lehenetsi gisa ezarri",
     "description": "Title for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "privacyPermissionAdditionNotGrantedDescription": {
-    "message": "Nabigatzailearen pribatutasun-baimenak eman behar dizkiozu Bitwarden-i pasahitz-kudeatzaile lehenetsi gisa ezartzeko.",
+    "message": "Nabigatzailearen pribatutasun-baimenak eman behar dizkiozu Edge IT Vault-i pasahitz-kudeatzaile lehenetsi gisa ezartzeko.",
     "description": "Description for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "makeDefault": {
@@ -6520,11 +6520,11 @@
     "description": "Button text for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerPromptTitle": {
-    "message": "Egin Bitwarden zure nabigatzailearen pasahitz-kudeatzaile lehenetsia"
+    "message": "Egin Edge IT Vault zure nabigatzailearen pasahitz-kudeatzaile lehenetsia"
   },
   "defaultPasswordManagerPromptTitleV2": {
-    "message": "Egin Bitwarden zure pasahitz-kudeatzaile lehenetsia",
-    "description": "Label for the setting to make Bitwarden the default password manager"
+    "message": "Egin Edge IT Vault zure pasahitz-kudeatzaile lehenetsia",
+    "description": "Label for the setting to make Edge IT Vault the default password manager"
   },
   "defaultPasswordManagerSettingHintV2": {
     "message": "Itzali nabigatzailearen autobetetze-ezarpenak gatazkak saihesteko.",
@@ -6535,13 +6535,13 @@
     "description": "Link text to browser autofill settings in the default password manager setting hint."
   },
   "defaultPasswordManagerPromptStep2AfterAllow": {
-    "message": "nabigatzailearen gonbitetik Bitwarden-i zure ezarpenak aldatzeko baimena emateko."
+    "message": "nabigatzailearen gonbitetik Edge IT Vault-i zure ezarpenak aldatzeko baimena emateko."
   },
   "defaultPasswordManagerPromptStep3": {
     "message": "Zure nabigatzailearen barneko pasahitz-kudeatzailea itzaliko dugu saio-hasiera esperientzia segurua goza dezazun."
   },
   "defaultPasswordManagerSuccessToast": {
-    "message": "Bitwarden zure nabigatzailearen pasahitz-kudeatzaile lehenetsi bihurtu da"
+    "message": "Edge IT Vault zure nabigatzailearen pasahitz-kudeatzaile lehenetsi bihurtu da"
   },
   "allow": {
     "message": "Baimendu",
@@ -6952,16 +6952,16 @@
     "message": "Deskargatu eranskina"
   },
   "downloadBitwarden": {
-    "message": "Deskargatu Bitwarden"
+    "message": "Deskargatu Edge IT Vault"
   },
   "downloadBitwardenOnAllDevices": {
-    "message": "Deskargatu Bitwarden gailu guztietan"
+    "message": "Deskargatu Edge IT Vault gailu guztietan"
   },
   "getTheMobileApp": {
     "message": "Lortu mugikorreko aplikazioa"
   },
   "getTheMobileAppDesc": {
-    "message": "Zure pasahitzak edonon atzitu Bitwarden mugikorreko aplikazioarekin."
+    "message": "Zure pasahitzak edonon atzitu Edge IT Vault mugikorreko aplikazioarekin."
   },
   "getTheDesktopApp": {
     "message": "Lortu mahaigaineko aplikazioa"
@@ -6970,7 +6970,7 @@
     "message": "Atzitu zure kutxa nabigatzailerik gabe, eta gero konfiguratu biometria bidezko desblokeoa mahaigaineko aplikazioan eta nabigatzailearen luzapenean desblokeoa bizkortzeko."
   },
   "downloadFromBitwardenNow": {
-    "message": "Deskargatu bitwarden.com-etik orain"
+    "message": "Deskargatu edgeitky.com-etik orain"
   },
   "getItOnGooglePlay": {
     "message": "Lortu Google Play-n"
@@ -7401,15 +7401,15 @@
   },
   "fileSends": {
     "message": "Fitxategi Sendak",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "textSends": {
     "message": "Testu Sendak",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "itemSends": {
     "message": "Elementu Sendak",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "accountActions": {
     "message": "Kontu-ekintzak"
@@ -7514,10 +7514,10 @@
     "message": "Biometria bidezko desblokeoa ez dago erabilgarri sistemako fitxategiak gaizki konfiguratuta daudelako."
   },
   "biometricsStatusHelptextDesktopDisconnected": {
-    "message": "Biometria bidezko desblokeoa ez dago erabilgarri Bitwarden mahaigaineko aplikazioa itxita dagoelako."
+    "message": "Biometria bidezko desblokeoa ez dago erabilgarri Edge IT Vault mahaigaineko aplikazioa itxita dagoelako."
   },
   "biometricsStatusHelptextNotEnabledInDesktop": {
-    "message": "Biometria bidezko desblokeoa ez dago erabilgarri $EMAIL$-rentzat gaituta ez dagoelako Bitwarden mahaigaineko aplikazioan.",
+    "message": "Biometria bidezko desblokeoa ez dago erabilgarri $EMAIL$-rentzat gaituta ez dagoelako Edge IT Vault mahaigaineko aplikazioan.",
     "placeholders": {
       "email": {
         "content": "$1",
@@ -7549,8 +7549,8 @@
     "description": "Notification message for when a password has been regenerated"
   },
   "saveToBitwarden": {
-    "message": "Gorde Bitwarden-en",
-    "description": "Confirmation message for saving a login to Bitwarden"
+    "message": "Gorde Edge IT Vault-en",
+    "description": "Confirmation message for saving a login to Edge IT Vault"
   },
   "spaceCharacterDescriptor": {
     "message": "Zuriunea",
@@ -7793,13 +7793,13 @@
     "message": "Use folders to organize vault items. They're just for you. No one else will see or use them."
   },
   "introCarouselLabel": {
-    "message": "Ongi etorri Bitwarden-era"
+    "message": "Ongi etorri Edge IT Vault-era"
   },
   "securityPrioritized": {
     "message": "Segurtasuna, lehentasunez"
   },
   "securityPrioritizedBody": {
-    "message": "Gorde saio-hasierak, txartelak eta identitateak zure kutxa seguruan. Bitwarden-ek zero-ezagutza eta muturretik muturrera zifratzea erabiltzen du zuretzat garrantzitsua dena babesteko."
+    "message": "Gorde saio-hasierak, txartelak eta identitateak zure kutxa seguruan. Edge IT Vault-ek zero-ezagutza eta muturretik muturrera zifratzea erabiltzen du zuretzat garrantzitsua dena babesteko."
   },
   "quickLogin": {
     "message": "Saio-hasiera azkarra eta erraza"
@@ -7817,7 +7817,7 @@
     "message": "Zure datuak, behar dituzunean eta behar dituzun tokian"
   },
   "secureDevicesBody": {
-    "message": "Gorde mugarik gabeko pasahitzak mugarik gabeko gailuetan Bitwarden mugikor, nabigatzaile eta mahaigaineko aplikazioekin."
+    "message": "Gorde mugarik gabeko pasahitzak mugarik gabeko gailuetan Edge IT Vault mugikor, nabigatzaile eta mahaigaineko aplikazioekin."
   },
   "nudgeBadgeAria": {
     "message": "Jakinarazpen 1"
@@ -7826,7 +7826,7 @@
     "message": "Inportatu lehendik dauden pasahitzak"
   },
   "emptyVaultNudgeBody": {
-    "message": "Erabili inportatzailea saio-hasierak Bitwarden-era azkar transferitzeko eskuz gehitu gabe."
+    "message": "Erabili inportatzailea saio-hasierak Edge IT Vault-era azkar transferitzeko eskuz gehitu gabe."
   },
   "emptyVaultNudgeButton": {
     "message": "Inportatu orain"
@@ -7945,7 +7945,7 @@
     "message": "Ezartzen honi buruz"
   },
   "permitCipherDetailsDescription": {
-    "message": "Bitwarden-ek gordetako saio-hasierako URIak erabiliko ditu zein ikono edo pasahitza aldatzeko URL erabili behar den identifikatzeko zure esperientzia hobetzeko. Ez da informaziorik biltzen edo gordetzen zerbitzu hau erabiltzen duzunean."
+    "message": "Edge IT Vault-ek gordetako saio-hasierako URIak erabiliko ditu zein ikono edo pasahitza aldatzeko URL erabili behar den identifikatzeko zure esperientzia hobetzeko. Ez da informaziorik biltzen edo gordetzen zerbitzu hau erabiltzen duzunean."
   },
   "showQuickCopyActionsDetailsDescription": {
     "message": "Gehitu 3 kopia azkarreko botoi elementuen ondoan zure erabiltzaile-izena, pasahitza edo egiaztapen-kodea arbelean kopiatzeko."
@@ -7954,7 +7954,7 @@
     "message": "Ez duzu orri hau ikusteko baimenik. Saiatu beste kontu batekin saioa hasten."
   },
   "wasmNotSupported": {
-    "message": "WebAssembly ez da onartzen zure nabigatzailean edo ez dago gaituta. WebAssembly beharrezkoa da Bitwarden aplikazioa erabiltzeko.",
+    "message": "WebAssembly ez da onartzen zure nabigatzailean edo ez dago gaituta. WebAssembly beharrezkoa da Edge IT Vault aplikazioa erabiltzeko.",
     "description": "'WebAssembly' is a technical term and should not be translated."
   },
   "showMore": {
@@ -8042,7 +8042,7 @@
     "message": "Errorea: Ezin da deszifratu"
   },
   "removeMasterPasswordForOrgUserKeyConnector": {
-    "message": "Zure erakundeak jada ez ditu master pasahitzak erabiltzen Bitwarden-en saioa hasteko. Jarraitzeko, egiaztatu erakundea eta domeinua."
+    "message": "Zure erakundeak jada ez ditu master pasahitzak erabiltzen Edge IT Vault-en saioa hasteko. Jarraitzeko, egiaztatu erakundea eta domeinua."
   },
   "continueWithLogIn": {
     "message": "Jarraitu saioa hastearekin"
@@ -8128,7 +8128,7 @@
     "message": "Ezarri desblokeatze-metodo bat zure denbora-mugako ekintza aldatzeko"
   },
   "sessionTimeoutSuppressedByConnectedDevice": {
-    "message": "Bitwarden mahaigaineko aplikazioak kudeatzen du. Ireki mahaigaineko aplikazioa editatzeko."
+    "message": "Edge IT Vault mahaigaineko aplikazioak kudeatzen du. Ireki mahaigaineko aplikazioa editatzeko."
   },
   "percentageCompleted": {
     "message": "$PERCENT$% osatuta",
@@ -8224,20 +8224,20 @@
     "message": "Sartu hainbat helbide elektroniko komarekin bereizita."
   },
   "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
+    "message": "user@edgeitky.com , user@acme.com"
   },
   "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
+    "message": "user@edgeitky.com, user@acme.com"
   },
   "downloadBitwardenApps": {
-    "message": "Deskargatu Bitwarden aplikazioak"
+    "message": "Deskargatu Edge IT Vault aplikazioak"
   },
   "emailProtected": {
     "message": "Helbide elektronikoa babestuta"
   },
   "sendPasswordHelperText": {
     "message": "Pertsonak pasahitza sartu beharko dute Send hau ikusteko",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "userVerificationFailed": {
     "message": "Erabiltzailearen egiaztapenak huts egin du."
@@ -8249,7 +8249,7 @@
     "message": "Synchronize unlock with desktop"
   },
   "syncUnlockWithDesktopDescription1": {
-    "message": "The Bitwarden browser extension and desktop app lock and unlock together. Biometrics will be used if available."
+    "message": "The Edge IT Vault browser extension and desktop app lock and unlock together. Biometrics will be used if available."
   },
   "sharedUnlockUnavailableUntrustedDevice": {
     "message": "Partekatutako desblokeoa ez dago erabilgarri gailu hau gogoratzea aukeratu ez duzulako. Ezartzen hau gaitzeko, saiatu berriro saioa hasten."
@@ -8258,13 +8258,13 @@
     "message": "Baimen berria behar da"
   },
   "sharedUnlockDesktopPermissionDesc": {
-    "message": "Partekatutako desblokeoa erabiltzeko, Bitwarden-ek mahaigaineko aplikazioarekin komunikatzeko baimena behar du. Jarraitzen duzunean, zure nabigatzaileak onartzeko eskatuko dizu."
+    "message": "Partekatutako desblokeoa erabiltzeko, Edge IT Vault-ek mahaigaineko aplikazioarekin komunikatzeko baimena behar du. Jarraitzen duzunean, zure nabigatzaileak onartzeko eskatuko dizu."
   },
   "sharedUnlockDesktopPermissionWarning": {
-    "message": "Bitwarden blokeatu eta birkargatuko da. Onartu ondoren, luzapenak birkargatu eta zure kutxa blokeatuko du."
+    "message": "Edge IT Vault blokeatu eta birkargatuko da. Onartu ondoren, luzapenak birkargatu eta zure kutxa blokeatuko du."
   },
   "biometricPermissionDesc": {
-    "message": "Biometria bidezko desblokeoa erabiltzeko, Bitwarden-ek mahaigaineko aplikazioarekin komunikatzeko baimena behar du. Jarraitzen duzunean, zure nabigatzaileak onartzeko eskatuko dizu."
+    "message": "Biometria bidezko desblokeoa erabiltzeko, Edge IT Vault-ek mahaigaineko aplikazioarekin komunikatzeko baimena behar du. Jarraitzen duzunean, zure nabigatzaileak onartzeko eskatuko dizu."
   },
   "enterMonth": {
     "message": "Sartu hilabetea."
@@ -8387,7 +8387,7 @@
   },
   "sendCreated": {
     "message": "Send sortuta",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "numericInputError": {
     "message": "Sarrera zenbakizkoa izan behar da"
@@ -8422,26 +8422,26 @@
   },
   "sendNotCompliantWithYourOrgsPolicy": {
     "message": "Ez da zure erakundearen Send politikarekin bat egiten",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDisabledNonCompliantBannerMessage": {
     "message": "Send hau editatzeko, egin kopia bat. Send hau ezarritako ezabaketa-datan iraungi badaiteke, ez da ekintzarik behar",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "makeACopy": {
     "message": "Egin kopia bat"
   },
   "orgDoesNotAllowTextSends": {
     "message": "Testu Sendak ez dira onartzen zure erakunderako",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "orgDoesNotAllowFileSends": {
     "message": "Fitxategi Sendak ez dira onartzen zure erakunderako",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendWillAutomaticallyExpire": {
     "message": "Send hau automatikoki iraungiko da ezarritako ezabaketa-datan",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "errorImportingMyItemsMultiCollection": {
     "message": "Ezin dituzu bilduma anitzetako parte diren elementuak Nire Elementuetara inportatu"
@@ -8767,15 +8767,15 @@
     "message": "Unable to determine item ID"
   },
   "newExperienceDialogTitle": {
-    "message": "Bitwarden has a new look",
+    "message": "Edge IT Vault has a new look",
     "description": "Title of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogDesc": {
-    "message": "Better experience, same trusted security. The Bitwarden vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
+    "message": "Better experience, same trusted security. The Edge IT Vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
     "description": "Body copy of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogImgAlt": {
-    "message": "A preview of the redesigned Bitwarden vault.",
+    "message": "A preview of the redesigned Edge IT Vault.",
     "description": "Alt text for the screenshot shown in the dialog that introduces the redesigned vault."
   },
   "exploreTheNewVault": {

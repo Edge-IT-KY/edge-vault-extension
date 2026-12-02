@@ -1,20 +1,20 @@
 {
   "appName": {
-    "message": "Bitwarden"
+    "message": "Edge IT Vault"
   },
   "appLogoLabel": {
-    "message": "Bitwarden logo"
+    "message": "Edge IT Vault logo"
   },
   "extName": {
-    "message": "Bitwarden Password Manager",
+    "message": "Edge IT Vault",
     "description": "Extension name, MUST be less than 40 characters (Safari restriction)"
   },
   "extNameBeta": {
-    "message": "Bitwarden Password Manager Beta",
+    "message": "Edge IT Vault Beta",
     "description": "Extension name for the beta channel, MUST be less than 40 characters (Safari restriction)"
   },
   "extDesc": {
-    "message": "Kod kuće, na poslu ili u pokretu, Bitwarden lako štiti vaše lozinke, ključeve za prijavu i osjetljive podatke.",
+    "message": "Kod kuće, na poslu ili u pokretu, Edge IT Vault lako štiti vaše lozinke, ključeve za prijavu i osjetljive podatke.",
     "description": "Extension description, MUST be less than 112 characters (Safari restriction)"
   },
   "loginOrCreateNewAccount": {
@@ -27,7 +27,7 @@
     "message": "Napravi račun"
   },
   "newToBitwarden": {
-    "message": "Novi u Bitwardenu?"
+    "message": "Novi u Edge IT Vaultu?"
   },
   "logInWithPasskey": {
     "message": "Prijavi se s pristupnim ključem"
@@ -324,22 +324,22 @@
     "message": "Nastaviti na web aplikaciju?"
   },
   "continueToWebAppDesc": {
-    "message": "Istražite više funkcija svog Bitwarden računa na web aplikaciji."
+    "message": "Istražite više funkcija svog Edge IT Vault računa na web aplikaciji."
   },
   "continueToHelpCenter": {
     "message": "Nastaviti na Centar za pomoć?"
   },
   "continueToHelpCenterDesc": {
-    "message": "Saznajte više o tome kako koristiti Bitwarden u Centru za pomoć."
+    "message": "Saznajte više o tome kako koristiti Edge IT Vault u Centru za pomoć."
   },
   "continueToBrowserExtensionStore": {
     "message": "Nastaviti na trgovinu proširenja preglednika?"
   },
   "continueToBrowserExtensionStoreDesc": {
-    "message": "Pomozite drugima da otkriju je li Bitwarden pravi za njih. Posjetite trgovinu proširenja svog preglednika i ostavite ocjenu sada."
+    "message": "Pomozite drugima da otkriju je li Edge IT Vault pravi za njih. Posjetite trgovinu proširenja svog preglednika i ostavite ocjenu sada."
   },
   "changeMasterPasswordOnWebConfirmation": {
-    "message": "Možete promijeniti svoju glavnu lozinku na Bitwarden web aplikaciji."
+    "message": "Možete promijeniti svoju glavnu lozinku na Edge IT Vault web aplikaciji."
   },
   "fingerprintPhrase": {
     "message": "Fraza otiska prsta",
@@ -356,43 +356,43 @@
     "message": "Odjavi se"
   },
   "aboutBitwarden": {
-    "message": "O Bitwardenu"
+    "message": "O Edge IT Vaultu"
   },
   "about": {
     "message": "O aplikaciji"
   },
   "moreFromBitwarden": {
-    "message": "Više od Bitwardena"
+    "message": "Više od Edge IT Vaulta"
   },
   "continueToBitwardenDotCom": {
-    "message": "Nastaviti na bitwarden.com?"
+    "message": "Nastaviti na edgeitky.com?"
   },
   "bitwardenForBusiness": {
-    "message": "Bitwarden za kompanije"
+    "message": "Edge IT Vault za kompanije"
   },
   "bitwardenAuthenticator": {
-    "message": "Bitwarden Authenticator"
+    "message": "Edge IT Vault Authenticator"
   },
   "continueToAuthenticatorPageDesc": {
-    "message": "Bitwarden Authenticator vam omogućava da pohranite autentifikacijske ključeve i generišete TOTP kodove za tokove verifikacije u dva koraka. Saznajte više na web stranici bitwarden.com"
+    "message": "Edge IT Vault Authenticator vam omogućava da pohranite autentifikacijske ključeve i generišete TOTP kodove za tokove verifikacije u dva koraka. Saznajte više na web stranici edgeitky.com"
   },
   "bitwardenSecretsManager": {
-    "message": "Bitwarden Secrets Manager"
+    "message": "Edge IT Vault Secrets Manager"
   },
   "continueToSecretsManagerPageDesc": {
-    "message": "Sigurno pohranite, upravljajte i dijelite razvojne tajne uz Bitwarden Secrets Manager. Saznajte više na web stranici bitwarden.com."
+    "message": "Sigurno pohranite, upravljajte i dijelite razvojne tajne uz Edge IT Vault Secrets Manager. Saznajte više na web stranici edgeitky.com."
   },
   "passwordlessDotDev": {
     "message": "Passwordless.dev"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Kreirajte glatka i sigurna iskustva prijave bez tradicionalnih lozinki uz Passwordless.dev. Saznajte više na web stranici bitwarden.com."
+    "message": "Kreirajte glatka i sigurna iskustva prijave bez tradicionalnih lozinki uz Passwordless.dev. Saznajte više na web stranici edgeitky.com."
   },
   "freeBitwardenFamilies": {
-    "message": "Besplatni Bitwarden Families"
+    "message": "Besplatni Edge IT Vault Families"
   },
   "freeBitwardenFamiliesPageDesc": {
-    "message": "Ispunjavaate uslove za besplatni Bitwarden Families. Iskoristite ovu ponudu danas u web aplikaciji."
+    "message": "Ispunjavaate uslove za besplatni Edge IT Vault Families. Iskoristite ovu ponudu danas u web aplikaciji."
   },
   "version": {
     "message": "Verzija"
@@ -458,13 +458,13 @@
     "message": "Pomoć i povratne informacije"
   },
   "helpCenter": {
-    "message": "Bitwarden centar za pomoć"
+    "message": "Edge IT Vault centar za pomoć"
   },
   "communityForums": {
-    "message": "Istražite Bitwarden forume zajednice"
+    "message": "Istražite Edge IT Vault forume zajednice"
   },
   "contactSupport": {
-    "message": "Kontaktirajte Bitwarden podršku"
+    "message": "Kontaktirajte Edge IT Vault podršku"
   },
   "sync": {
     "message": "Sinhronizacija"
@@ -486,7 +486,7 @@
     "message": "Automatski generišite snažne, jedinstvene lozinke za svoje prijave."
   },
   "bitWebVaultApp": {
-    "message": "Bitwarden web aplikacija"
+    "message": "Edge IT Vault web aplikacija"
   },
   "select": {
     "message": "Odaberi"
@@ -864,8 +864,8 @@
     "message": "Preuzmite zatim podijelite dijagnostički izvještaj s"
   },
   "bitwardenSupport": {
-    "message": "Bitwarden podrška",
-    "description": "Link text following the troubleshooting description sentence. 'Bitwarden' should not be translated."
+    "message": "Edge IT Vault podrška",
+    "description": "Link text following the troubleshooting description sentence. 'Edge IT Vault' should not be translated."
   },
   "download": {
     "message": "Preuzmi"
@@ -906,7 +906,7 @@
       },
       "hostname": {
         "content": "$2",
-        "example": "bitwarden.com"
+        "example": "vault.edgeitky.com"
       }
     }
   },
@@ -918,7 +918,7 @@
     "placeholders": {
       "host": {
         "content": "$1",
-        "example": "vault.bitwarden.com"
+        "example": "vault.edgeitky.com"
       }
     }
   },
@@ -1081,10 +1081,10 @@
     "message": "Učinite verifikaciju u dva koraka besprijekornom"
   },
   "totpHelper": {
-    "message": "Bitwarden može pohraniti i popuniti kodove za verifikaciju u dva koraka. Kopirajte i zalijepite ključ u ovo polje."
+    "message": "Edge IT Vault može pohraniti i popuniti kodove za verifikaciju u dva koraka. Kopirajte i zalijepite ključ u ovo polje."
   },
   "totpHelperWithCapture": {
-    "message": "Bitwarden može pohraniti i popuniti kodove za verifikaciju u dva koraka. Odaberite ikonu kamere da snimite QR kod autentifikatora ove web stranice ili kopirajte i zalijepite ključ u ovo polje."
+    "message": "Edge IT Vault može pohraniti i popuniti kodove za verifikaciju u dva koraka. Odaberite ikonu kamere da snimite QR kod autentifikatora ove web stranice ili kopirajte i zalijepite ključ u ovo polje."
   },
   "learnMoreAboutAuthenticators": {
     "message": "Saznajte više o autentifikatorima"
@@ -1171,10 +1171,10 @@
     "message": "Unesite naziv."
   },
   "twoStepLoginConfirmation": {
-    "message": "Prijava u dva koraka čini vaš račun sigurnijim zahtijevajući da potvrdite svoju prijavu drugim uređajem kao što je sigurnosni ključ, aplikacija autentifikatora, SMS, telefonski poziv ili e-pošta. Prijava u dva koraka se može postaviti na bitwarden.com web sefu. Želite li posjetiti web stranicu sada?"
+    "message": "Prijava u dva koraka čini vaš račun sigurnijim zahtijevajući da potvrdite svoju prijavu drugim uređajem kao što je sigurnosni ključ, aplikacija autentifikatora, SMS, telefonski poziv ili e-pošta. Prijava u dva koraka se može postaviti na edgeitky.com web sefu. Želite li posjetiti web stranicu sada?"
   },
   "twoStepLoginConfirmationContent": {
-    "message": "Učinite svoj račun sigurnijim postavljanjem prijave u dva koraka u Bitwarden web aplikaciji."
+    "message": "Učinite svoj račun sigurnijim postavljanjem prijave u dva koraka u Edge IT Vault web aplikaciji."
   },
   "twoStepLoginConfirmationTitle": {
     "message": "Nastaviti na web aplikaciju?"
@@ -1225,7 +1225,7 @@
   },
   "addDomain": {
     "message": "Dodaj domenu",
-    "description": "'Domain' here refers to an internet domain name (e.g. 'bitwarden.com') and the message in whole described the act of putting a domain value into the context."
+    "description": "'Domain' here refers to an internet domain name (e.g. 'edgeitky.com') and the message in whole described the act of putting a domain value into the context."
   },
   "addedItem": {
     "message": "Stavka dodana"
@@ -1333,7 +1333,7 @@
     "message": "Skoči na postavku"
   },
   "notificationAddDesc": {
-    "message": "Treba li Bitwarden zapamtiti ovu lozinku za vas?"
+    "message": "Treba li Edge IT Vault zapamtiti ovu lozinku za vas?"
   },
   "notificationAddSave": {
     "message": "Sačuvaj"
@@ -1369,11 +1369,11 @@
     }
   },
   "notificationLoginSaveConfirmation": {
-    "message": "sačuvano u Bitwarden.",
+    "message": "sačuvano u Edge IT Vault.",
     "description": "Shown to user after item is saved."
   },
   "notificationLoginUpdatedConfirmation": {
-    "message": "ažurirano u Bitwarden.",
+    "message": "ažurirano u Edge IT Vault.",
     "description": "Shown to user after item is updated."
   },
   "selectItemAriaLabel": {
@@ -1471,13 +1471,13 @@
     "message": "Pitaj za čuvanje novih pristupnih ključeva ili prijavu s pristupnim ključevima pohranjenim u vašem sefu. Primjenjuje se na sve prijavljene račune."
   },
   "notificationChangeDesc": {
-    "message": "Želite li ažurirati ovu lozinku u Bitwardenu?"
+    "message": "Želite li ažurirati ovu lozinku u Edge IT Vaultu?"
   },
   "notificationChangeSave": {
     "message": "Ažuriraj"
   },
   "notificationUnlockDesc": {
-    "message": "Otključajte svoj Bitwarden sef da završite zahtjev za automatsko popunjavanje."
+    "message": "Otključajte svoj Edge IT Vault sef da završite zahtjev za automatsko popunjavanje."
   },
   "notificationUnlock": {
     "message": "Otključaj"
@@ -1786,10 +1786,10 @@
     "message": "Ova lozinka će se koristiti za izvoz i uvoz ove datoteke"
   },
   "accountRestrictedOptionDescription": {
-    "message": "Koristite ključ za šifrovanje svog računa, izveden iz korisničkog imena i glavne lozinke vašeg računa, da šifrujete izvoz i ograničite uvoz samo na trenutni Bitwarden račun."
+    "message": "Koristite ključ za šifrovanje svog računa, izveden iz korisničkog imena i glavne lozinke vašeg računa, da šifrujete izvoz i ograničite uvoz samo na trenutni Edge IT Vault račun."
   },
   "passwordProtectedOptionDescription": {
-    "message": "Postavite lozinku datoteke da šifrujete izvoz i uvezete ga u bilo koji Bitwarden račun koristeći lozinku za dešifrovanje."
+    "message": "Postavite lozinku datoteke da šifrujete izvoz i uvezete ga u bilo koji Edge IT Vault račun koristeći lozinku za dešifrovanje."
   },
   "exportTypeHeading": {
     "message": "Tip izvoza"
@@ -1818,7 +1818,7 @@
     "message": "Ovaj izvoz šifruje vaše podatke koristeći ključ za šifrovanje vašeg računa. Ako ikada rotirate ključ za šifrovanje svog računa, trebali biste ponovo izvesti jer nećete moći dešifrovati ovu datoteku izvoza."
   },
   "encExportAccountWarningDesc": {
-    "message": "Ključevi za šifrovanje računa su jedinstveni za svaki Bitwarden korisnički račun, tako da ne možete uvesti šifrovani izvoz u drugi račun."
+    "message": "Ključevi za šifrovanje računa su jedinstveni za svaki Edge IT Vault korisnički račun, tako da ne možete uvesti šifrovani izvoz u drugi račun."
   },
   "exportMasterPassword": {
     "message": "Unesite svoju glavnu lozinku da izvezete podatke svog sefa."
@@ -1842,7 +1842,7 @@
     "message": "Dodaj dijeljenu fasciklu"
   },
   "bitwardenForBusinessPageDesc": {
-    "message": "Bitwarden for Business vam omogućava da dijelite stavke svog sefa s drugima koristeći organizaciju. Saznajte više na web stranici bitwarden.com."
+    "message": "Edge IT Vault for Business vam omogućava da dijelite stavke svog sefa s drugima koristeći organizaciju. Saznajte više na web stranici edgeitky.com."
   },
   "moveToOrganization": {
     "message": "Premjesti u organizaciju"
@@ -1996,7 +1996,7 @@
     "message": "Upravljaj članstvom"
   },
   "premiumManageAlert": {
-    "message": "Možete upravljati svojim članstvom na bitwarden.com web sefu. Želite li posjetiti web stranicu sada?"
+    "message": "Možete upravljati svojim članstvom na edgeitky.com web sefu. Želite li posjetiti web stranicu sada?"
   },
   "premiumRefresh": {
     "message": "Osvježi članstvo"
@@ -2044,7 +2044,7 @@
     "message": "Kupi Premium"
   },
   "premiumPurchaseAlertV2": {
-    "message": "Možete kupiti Premium iz postavki svog računa na Bitwarden web aplikaciji."
+    "message": "Možete kupiti Premium iz postavki svog računa na Edge IT Vault web aplikaciji."
   },
   "premiumFeatures": {
     "message": "Nadogradite na Premium i primite:"
@@ -2150,8 +2150,8 @@
     "message": "Aplikacija autentifikatora"
   },
   "authenticatorAppDescV2": {
-    "message": "Unesite kod koji generiše aplikacija autentifikatora kao što je Bitwarden Authenticator.",
-    "description": "'Bitwarden Authenticator' is a product name and should not be translated."
+    "message": "Unesite kod koji generiše aplikacija autentifikatora kao što je Edge IT Vault Authenticator.",
+    "description": "'Edge IT Vault Authenticator' is a product name and should not be translated."
   },
   "yubiKeyTitleV2": {
     "message": "Yubico OTP sigurnosni ključ"
@@ -2183,7 +2183,7 @@
     "message": "Samostalno hostovano okruženje"
   },
   "selfHostedBaseUrlHint": {
-    "message": "Navedite osnovni URL vaše lokalno hostovane Bitwarden instalacije. Primjer: https://bitwarden.company.com"
+    "message": "Navedite osnovni URL vaše lokalno hostovane Edge IT Vault instalacije. Primjer: https://vault.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "Za naprednu konfiguraciju, možete nezavisno navesti osnovni URL svake usluge."
@@ -2236,7 +2236,7 @@
     "message": "Lako pronađite prijedloge za automatsko popunjavanje"
   },
   "autofillSpotlightDesc": {
-    "message": "Isključite postavke automatskog popunjavanja svog preglednika da ne budu u sukobu s Bitwardenom."
+    "message": "Isključite postavke automatskog popunjavanja svog preglednika da ne budu u sukobu s Edge IT Vaultom."
   },
   "turnOffBrowserAutofill": {
     "message": "Isključi $BROWSER$ automatsko popunjavanje",
@@ -2293,7 +2293,7 @@
     "message": "Prikaži prijedloge za automatsko popunjavanje na poljima obrasca"
   },
   "howDoesBitwardenProtectFromPhishing": {
-    "message": "Kako Bitwarden štiti vaše podatke od phishinga?"
+    "message": "Kako Edge IT Vault štiti vaše podatke od phishinga?"
   },
   "currentWebsite": {
     "message": "Trenutna web stranica"
@@ -3202,7 +3202,7 @@
     "message": "Slaba glavna lozinka"
   },
   "weakMasterPasswordDesc": {
-    "message": "Glavna lozinka koju ste odabrali je slaba. Trebali biste koristiti snažnu glavnu lozinku (ili pristupnu frazu) da pravilno zaštitite svoj Bitwarden račun. Jeste li sigurni da želite koristiti ovu glavnu lozinku?"
+    "message": "Glavna lozinka koju ste odabrali je slaba. Trebali biste koristiti snažnu glavnu lozinku (ili pristupnu frazu) da pravilno zaštitite svoj Edge IT Vault račun. Jeste li sigurni da želite koristiti ovu glavnu lozinku?"
   },
   "rotateAccountEncKey": {
     "message": "Također rotiraj ključ za šifrovanje mog računa"
@@ -3214,7 +3214,7 @@
     "message": "Jeste li sigurni da želite rotirati ključ za šifrovanje svog računa?"
   },
   "updateEncryptionKeyWarning": {
-    "message": "Nakon ažuriranja vašeg ključa za šifrovanje, morate se odjaviti i ponovo prijaviti u sve Bitwarden aplikacije koje trenutno koristite (kao što su mobilna aplikacija ili proširenja preglednika). Ako se ne odjavite i ponovo prijavite (što preuzima vaš novi ključ za šifrovanje), može doći do oštećenja podataka. Pokušat ćemo vas automatski odjaviti, međutim, to može biti odgođeno."
+    "message": "Nakon ažuriranja vašeg ključa za šifrovanje, morate se odjaviti i ponovo prijaviti u sve Edge IT Vault aplikacije koje trenutno koristite (kao što su mobilna aplikacija ili proširenja preglednika). Ako se ne odjavite i ponovo prijavite (što preuzima vaš novi ključ za šifrovanje), može doći do oštećenja podataka. Pokušat ćemo vas automatski odjaviti, međutim, to može biti odgođeno."
   },
   "updateEncryptionKeyAccountExportWarning": {
     "message": "Svi izvozi ograničeni na račun koje ste sačuvali postat će nevažeći."
@@ -3242,10 +3242,10 @@
     "message": "Postavi PIN"
   },
   "setYourPinCode": {
-    "message": "Postavite svoj PIN kod za otključavanje Bitwardena. Vaše PIN postavke će se resetovati ako se ikada potpuno odjavite iz aplikacije."
+    "message": "Postavite svoj PIN kod za otključavanje Edge IT Vaulta. Vaše PIN postavke će se resetovati ako se ikada potpuno odjavite iz aplikacije."
   },
   "setPinCode": {
-    "message": "Možete koristiti ovaj PIN za otključavanje Bitwardena. Vaš PIN će se resetovati ako se ikada potpuno odjavite iz aplikacije."
+    "message": "Možete koristiti ovaj PIN za otključavanje Edge IT Vaulta. Vaš PIN će se resetovati ako se ikada potpuno odjavite iz aplikacije."
   },
   "pinRequired": {
     "message": "PIN kod je obavezan."
@@ -3266,7 +3266,7 @@
     "message": "Čekanje potvrde s računara"
   },
   "awaitDesktopDesc": {
-    "message": "Potvrdite korištenjem biometrije u Bitwarden desktop aplikaciji da postavite biometriju za preglednik."
+    "message": "Potvrdite korištenjem biometrije u Edge IT Vault desktop aplikaciji da postavite biometriju za preglednik."
   },
   "lockWithMasterPassOnRestart": {
     "message": "Zaključaj glavnom lozinkom pri ponovnom pokretanju preglednika"
@@ -3381,7 +3381,7 @@
     "message": "Obrazac je hostovan na drugoj domeni od URI-ja vaše sačuvane prijave. Odaberite OK da ipak automatski popunite ili Otkaži da zaustavite."
   },
   "autofillIframeWarningTip": {
-    "message": "Da spriječite ovo upozorenje u budućnosti, sačuvajte ovaj URI, $HOSTNAME$, u svoju Bitwarden stavku prijave za ovu stranicu.",
+    "message": "Da spriječite ovo upozorenje u budućnosti, sačuvajte ovaj URI, $HOSTNAME$, u svoju Edge IT Vault stavku prijave za ovu stranicu.",
     "placeholders": {
       "hostname": {
         "content": "$1",
@@ -3390,7 +3390,7 @@
     }
   },
   "topLayerHijackWarning": {
-    "message": "Ova stranica ometa Bitwarden iskustvo. Bitwarden inline meni je privremeno onemogućen kao sigurnosna mjera."
+    "message": "Ova stranica ometa Edge IT Vault iskustvo. Edge IT Vault inline meni je privremeno onemogućen kao sigurnosna mjera."
   },
   "setMasterPassword": {
     "message": "Postavi glavnu lozinku"
@@ -3447,7 +3447,7 @@
     "message": "Vaša nova glavna lozinka ne ispunjava zahtjeve politike."
   },
   "receiveMarketingEmails": {
-    "message": "Primajte ažuriranja od Bitwardena u svom inboxu."
+    "message": "Primajte ažuriranja od Edge IT Vaulta u svom inboxu."
   },
   "unsubscribe": {
     "message": "Odjavi se"
@@ -3492,13 +3492,13 @@
     "message": "Integracija preglednika nije postavljena"
   },
   "desktopIntegrationDisabledDesc": {
-    "message": "Integracija preglednika nije postavljena u Bitwarden desktop aplikaciji. Postavite je u postavkama unutar desktop aplikacije."
+    "message": "Integracija preglednika nije postavljena u Edge IT Vault desktop aplikaciji. Postavite je u postavkama unutar desktop aplikacije."
   },
   "startDesktopTitle": {
-    "message": "Pokrenite Bitwarden desktop aplikaciju"
+    "message": "Pokrenite Edge IT Vault desktop aplikaciju"
   },
   "startDesktopDesc": {
-    "message": "Bitwarden desktop aplikacija mora biti pokrenuta prije nego što se može koristiti otključavanje biometrijom."
+    "message": "Edge IT Vault desktop aplikacija mora biti pokrenuta prije nego što se može koristiti otključavanje biometrijom."
   },
   "errorEnableBiometricTitle": {
     "message": "Nije moguće postaviti biometriju"
@@ -3552,13 +3552,13 @@
     "message": "Biometrija neuspješna"
   },
   "biometricsFailedDesc": {
-    "message": "Biometrija se ne može završiti, razmotrite korištenje glavne lozinke ili odjavu. Ako se ovo nastavi, kontaktirajte Bitwarden podršku."
+    "message": "Biometrija se ne može završiti, razmotrite korištenje glavne lozinke ili odjavu. Ako se ovo nastavi, kontaktirajte Edge IT Vault podršku."
   },
   "nativeMessagingPermissionErrorTitle": {
     "message": "Dozvola nije pružena"
   },
   "nativeMessagingPermissionErrorDesc": {
-    "message": "Bez dozvole za komunikaciju s Bitwarden Desktop aplikacijom ne možemo pružiti biometriju u proširenju preglednika. Pokušajte ponovo."
+    "message": "Bez dozvole za komunikaciju s Edge IT Vault Desktop aplikacijom ne možemo pružiti biometriju u proširenju preglednika. Pokušajte ponovo."
   },
   "nativeMessagingPermissionSidebarTitle": {
     "message": "Greška zahtjeva za dozvolu"
@@ -3595,7 +3595,7 @@
     "message": "Isključene domene"
   },
   "excludedDomainsDesc": {
-    "message": "Bitwarden neće tražiti čuvanje detalja prijave za ove domene. Morate osvježiti stranicu da promjene stupe na snagu."
+    "message": "Edge IT Vault neće tražiti čuvanje detalja prijave za ove domene. Morate osvježiti stranicu da promjene stupe na snagu."
   },
   "blockedDomainsDesc": {
     "message": "Automatsko popunjavanje i druge povezane funkcije neće biti ponuđene za ove web stranice. Morate osvježiti stranicu da promjene stupe na snagu."
@@ -3727,24 +3727,24 @@
     "message": "Ilustracija liste prijava koje su rizične."
   },
   "welcomeDialogGraphicAlt": {
-    "message": "Ilustracija izgleda Bitwarden stranice sefa."
+    "message": "Ilustracija izgleda Edge IT Vault stranice sefa."
   },
   "generatePasswordSlideDesc": {
-    "message": "Brzo generišite snažnu, jedinstvenu lozinku uz Bitwarden meni za automatsko popunjavanje na rizičnoj stranici.",
+    "message": "Brzo generišite snažnu, jedinstvenu lozinku uz Edge IT Vault meni za automatsko popunjavanje na rizičnoj stranici.",
     "description": "Description of the generate password slide on the at-risk password page carousel"
   },
   "generatePasswordSlideImgAltPeriod": {
-    "message": "Ilustracija Bitwarden menija za automatsko popunjavanje koji prikazuje generisanu lozinku."
+    "message": "Ilustracija Edge IT Vault menija za automatsko popunjavanje koji prikazuje generisanu lozinku."
   },
   "updateInBitwarden": {
-    "message": "Ažuriraj u Bitwardenu"
+    "message": "Ažuriraj u Edge IT Vaultu"
   },
   "updateInBitwardenSlideDesc": {
-    "message": "Bitwarden će vas zatim upitati da ažurirate lozinku u upravitelju lozinkama.",
-    "description": "Description of the update in Bitwarden slide on the at-risk password page carousel"
+    "message": "Edge IT Vault će vas zatim upitati da ažurirate lozinku u upravitelju lozinkama.",
+    "description": "Description of the update in Edge IT Vault slide on the at-risk password page carousel"
   },
   "updateInBitwardenSlideImgAltPeriod": {
-    "message": "Ilustracija Bitwarden obavještenja koje poziva korisnika da ažurira prijavu."
+    "message": "Ilustracija Edge IT Vault obavještenja koje poziva korisnika da ažurira prijavu."
   },
   "turnOnAutofill": {
     "message": "Uključi automatsko popunjavanje"
@@ -3798,11 +3798,11 @@
   },
   "send": {
     "message": "Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDetails": {
     "message": "Detalji Send-a",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendTypeText": {
     "message": "Tekst"
@@ -3815,7 +3815,7 @@
   },
   "allSends": {
     "message": "Svi Send-ovi",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "maxAccessCountReached": {
     "message": "Dostignut maksimalni broj pristupa",
@@ -3835,7 +3835,7 @@
   },
   "copySendLink": {
     "message": "Kopiraj Send link",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "removePassword": {
     "message": "Ukloni lozinku"
@@ -3848,11 +3848,11 @@
   },
   "deletedSend": {
     "message": "Send izbrisan",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendLink": {
     "message": "Send link",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "disabled": {
     "message": "Onemogućeno"
@@ -3862,26 +3862,26 @@
   },
   "deleteSend": {
     "message": "Izbriši Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deleteSendConfirmation": {
     "message": "Jeste li sigurni da želite izbrisati ovaj Send?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deleteSendPermanentConfirmation": {
     "message": "Jeste li sigurni da želite trajno izbrisati ovaj Send?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "editSend": {
     "message": "Uredi Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deletionDate": {
     "message": "Datum brisanja"
   },
   "deletionDateDescV2": {
     "message": "Send će biti trajno izbrisan na ovaj datum.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "expirationDate": {
     "message": "Datum isteka"
@@ -3903,38 +3903,38 @@
   },
   "createSend": {
     "message": "Novi Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createSendV2": {
     "message": "Kreiraj Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "newPassword": {
     "message": "Nova lozinka"
   },
   "sendDisabled": {
     "message": "Send uklonjen",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDisabledWarning": {
     "message": "Zbog enterprise politike, možete samo izbrisati postojeći Send.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createdSend": {
     "message": "Send kreiran",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createdSendSuccessfully": {
     "message": "Send uspješno kreiran!",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInHoursSingle": {
     "message": "Send će biti dostupan svakome s linkom sljedećih 1 sat.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInHours": {
     "message": "Send će biti dostupan svakome s linkom sljedećih $HOURS$ sati.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "hours": {
         "content": "$1",
@@ -3944,11 +3944,11 @@
   },
   "sendExpiresInDaysSingle": {
     "message": "Send će biti dostupan svakome s linkom sljedećih 1 dan.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInDays": {
     "message": "Send će biti dostupan svakome s linkom sljedećih $DAYS$ dana.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "days": {
         "content": "$1",
@@ -3967,7 +3967,7 @@
   },
   "sendCreatedDescriptionV2": {
     "message": "Kopirajte i podijelite ovaj Send link. Send će biti dostupan svakome s linkom sljedećih $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3977,7 +3977,7 @@
   },
   "sendCreatedDescriptionPassword": {
     "message": "Kopirajte i podijelite ovaj Send link. Send će biti dostupan svakome s linkom i lozinkom koju ste postavili sljedećih $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3987,7 +3987,7 @@
   },
   "sendCreatedDescriptionEmail": {
     "message": "Kopirajte i podijelite ovaj Send link. Mogu ga vidjeti osobe koje ste naveli sljedećih $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3997,11 +3997,11 @@
   },
   "sendLinkCopied": {
     "message": "Send link kopiran",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "editedSend": {
     "message": "Send sačuvan",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "popOut": {
     "message": "Izdvoji"
@@ -4259,10 +4259,10 @@
     "message": "Greška pri dobavljanju podataka za automatsko popunjavanje"
   },
   "couldNotDecryptVaultItem": {
-    "message": "Bitwarden nije mogao dešifrovati stavku sefa navedenu ispod. Kontaktirajte Bitwarden korisničku podršku i navedite ID stavke ispod da vidite može li se povratiti."
+    "message": "Edge IT Vault nije mogao dešifrovati stavku sefa navedenu ispod. Kontaktirajte Edge IT Vault korisničku podršku i navedite ID stavke ispod da vidite može li se povratiti."
   },
   "couldNotDecryptVaultItems": {
-    "message": "Bitwarden nije mogao dešifrovati stavke sefa navedene ispod. Kontaktirajte Bitwarden korisničku podršku i navedite ID-ove stavki ispod da vidite mogu li se povratiti."
+    "message": "Edge IT Vault nije mogao dešifrovati stavke sefa navedene ispod. Kontaktirajte Edge IT Vault korisničku podršku i navedite ID-ove stavki ispod da vidite mogu li se povratiti."
   },
   "itemId": {
     "message": "ID stavke",
@@ -4372,11 +4372,11 @@
     }
   },
   "forwarderGeneratedBy": {
-    "message": "Generisao Bitwarden.",
+    "message": "Generisao Edge IT Vault.",
     "description": "Displayed with the address on the forwarding service's configuration screen."
   },
   "forwarderGeneratedByWithWebsite": {
-    "message": "Web stranica: $WEBSITE$. Generisao Bitwarden.",
+    "message": "Web stranica: $WEBSITE$. Generisao Edge IT Vault.",
     "description": "Displayed with the address on the forwarding service's configuration screen.",
     "placeholders": {
       "WEBSITE": {
@@ -4598,7 +4598,7 @@
     "message": "Obavještenje je poslano na vaš uređaj."
   },
   "notificationSentDevicePart1": {
-    "message": "Otključajte Bitwarden na svom uređaju ili na"
+    "message": "Otključajte Edge IT Vault na svom uređaju ili na"
   },
   "notificationSentDeviceAnchor": {
     "message": "web aplikaciji"
@@ -4956,11 +4956,11 @@
   },
   "sendsTitleNoItems": {
     "message": "Sigurno šaljite osjetljive informacije",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendsBodyNoItems": {
     "message": "Sigurno dijelite datoteke i podatke s bilo kim, na bilo kojoj platformi. Vaše informacije će ostati end-to-end šifrovane uz ograničeno izlaganje.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "inputRequired": {
     "message": "Unos je obavezan."
@@ -5098,15 +5098,15 @@
     "message": "Preskoči na sadržaj"
   },
   "bitwardenOverlayButton": {
-    "message": "Dugme Bitwarden menija za automatsko popunjavanje",
+    "message": "Dugme Edge IT Vault menija za automatsko popunjavanje",
     "description": "Page title for the iframe containing the overlay button"
   },
   "toggleBitwardenVaultOverlay": {
-    "message": "Prebaci Bitwarden meni za automatsko popunjavanje",
+    "message": "Prebaci Edge IT Vault meni za automatsko popunjavanje",
     "description": "Screen reader and tool tip label for the overlay button"
   },
   "bitwardenVault": {
-    "message": "Bitwarden meni za automatsko popunjavanje",
+    "message": "Edge IT Vault meni za automatsko popunjavanje",
     "description": "Page title in overlay"
   },
   "unlockYourAccountToViewMatchingLogins": {
@@ -5178,7 +5178,7 @@
     "description": "Screen reader text (aria-label) for new identity button within inline menu"
   },
   "bitwardenOverlayMenuAvailable": {
-    "message": "Bitwarden meni za automatsko popunjavanje dostupan. Pritisnite strelicu dolje da odaberete.",
+    "message": "Edge IT Vault meni za automatsko popunjavanje dostupan. Pritisnite strelicu dolje da odaberete.",
     "description": "Screen reader text for announcing when the overlay opens on the page"
   },
   "turnOn": {
@@ -5550,7 +5550,7 @@
     "message": "Secure by design"
   },
   "importDataSecureByDesignBody": {
-    "message": "End-to-end encrypted handoff. Bitwarden never sees your $VENDOR$ login details.",
+    "message": "End-to-end encrypted handoff. Edge IT Vault never sees your $VENDOR$ login details.",
     "placeholders": {
       "vendor": {
         "content": "$1",
@@ -5725,7 +5725,7 @@
     "description": "Followed by a literal filename (my_passwords.json) rendered as code."
   },
   "importGnomeInstructionsFileHere": {
-    "message": "datoteku ovdje u Bitwarden.",
+    "message": "datoteku ovdje u Edge IT Vault.",
     "description": "Follows the my_passwords.json filename."
   },
   "importPasswordagentInstructions": {
@@ -6392,7 +6392,7 @@
     "message": "Aktivan račun"
   },
   "bitwardenAccount": {
-    "message": "Bitwarden račun"
+    "message": "Edge IT Vault račun"
   },
   "availableAccounts": {
     "message": "Dostupni računi"
@@ -6438,8 +6438,8 @@
     "description": "Label indicating the most common import formats"
   },
   "uriMatchDefaultStrategyHint": {
-    "message": "Prepoznavanje podudaranja URI-ja je način na koji Bitwarden identifikuje prijedloge za automatsko popunjavanje.",
-    "description": "Explains to the user that URI match detection determines how Bitwarden suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
+    "message": "Prepoznavanje podudaranja URI-ja je način na koji Edge IT Vault identifikuje prijedloge za automatsko popunjavanje.",
+    "description": "Explains to the user that URI match detection determines how Edge IT Vault suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
   },
   "regExAdvancedOptionWarning": {
     "message": "\"Regularni izraz\" je napredna opcija s povećanim rizikom od izlaganja akreditiva.",
@@ -6482,24 +6482,24 @@
     "description": "Body content for dialog which asks if the user wants to proceed to the browser's keyboard shortcut settings page"
   },
   "overrideDefaultBrowserAutofillTitle": {
-    "message": "Postaviti Bitwarden kao zadani upravitelj lozinkama?",
+    "message": "Postaviti Edge IT Vault kao zadani upravitelj lozinkama?",
     "description": "Dialog title facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutofillDescription": {
-    "message": "Ignoriranje ove opcije može uzrokovati sukobe između Bitwarden prijedloga za automatsko popunjavanje i onih vašeg preglednika.",
+    "message": "Ignoriranje ove opcije može uzrokovati sukobe između Edge IT Vault prijedloga za automatsko popunjavanje i onih vašeg preglednika.",
     "description": "Dialog message facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutoFillSettings": {
-    "message": "Postavite Bitwarden kao zadani upravitelj lozinkama",
+    "message": "Postavite Edge IT Vault kao zadani upravitelj lozinkama",
     "description": "Label for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerCalloutTitle": {
     "message": "Poboljšajte svoje iskustvo automatskog popunjavanja",
-    "description": "Title for the callout that prompts users to set Bitwarden as their default password manager"
+    "description": "Title for the callout that prompts users to set Edge IT Vault as their default password manager"
   },
   "defaultPasswordManagerCalloutDesc": {
-    "message": "Bit ćete zamoljeni da odobrite $BROWSER$ dozvolu preglednika da postavite Bitwarden kao svoj zadani upravitelj lozinkama.",
-    "description": "Description for the callout that prompts users to set Bitwarden as their default password manager",
+    "message": "Bit ćete zamoljeni da odobrite $BROWSER$ dozvolu preglednika da postavite Edge IT Vault kao svoj zadani upravitelj lozinkama.",
+    "description": "Description for the callout that prompts users to set Edge IT Vault as their default password manager",
     "placeholders": {
       "browser": {
         "content": "$1",
@@ -6508,11 +6508,11 @@
     }
   },
   "privacyPermissionAdditionNotGrantedTitle": {
-    "message": "Nije moguće postaviti Bitwarden kao zadani upravitelj lozinkama",
+    "message": "Nije moguće postaviti Edge IT Vault kao zadani upravitelj lozinkama",
     "description": "Title for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "privacyPermissionAdditionNotGrantedDescription": {
-    "message": "Morate odobriti dozvole privatnosti preglednika Bitwardenu da ga postavite kao zadani upravitelj lozinkama.",
+    "message": "Morate odobriti dozvole privatnosti preglednika Edge IT Vaultu da ga postavite kao zadani upravitelj lozinkama.",
     "description": "Description for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "makeDefault": {
@@ -6520,11 +6520,11 @@
     "description": "Button text for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerPromptTitle": {
-    "message": "Postavite Bitwarden kao zadani upravitelj lozinkama svog preglednika"
+    "message": "Postavite Edge IT Vault kao zadani upravitelj lozinkama svog preglednika"
   },
   "defaultPasswordManagerPromptTitleV2": {
-    "message": "Postavite Bitwarden kao svoj zadani upravitelj lozinkama",
-    "description": "Label for the setting to make Bitwarden the default password manager"
+    "message": "Postavite Edge IT Vault kao svoj zadani upravitelj lozinkama",
+    "description": "Label for the setting to make Edge IT Vault the default password manager"
   },
   "defaultPasswordManagerSettingHintV2": {
     "message": "Isključite postavke automatskog popunjavanja preglednika da izbjegnete sukobe.",
@@ -6535,13 +6535,13 @@
     "description": "Link text to browser autofill settings in the default password manager setting hint."
   },
   "defaultPasswordManagerPromptStep2AfterAllow": {
-    "message": "iz upita preglednika da date Bitwardenu dozvolu za promjenu vaših postavki."
+    "message": "iz upita preglednika da date Edge IT Vaultu dozvolu za promjenu vaših postavki."
   },
   "defaultPasswordManagerPromptStep3": {
     "message": "Isključit ćemo ugrađeni upravitelj lozinkama vašeg preglednika da možete uživati u sigurnom iskustvu prijave."
   },
   "defaultPasswordManagerSuccessToast": {
-    "message": "Bitwarden je postavljen kao vaš zadani upravitelj lozinkama preglednika"
+    "message": "Edge IT Vault je postavljen kao vaš zadani upravitelj lozinkama preglednika"
   },
   "allow": {
     "message": "Dozvoli",
@@ -6952,16 +6952,16 @@
     "message": "Preuzmi prilog"
   },
   "downloadBitwarden": {
-    "message": "Preuzmi Bitwarden"
+    "message": "Preuzmi Edge IT Vault"
   },
   "downloadBitwardenOnAllDevices": {
-    "message": "Preuzmite Bitwarden na svim uređajima"
+    "message": "Preuzmite Edge IT Vault na svim uređajima"
   },
   "getTheMobileApp": {
     "message": "Nabavite mobilnu aplikaciju"
   },
   "getTheMobileAppDesc": {
-    "message": "Pristupite svojim lozinkama u pokretu s Bitwarden mobilnom aplikacijom."
+    "message": "Pristupite svojim lozinkama u pokretu s Edge IT Vault mobilnom aplikacijom."
   },
   "getTheDesktopApp": {
     "message": "Nabavite desktop aplikaciju"
@@ -6970,7 +6970,7 @@
     "message": "Pristupite svom sefu bez preglednika, zatim postavite otključavanje biometrijom da ubrzate otključavanje i u desktop aplikaciji i u proširenju preglednika."
   },
   "downloadFromBitwardenNow": {
-    "message": "Preuzmite s bitwarden.com sada"
+    "message": "Preuzmite s edgeitky.com sada"
   },
   "getItOnGooglePlay": {
     "message": "Preuzmite na Google Play"
@@ -7401,15 +7401,15 @@
   },
   "fileSends": {
     "message": "File Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "textSends": {
     "message": "Text Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "itemSends": {
     "message": "Item Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "accountActions": {
     "message": "Radnje računa"
@@ -7514,10 +7514,10 @@
     "message": "Biometrijsko otključavanje nije dostupno zbog pogrešno konfigurisanih sistemskih datoteka."
   },
   "biometricsStatusHelptextDesktopDisconnected": {
-    "message": "Biometrijsko otključavanje nije dostupno jer je Bitwarden desktop aplikacija zatvorena."
+    "message": "Biometrijsko otključavanje nije dostupno jer je Edge IT Vault desktop aplikacija zatvorena."
   },
   "biometricsStatusHelptextNotEnabledInDesktop": {
-    "message": "Biometrijsko otključavanje nije dostupno jer nije omogućeno za $EMAIL$ u Bitwarden desktop aplikaciji.",
+    "message": "Biometrijsko otključavanje nije dostupno jer nije omogućeno za $EMAIL$ u Edge IT Vault desktop aplikaciji.",
     "placeholders": {
       "email": {
         "content": "$1",
@@ -7549,8 +7549,8 @@
     "description": "Notification message for when a password has been regenerated"
   },
   "saveToBitwarden": {
-    "message": "Sačuvaj u Bitwarden",
-    "description": "Confirmation message for saving a login to Bitwarden"
+    "message": "Sačuvaj u Edge IT Vault",
+    "description": "Confirmation message for saving a login to Edge IT Vault"
   },
   "spaceCharacterDescriptor": {
     "message": "Razmak",
@@ -7793,13 +7793,13 @@
     "message": "Use folders to organize vault items. They're just for you. No one else will see or use them."
   },
   "introCarouselLabel": {
-    "message": "Dobro došli u Bitwarden"
+    "message": "Dobro došli u Edge IT Vault"
   },
   "securityPrioritized": {
     "message": "Sigurnost na prvom mjestu"
   },
   "securityPrioritizedBody": {
-    "message": "Sačuvajte prijave, kartice i identitete u svoj sigurni sef. Bitwarden koristi zero-knowledge, end-to-end šifrovanje da zaštiti ono što vam je važno."
+    "message": "Sačuvajte prijave, kartice i identitete u svoj sigurni sef. Edge IT Vault koristi zero-knowledge, end-to-end šifrovanje da zaštiti ono što vam je važno."
   },
   "quickLogin": {
     "message": "Brza i jednostavna prijava"
@@ -7817,7 +7817,7 @@
     "message": "Vaši podaci, kada i gdje vam trebaju"
   },
   "secureDevicesBody": {
-    "message": "Sačuvajte neograničen broj lozinki na neograničenom broju uređaja uz Bitwarden mobilne, pregledničke i desktop aplikacije."
+    "message": "Sačuvajte neograničen broj lozinki na neograničenom broju uređaja uz Edge IT Vault mobilne, pregledničke i desktop aplikacije."
   },
   "nudgeBadgeAria": {
     "message": "1 obavještenje"
@@ -7826,7 +7826,7 @@
     "message": "Uvezite postojeće lozinke"
   },
   "emptyVaultNudgeBody": {
-    "message": "Koristite uvoznik za brz prijenos prijava u Bitwarden bez ručnog dodavanja."
+    "message": "Koristite uvoznik za brz prijenos prijava u Edge IT Vault bez ručnog dodavanja."
   },
   "emptyVaultNudgeButton": {
     "message": "Uvezi sada"
@@ -7945,7 +7945,7 @@
     "message": "O ovoj postavci"
   },
   "permitCipherDetailsDescription": {
-    "message": "Bitwarden će koristiti sačuvane URI-je prijave da identificira koja ikona ili URL za promjenu lozinke treba biti korišten za poboljšanje vašeg iskustva. Nikakve informacije se ne prikupljaju niti čuvaju kada koristite ovu uslugu."
+    "message": "Edge IT Vault će koristiti sačuvane URI-je prijave da identificira koja ikona ili URL za promjenu lozinke treba biti korišten za poboljšanje vašeg iskustva. Nikakve informacije se ne prikupljaju niti čuvaju kada koristite ovu uslugu."
   },
   "showQuickCopyActionsDetailsDescription": {
     "message": "Dodajte 3 dugmeta za brzo kopiranje pored stavki za kopiranje vašeg korisničkog imena, lozinke ili verifikacijskog koda u međuspremnik."
@@ -7954,7 +7954,7 @@
     "message": "Nemate dozvole za pregled ove stranice. Pokušajte se prijaviti s drugim računom."
   },
   "wasmNotSupported": {
-    "message": "WebAssembly nije podržan u vašem pregledniku ili nije omogućen. WebAssembly je potreban za korištenje Bitwarden aplikacije.",
+    "message": "WebAssembly nije podržan u vašem pregledniku ili nije omogućen. WebAssembly je potreban za korištenje Edge IT Vault aplikacije.",
     "description": "'WebAssembly' is a technical term and should not be translated."
   },
   "showMore": {
@@ -8042,7 +8042,7 @@
     "message": "Greška: Nije moguće dešifrovati"
   },
   "removeMasterPasswordForOrgUserKeyConnector": {
-    "message": "Vaša organizacija više ne koristi glavne lozinke za prijavu na Bitwarden. Da nastavite, potvrdite organizaciju i domenu."
+    "message": "Vaša organizacija više ne koristi glavne lozinke za prijavu na Edge IT Vault. Da nastavite, potvrdite organizaciju i domenu."
   },
   "continueWithLogIn": {
     "message": "Nastavi s prijavom"
@@ -8128,7 +8128,7 @@
     "message": "Postavite metodu otključavanja da promijenite radnju isteka"
   },
   "sessionTimeoutSuppressedByConnectedDevice": {
-    "message": "Upravlja Bitwarden desktop aplikacija. Otvorite desktop aplikaciju za uređivanje."
+    "message": "Upravlja Edge IT Vault desktop aplikacija. Otvorite desktop aplikaciju za uređivanje."
   },
   "percentageCompleted": {
     "message": "$PERCENT$% završeno",
@@ -8224,20 +8224,20 @@
     "message": "Unesite više e-pošta odvajajući ih zarezom."
   },
   "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
+    "message": "user@edgeitky.com , user@acme.com"
   },
   "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
+    "message": "user@edgeitky.com, user@acme.com"
   },
   "downloadBitwardenApps": {
-    "message": "Preuzmi Bitwarden aplikacije"
+    "message": "Preuzmi Edge IT Vault aplikacije"
   },
   "emailProtected": {
     "message": "E-pošta zaštićena"
   },
   "sendPasswordHelperText": {
     "message": "Osobe će morati unijeti lozinku da vide ovaj Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "userVerificationFailed": {
     "message": "Verifikacija korisnika neuspješna."
@@ -8249,7 +8249,7 @@
     "message": "Synchronize unlock with desktop"
   },
   "syncUnlockWithDesktopDescription1": {
-    "message": "The Bitwarden browser extension and desktop app lock and unlock together. Biometrics will be used if available."
+    "message": "The Edge IT Vault browser extension and desktop app lock and unlock together. Biometrics will be used if available."
   },
   "sharedUnlockUnavailableUntrustedDevice": {
     "message": "Dijeljeno otključavanje nije dostupno jer ste odabrali da ne zapamtite ovaj uređaj. Da omogućite ovu postavku, pokušajte se ponovo prijaviti."
@@ -8258,13 +8258,13 @@
     "message": "Potrebna nova dozvola"
   },
   "sharedUnlockDesktopPermissionDesc": {
-    "message": "Za korištenje dijeljenog otključavanja, Bitwarden treba dozvolu za komunikaciju s desktop aplikacijom. Kada nastavite, vaš preglednik će vas zamoliti da to odobrite."
+    "message": "Za korištenje dijeljenog otključavanja, Edge IT Vault treba dozvolu za komunikaciju s desktop aplikacijom. Kada nastavite, vaš preglednik će vas zamoliti da to odobrite."
   },
   "sharedUnlockDesktopPermissionWarning": {
-    "message": "Bitwarden će se zaključati i ponovo učitati. Nakon što odobrite, proširenje se ponovo učitava i zaključat će vaš sef."
+    "message": "Edge IT Vault će se zaključati i ponovo učitati. Nakon što odobrite, proširenje se ponovo učitava i zaključat će vaš sef."
   },
   "biometricPermissionDesc": {
-    "message": "Za korištenje biometrijskog otključavanja, Bitwarden treba dozvolu za komunikaciju s desktop aplikacijom. Kada nastavite, vaš preglednik će vas zamoliti da to odobrite."
+    "message": "Za korištenje biometrijskog otključavanja, Edge IT Vault treba dozvolu za komunikaciju s desktop aplikacijom. Kada nastavite, vaš preglednik će vas zamoliti da to odobrite."
   },
   "enterMonth": {
     "message": "Unesite mjesec."
@@ -8387,7 +8387,7 @@
   },
   "sendCreated": {
     "message": "Send kreiran",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "numericInputError": {
     "message": "Unos mora biti numerički"
@@ -8422,26 +8422,26 @@
   },
   "sendNotCompliantWithYourOrgsPolicy": {
     "message": "Nije u skladu s politikom Send-a vaše organizacije",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDisabledNonCompliantBannerMessage": {
     "message": "Da uredite ovaj Send, napravite kopiju. Ako ovaj Send može isteći na postavljeni datum brisanja, nije potrebna nikakva radnja",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "makeACopy": {
     "message": "Napravi kopiju"
   },
   "orgDoesNotAllowTextSends": {
     "message": "Text Sends nisu dozvoljeni za vašu organizaciju",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "orgDoesNotAllowFileSends": {
     "message": "File Sends nisu dozvoljeni za vašu organizaciju",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendWillAutomaticallyExpire": {
     "message": "Ovaj Send će automatski isteći na postavljeni datum brisanja",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "errorImportingMyItemsMultiCollection": {
     "message": "Ne možete uvesti stavke u Moje stavke koje su dio više kolekcija"
@@ -8767,15 +8767,15 @@
     "message": "Unable to determine item ID"
   },
   "newExperienceDialogTitle": {
-    "message": "Bitwarden has a new look",
+    "message": "Edge IT Vault has a new look",
     "description": "Title of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogDesc": {
-    "message": "Better experience, same trusted security. The Bitwarden vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
+    "message": "Better experience, same trusted security. The Edge IT Vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
     "description": "Body copy of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogImgAlt": {
-    "message": "A preview of the redesigned Bitwarden vault.",
+    "message": "A preview of the redesigned Edge IT Vault.",
     "description": "Alt text for the screenshot shown in the dialog that introduces the redesigned vault."
   },
   "exploreTheNewVault": {

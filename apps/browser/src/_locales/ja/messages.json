@@ -1,20 +1,20 @@
 {
   "appName": {
-    "message": "Bitwarden"
+    "message": "Edge IT Vault"
   },
   "appLogoLabel": {
-    "message": "Bitwarden ロゴ"
+    "message": "Edge IT Vault ロゴ"
   },
   "extName": {
-    "message": "Bitwarden パスワードマネージャー",
+    "message": "Edge IT Vault パスワードマネージャー",
     "description": "Extension name, MUST be less than 40 characters (Safari restriction)"
   },
   "extNameBeta": {
-    "message": "Bitwarden パスワードマネージャー ベータ版",
+    "message": "Edge IT Vault パスワードマネージャー ベータ版",
     "description": "Extension name for the beta channel, MUST be less than 40 characters (Safari restriction)"
   },
   "extDesc": {
-    "message": "自宅、職場、または外出先でも、Bitwarden はすべてのパスワード、パスキー、機密情報を簡単に保護します。",
+    "message": "自宅、職場、または外出先でも、Edge IT Vault はすべてのパスワード、パスキー、機密情報を簡単に保護します。",
     "description": "Extension description, MUST be less than 112 characters (Safari restriction)"
   },
   "loginOrCreateNewAccount": {
@@ -27,7 +27,7 @@
     "message": "アカウントの作成"
   },
   "newToBitwarden": {
-    "message": "Bitwarden は初めてですか？"
+    "message": "Edge IT Vault は初めてですか？"
   },
   "logInWithPasskey": {
     "message": "パスキーでログイン"
@@ -324,22 +324,22 @@
     "message": "ウェブアプリに進みますか?"
   },
   "continueToWebAppDesc": {
-    "message": "Bitwarden アカウントの機能をウェブアプリでご確認ください。"
+    "message": "Edge IT Vault アカウントの機能をウェブアプリでご確認ください。"
   },
   "continueToHelpCenter": {
     "message": "ヘルプセンターに進みますか?"
   },
   "continueToHelpCenterDesc": {
-    "message": "Bitwarden のヘルプセンターで使用方法の詳細をご覧ください。"
+    "message": "Edge IT Vault のヘルプセンターで使用方法の詳細をご覧ください。"
   },
   "continueToBrowserExtensionStore": {
     "message": "ブラウザの拡張機能ストアに進みますか？"
   },
   "continueToBrowserExtensionStoreDesc": {
-    "message": "Bitwarden を他のユーザーにもおすすめしましょう。ブラウザーの拡張機能ストアにアクセスして、レビューをしてください。"
+    "message": "Edge IT Vault を他のユーザーにもおすすめしましょう。ブラウザーの拡張機能ストアにアクセスして、レビューをしてください。"
   },
   "changeMasterPasswordOnWebConfirmation": {
-    "message": "Bitwarden ウェブアプリでマスターパスワードを変更できます。"
+    "message": "Edge IT Vault ウェブアプリでマスターパスワードを変更できます。"
   },
   "fingerprintPhrase": {
     "message": "パスフレーズ",
@@ -356,43 +356,43 @@
     "message": "ログアウト"
   },
   "aboutBitwarden": {
-    "message": "Bitwarden について"
+    "message": "Edge IT Vault について"
   },
   "about": {
     "message": "アプリについて"
   },
   "moreFromBitwarden": {
-    "message": "Bitwarden の詳細"
+    "message": "Edge IT Vault の詳細"
   },
   "continueToBitwardenDotCom": {
-    "message": "bitwarden.com に進みますか？"
+    "message": "edgeitky.com に進みますか？"
   },
   "bitwardenForBusiness": {
-    "message": "Bitwarden for Business"
+    "message": "Edge IT Vault for Business"
   },
   "bitwardenAuthenticator": {
-    "message": "Bitwarden Authenticator"
+    "message": "Edge IT Vault Authenticator"
   },
   "continueToAuthenticatorPageDesc": {
-    "message": "Bitwarden Authenticator では認証キーを保存し、2段階認証フロー用の TOTP コードを生成できます。詳細は bitwarden.com ウェブサイトをご覧ください。"
+    "message": "Edge IT Vault Authenticator では認証キーを保存し、2段階認証フロー用の TOTP コードを生成できます。詳細は edgeitky.com ウェブサイトをご覧ください。"
   },
   "bitwardenSecretsManager": {
-    "message": "Bitwarden シークレットマネージャー"
+    "message": "Edge IT Vault シークレットマネージャー"
   },
   "continueToSecretsManagerPageDesc": {
-    "message": "Bitwarden シークレットマネージャーで開発者向けシークレットを安全に保管、管理、共有できます。詳細は bitwarden.com ウェブサイトをご覧ください。"
+    "message": "Edge IT Vault シークレットマネージャーで開発者向けシークレットを安全に保管、管理、共有できます。詳細は edgeitky.com ウェブサイトをご覧ください。"
   },
   "passwordlessDotDev": {
     "message": "Passwordless.dev"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Passwordless.dev でスムーズで安全なログイン体験を無料で提供します。bitwarden.com のウェブサイトで詳細をご覧ください。"
+    "message": "Passwordless.dev でスムーズで安全なログイン体験を無料で提供します。edgeitky.com のウェブサイトで詳細をご覧ください。"
   },
   "freeBitwardenFamilies": {
-    "message": "無料 Bitwarden ファミリー"
+    "message": "無料 Edge IT Vault ファミリー"
   },
   "freeBitwardenFamiliesPageDesc": {
-    "message": "無料 Bitwarden ファミリー特典を受け取る資格があります。ウェブアプリで受け取りできます。"
+    "message": "無料 Edge IT Vault ファミリー特典を受け取る資格があります。ウェブアプリで受け取りできます。"
   },
   "version": {
     "message": "バージョン"
@@ -458,13 +458,13 @@
     "message": "ヘルプ＆フィードバック"
   },
   "helpCenter": {
-    "message": "Bitwarden ヘルプセンター"
+    "message": "Edge IT Vault ヘルプセンター"
   },
   "communityForums": {
-    "message": "Bitwarden コミュニティフォーラムを探索"
+    "message": "Edge IT Vault コミュニティフォーラムを探索"
   },
   "contactSupport": {
-    "message": "Bitwarden サポートへの問い合わせ"
+    "message": "Edge IT Vault サポートへの問い合わせ"
   },
   "sync": {
     "message": "同期"
@@ -486,7 +486,7 @@
     "message": "ログインのために強固なユニークパスワードを自動的に生成します。"
   },
   "bitWebVaultApp": {
-    "message": "Bitwarden ウェブアプリ"
+    "message": "Edge IT Vault ウェブアプリ"
   },
   "select": {
     "message": "選択"
@@ -864,8 +864,8 @@
     "message": "ダウンロードして診断レポートを共有してください。"
   },
   "bitwardenSupport": {
-    "message": "共有先：Bitwarden サポート",
-    "description": "Link text following the troubleshooting description sentence. 'Bitwarden' should not be translated."
+    "message": "共有先：Edge IT Vault サポート",
+    "description": "Link text following the troubleshooting description sentence. 'Edge IT Vault' should not be translated."
   },
   "download": {
     "message": "ダウンロード"
@@ -906,7 +906,7 @@
       },
       "hostname": {
         "content": "$2",
-        "example": "bitwarden.com"
+        "example": "vault.edgeitky.com"
       }
     }
   },
@@ -918,7 +918,7 @@
     "placeholders": {
       "host": {
         "content": "$1",
-        "example": "vault.bitwarden.com"
+        "example": "vault.edgeitky.com"
       }
     }
   },
@@ -1081,10 +1081,10 @@
     "message": "2段階認証をシームレスにする"
   },
   "totpHelper": {
-    "message": "Bitwarden は2段階認証コードを保存・入力できます。この欄にキーをコピーして貼り付けてください。"
+    "message": "Edge IT Vault は2段階認証コードを保存・入力できます。この欄にキーをコピーして貼り付けてください。"
   },
   "totpHelperWithCapture": {
-    "message": "Bitwarden は2段階認証コードを保存・入力できます。 カメラアイコンを選択して、このウェブサイトの認証 QR コードのスクリーンショットを撮るか、キーをコピーしてこのフィールドに貼り付けてください。"
+    "message": "Edge IT Vault は2段階認証コードを保存・入力できます。 カメラアイコンを選択して、このウェブサイトの認証 QR コードのスクリーンショットを撮るか、キーをコピーしてこのフィールドに貼り付けてください。"
   },
   "learnMoreAboutAuthenticators": {
     "message": "認証方法の詳細"
@@ -1171,10 +1171,10 @@
     "message": "名前を入力してください。"
   },
   "twoStepLoginConfirmation": {
-    "message": "2段階認証を使うと、ログイン時にセキュリティキーや認証アプリ、SMS、電話やメールでの認証を必要にすることでアカウントをさらに安全に出来ます。2段階認証は bitwarden.com ウェブ保管庫で有効化できます。ウェブサイトを開きますか？"
+    "message": "2段階認証を使うと、ログイン時にセキュリティキーや認証アプリ、SMS、電話やメールでの認証を必要にすることでアカウントをさらに安全に出来ます。2段階認証は edgeitky.com ウェブ保管庫で有効化できます。ウェブサイトを開きますか？"
   },
   "twoStepLoginConfirmationContent": {
-    "message": "Bitwarden ウェブアプリで2段階認証を設定すると、アカウントがより安全になります。"
+    "message": "Edge IT Vault ウェブアプリで2段階認証を設定すると、アカウントがより安全になります。"
   },
   "twoStepLoginConfirmationTitle": {
     "message": "ウェブアプリに進みますか？"
@@ -1225,7 +1225,7 @@
   },
   "addDomain": {
     "message": "ドメインの追加",
-    "description": "'Domain' here refers to an internet domain name (e.g. 'bitwarden.com') and the message in whole described the act of putting a domain value into the context."
+    "description": "'Domain' here refers to an internet domain name (e.g. 'edgeitky.com') and the message in whole described the act of putting a domain value into the context."
   },
   "addedItem": {
     "message": "アイテムを追加しました"
@@ -1333,7 +1333,7 @@
     "message": "設定へ移動"
   },
   "notificationAddDesc": {
-    "message": "このパスワードを Bitwarden に保存しますか？"
+    "message": "このパスワードを Edge IT Vault に保存しますか？"
   },
   "notificationAddSave": {
     "message": "保存"
@@ -1369,11 +1369,11 @@
     }
   },
   "notificationLoginSaveConfirmation": {
-    "message": "Bitwarden に保存しました。",
+    "message": "Edge IT Vault に保存しました。",
     "description": "Shown to user after item is saved."
   },
   "notificationLoginUpdatedConfirmation": {
-    "message": "Bitwarden で更新しました。",
+    "message": "Edge IT Vault で更新しました。",
     "description": "Shown to user after item is updated."
   },
   "selectItemAriaLabel": {
@@ -1471,13 +1471,13 @@
     "message": "新しいパスキーを保存するか、保管庫に保存されているパスキーでログインするよう要求します。ログインしているすべてのアカウントに適用されます。"
   },
   "notificationChangeDesc": {
-    "message": "Bitwarden でこのパスワードを更新しますか？"
+    "message": "Edge IT Vault でこのパスワードを更新しますか？"
   },
   "notificationChangeSave": {
     "message": "今すぐ更新する"
   },
   "notificationUnlockDesc": {
-    "message": "Bitwarden 保管庫をロック解除して自動入力リクエストを完了してください。"
+    "message": "Edge IT Vault 保管庫をロック解除して自動入力リクエストを完了してください。"
   },
   "notificationUnlock": {
     "message": "ロック解除"
@@ -1786,10 +1786,10 @@
     "message": "このパスワードはこのファイルのエクスポートとインポート時に使用します"
   },
   "accountRestrictedOptionDescription": {
-    "message": "アカウントのユーザー名とマスターパスワードから得られる暗号化キーを使用してエクスポートするデータを暗号化し、現在の Bitwarden アカウントのみがインポートできるよう制限します。"
+    "message": "アカウントのユーザー名とマスターパスワードから得られる暗号化キーを使用してエクスポートするデータを暗号化し、現在の Edge IT Vault アカウントのみがインポートできるよう制限します。"
   },
   "passwordProtectedOptionDescription": {
-    "message": "エクスポートを暗号化するためのファイルパスワードを設定します。そのパスワードを使用して、任意の Bitwarden アカウントにインポートします。"
+    "message": "エクスポートを暗号化するためのファイルパスワードを設定します。そのパスワードを使用して、任意の Edge IT Vault アカウントにインポートします。"
   },
   "exportTypeHeading": {
     "message": "エクスポートの種類"
@@ -1818,7 +1818,7 @@
     "message": "このエクスポートは、アカウントの暗号化キーを使用してデータを暗号化します。 暗号化キーをローテーションした場合は、このエクスポートファイルを復号することはできなくなるため、もう一度エクスポートする必要があります。"
   },
   "encExportAccountWarningDesc": {
-    "message": "アカウント暗号化キーは各 Bitwarden ユーザーアカウントに固有であるため、暗号化されたエクスポートを別のアカウントにインポートすることはできません。"
+    "message": "アカウント暗号化キーは各 Edge IT Vault ユーザーアカウントに固有であるため、暗号化されたエクスポートを別のアカウントにインポートすることはできません。"
   },
   "exportMasterPassword": {
     "message": "保管庫のデータをエクスポートするにはマスターパスワードを入力してください。"
@@ -1842,7 +1842,7 @@
     "message": "共有フォルダーを追加"
   },
   "bitwardenForBusinessPageDesc": {
-    "message": "Bitwarden for Business は組織を使って保管庫アイテムを他の人と共有することができます。詳細は bitwarden.com ウェブサイトをご覧ください。"
+    "message": "Edge IT Vault for Business は組織を使って保管庫アイテムを他の人と共有することができます。詳細は edgeitky.com ウェブサイトをご覧ください。"
   },
   "moveToOrganization": {
     "message": "組織に移動"
@@ -1996,7 +1996,7 @@
     "message": "会員情報の管理"
   },
   "premiumManageAlert": {
-    "message": "会員情報は bitwarden.com ウェブ保管庫で管理できます。ウェブサイトを開きますか？"
+    "message": "会員情報は edgeitky.com ウェブ保管庫で管理できます。ウェブサイトを開きますか？"
   },
   "premiumRefresh": {
     "message": "会員情報の更新"
@@ -2044,7 +2044,7 @@
     "message": "プレミアム会員に加入"
   },
   "premiumPurchaseAlertV2": {
-    "message": "Bitwarden ウェブアプリでアカウント設定からプレミアムを購入できます。"
+    "message": "Edge IT Vault ウェブアプリでアカウント設定からプレミアムを購入できます。"
   },
   "premiumFeatures": {
     "message": "プレミアムにアップグレードして受け取る："
@@ -2150,8 +2150,8 @@
     "message": "認証アプリ"
   },
   "authenticatorAppDescV2": {
-    "message": "Bitwarden Authenticator のような認証アプリによって生成されたコードを入力してください。",
-    "description": "'Bitwarden Authenticator' is a product name and should not be translated."
+    "message": "Edge IT Vault Authenticator のような認証アプリによって生成されたコードを入力してください。",
+    "description": "'Edge IT Vault Authenticator' is a product name and should not be translated."
   },
   "yubiKeyTitleV2": {
     "message": "Yubico OTP セキュリティキー"
@@ -2183,7 +2183,7 @@
     "message": "セルフホスティング環境"
   },
   "selfHostedBaseUrlHint": {
-    "message": "オンプレミスホストした Bitwarden のベース URL を指定してください。例: https://bitwarden.company.com"
+    "message": "オンプレミスホストした Edge IT Vault のベース URL を指定してください。例: https://vault.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "高度な設定では、各サービスのベース URL を個別に指定できます。"
@@ -2236,7 +2236,7 @@
     "message": "自動入力候補を簡単に見つける"
   },
   "autofillSpotlightDesc": {
-    "message": "ブラウザの自動入力設定をオフにして、Bitwarden と競合しないようにしてください。"
+    "message": "ブラウザの自動入力設定をオフにして、Edge IT Vault と競合しないようにしてください。"
   },
   "turnOffBrowserAutofill": {
     "message": "$BROWSER$ の自動入力を無効化",
@@ -2293,7 +2293,7 @@
     "message": "フォームフィールドに自動入力の候補を表示する"
   },
   "howDoesBitwardenProtectFromPhishing": {
-    "message": "Bitwarden はどのようにフィッシングからデータを保護しますか？"
+    "message": "Edge IT Vault はどのようにフィッシングからデータを保護しますか？"
   },
   "currentWebsite": {
     "message": "現在のウェブサイト"
@@ -3202,7 +3202,7 @@
     "message": "脆弱なマスターパスワード"
   },
   "weakMasterPasswordDesc": {
-    "message": "設定されたマスターパスワードの強度は脆弱です。Bitwarden アカウントを適切に保護するために、強力なマスターパスワード（またはパスフレーズ）を使用すべきです。本当にこのマスターパスワードを使用しますか？"
+    "message": "設定されたマスターパスワードの強度は脆弱です。Edge IT Vault アカウントを適切に保護するために、強力なマスターパスワード（またはパスフレーズ）を使用すべきです。本当にこのマスターパスワードを使用しますか？"
   },
   "rotateAccountEncKey": {
     "message": "アカウントの暗号化キーをローテーションする"
@@ -3214,7 +3214,7 @@
     "message": "暗号化キーをローテーションしてよろしいですか？"
   },
   "updateEncryptionKeyWarning": {
-    "message": "暗号化キーの更新後は、モバイルアプリやブラウザ拡張機能など現在利用中のすべての Bitwarden アプリで再ログインが必要となります。再ログインしないと(新しい暗号化キーをダウンロードすると)データが破損する可能性があります。自動的にログアウトを試みますが、遅延することがあります。"
+    "message": "暗号化キーの更新後は、モバイルアプリやブラウザ拡張機能など現在利用中のすべての Edge IT Vault アプリで再ログインが必要となります。再ログインしないと(新しい暗号化キーをダウンロードすると)データが破損する可能性があります。自動的にログアウトを試みますが、遅延することがあります。"
   },
   "updateEncryptionKeyAccountExportWarning": {
     "message": "保存済みのアカウント制限付きエクスポートは無効になります。"
@@ -3242,10 +3242,10 @@
     "message": "PIN を設定"
   },
   "setYourPinCode": {
-    "message": "Bitwarden のロックを解除するための PIN コードを設定します。アプリから完全にログアウトすると、PIN 設定はリセットされます。"
+    "message": "Edge IT Vault のロックを解除するための PIN コードを設定します。アプリから完全にログアウトすると、PIN 設定はリセットされます。"
   },
   "setPinCode": {
-    "message": "Bitwarden のロックを解除するために PIN を使用使用することができます。アプリからログアウトすると PIN はリセットされます。"
+    "message": "Edge IT Vault のロックを解除するために PIN を使用使用することができます。アプリからログアウトすると PIN はリセットされます。"
   },
   "pinRequired": {
     "message": "PIN コードが必要です。"
@@ -3266,7 +3266,7 @@
     "message": "デスクトップからの確認待ち"
   },
   "awaitDesktopDesc": {
-    "message": "ブラウザの生体認証を有効にするには、Bitwarden デスクトップアプリの生体認証を使用してください。"
+    "message": "ブラウザの生体認証を有効にするには、Edge IT Vault デスクトップアプリの生体認証を使用してください。"
   },
   "lockWithMasterPassOnRestart": {
     "message": "ブラウザー再起動時にマスターパスワードでロック"
@@ -3381,7 +3381,7 @@
     "message": "フォームは保存したログイン情報の URI とは異なるドメインによってホストされています。無視して自動入力するなら OK を選択し、中止したければキャンセルを選択してください。"
   },
   "autofillIframeWarningTip": {
-    "message": "この警告を将来的に防ぐためには、この URI と $HOSTNAME$ をこのサイトの Bitwarden ログインアイテムに保存してください。",
+    "message": "この警告を将来的に防ぐためには、この URI と $HOSTNAME$ をこのサイトの Edge IT Vault ログインアイテムに保存してください。",
     "placeholders": {
       "hostname": {
         "content": "$1",
@@ -3390,7 +3390,7 @@
     }
   },
   "topLayerHijackWarning": {
-    "message": "このページが Bitwarden の動作に干渉しています。安全対策として、Bitwarden のインラインメニューを一時的に無効化しました。"
+    "message": "このページが Edge IT Vault の動作に干渉しています。安全対策として、Edge IT Vault のインラインメニューを一時的に無効化しました。"
   },
   "setMasterPassword": {
     "message": "マスターパスワードを設定"
@@ -3447,7 +3447,7 @@
     "message": "新しいマスターパスワードは最低要件を満たしていません。"
   },
   "receiveMarketingEmails": {
-    "message": "メールで Bitwarden から最新情報を受け取りましょう。"
+    "message": "メールで Edge IT Vault から最新情報を受け取りましょう。"
   },
   "unsubscribe": {
     "message": "配信停止"
@@ -3492,13 +3492,13 @@
     "message": "ブラウザー統合が有効になっていません"
   },
   "desktopIntegrationDisabledDesc": {
-    "message": "Bitwarden デスクトップアプリでブラウザ統合が有効になっていません。デスクトップアプリの設定で有効にしてください。"
+    "message": "Edge IT Vault デスクトップアプリでブラウザ統合が有効になっていません。デスクトップアプリの設定で有効にしてください。"
   },
   "startDesktopTitle": {
-    "message": "Bitwarden デスクトップアプリを起動"
+    "message": "Edge IT Vault デスクトップアプリを起動"
   },
   "startDesktopDesc": {
-    "message": "この機能を使用するには、Bitwarden デスクトップアプリを起動してください。"
+    "message": "この機能を使用するには、Edge IT Vault デスクトップアプリを起動してください。"
   },
   "errorEnableBiometricTitle": {
     "message": "生体認証を有効にできません"
@@ -3552,13 +3552,13 @@
     "message": "生体認証に失敗しました"
   },
   "biometricsFailedDesc": {
-    "message": "生体認証を完了できません。マスターパスワードを使うかログアウトしてください。それでも直らない場合は、Bitwarden サポートまでお問い合わせください。"
+    "message": "生体認証を完了できません。マスターパスワードを使うかログアウトしてください。それでも直らない場合は、Edge IT Vault サポートまでお問い合わせください。"
   },
   "nativeMessagingPermissionErrorTitle": {
     "message": "権限が提供されていません"
   },
   "nativeMessagingPermissionErrorDesc": {
-    "message": "Bitwarden デスクトップアプリケーションとの通信権限がなければブラウザ拡張機能で生体認証を提供できません。もう一度やり直してください。"
+    "message": "Edge IT Vault デスクトップアプリケーションとの通信権限がなければブラウザ拡張機能で生体認証を提供できません。もう一度やり直してください。"
   },
   "nativeMessagingPermissionSidebarTitle": {
     "message": "権限リクエストエラー"
@@ -3595,7 +3595,7 @@
     "message": "除外するドメイン"
   },
   "excludedDomainsDesc": {
-    "message": "Bitwarden はこれらのドメインのログイン情報を保存するよう尋ねません。変更を有効にするにはページを更新する必要があります。"
+    "message": "Edge IT Vault はこれらのドメインのログイン情報を保存するよう尋ねません。変更を有効にするにはページを更新する必要があります。"
   },
   "blockedDomainsDesc": {
     "message": "自動入力やその他の関連機能はこれらのウェブサイトには提供されません。変更を反映するにはページを更新する必要があります。"
@@ -3727,24 +3727,24 @@
     "message": "危険な状態にあるログイン情報の一覧表示の例"
   },
   "welcomeDialogGraphicAlt": {
-    "message": "Bitwarden 保管庫ページのレイアウト図。"
+    "message": "Edge IT Vault 保管庫ページのレイアウト図。"
   },
   "generatePasswordSlideDesc": {
-    "message": "Bitwarden の自動入力メニューで、強力で一意なパスワードをすぐに生成しましょう。",
+    "message": "Edge IT Vault の自動入力メニューで、強力で一意なパスワードをすぐに生成しましょう。",
     "description": "Description of the generate password slide on the at-risk password page carousel"
   },
   "generatePasswordSlideImgAltPeriod": {
-    "message": "Bitwarden の自動入力メニューで、生成されたパスワードが表示されている例"
+    "message": "Edge IT Vault の自動入力メニューで、生成されたパスワードが表示されている例"
   },
   "updateInBitwarden": {
-    "message": "Bitwarden 上のデータを更新"
+    "message": "Edge IT Vault 上のデータを更新"
   },
   "updateInBitwardenSlideDesc": {
-    "message": "続いて、 Bitwarden がパスワードマネージャーに保存されたパスワードを更新するよう促します。",
-    "description": "Description of the update in Bitwarden slide on the at-risk password page carousel"
+    "message": "続いて、 Edge IT Vault がパスワードマネージャーに保存されたパスワードを更新するよう促します。",
+    "description": "Description of the update in Edge IT Vault slide on the at-risk password page carousel"
   },
   "updateInBitwardenSlideImgAltPeriod": {
-    "message": "ユーザーにログイン情報を更新するよう促す Bitwarden の通知例"
+    "message": "ユーザーにログイン情報を更新するよう促す Edge IT Vault の通知例"
   },
   "turnOnAutofill": {
     "message": "自動入力をオンにする"
@@ -3798,11 +3798,11 @@
   },
   "send": {
     "message": "Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDetails": {
     "message": "Send の詳細",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendTypeText": {
     "message": "テキスト"
@@ -3815,7 +3815,7 @@
   },
   "allSends": {
     "message": "すべての Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "maxAccessCountReached": {
     "message": "最大アクセス数に達しました",
@@ -3835,7 +3835,7 @@
   },
   "copySendLink": {
     "message": "Send リンクをコピー",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "removePassword": {
     "message": "パスワードを削除"
@@ -3848,11 +3848,11 @@
   },
   "deletedSend": {
     "message": "削除した Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendLink": {
     "message": "Send リンク",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "disabled": {
     "message": "無効"
@@ -3862,26 +3862,26 @@
   },
   "deleteSend": {
     "message": "Send を削除",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deleteSendConfirmation": {
     "message": "この Send を削除してもよろしいですか?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deleteSendPermanentConfirmation": {
     "message": "この Send を完全に削除してもよろしいですか？",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "editSend": {
     "message": "Send を編集",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deletionDate": {
     "message": "削除日時"
   },
   "deletionDateDescV2": {
     "message": "Send はこの日付で完全に削除されます。",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "expirationDate": {
     "message": "有効期限"
@@ -3903,38 +3903,38 @@
   },
   "createSend": {
     "message": "新しい Send を作成",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createSendV2": {
     "message": "Send を作成",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "newPassword": {
     "message": "新しいパスワード"
   },
   "sendDisabled": {
     "message": "Send 無効",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDisabledWarning": {
     "message": "組織のポリシーにより、既存の Send のみを削除できます。",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createdSend": {
     "message": "作成した Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createdSendSuccessfully": {
     "message": "Send を作成しました！",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInHoursSingle": {
     "message": "Send は、次の1時間はリンクを知っている全員が利用できます。",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInHours": {
     "message": "Send は、次の$HOURS$時間はリンクを知っている人全員が利用できます。",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "hours": {
         "content": "$1",
@@ -3944,11 +3944,11 @@
   },
   "sendExpiresInDaysSingle": {
     "message": "Send は、次の1日間はリンクを知っている全員が利用できます。",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInDays": {
     "message": "Send は、次の$DAYS$日間はリンクを知っている人全員が利用できます。",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "days": {
         "content": "$1",
@@ -3967,7 +3967,7 @@
   },
   "sendCreatedDescriptionV2": {
     "message": "この Send リンクをコピーして共有してください。リンクを知っているすべての人が、今後 $TIME$ Send を利用できます。",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3977,7 +3977,7 @@
   },
   "sendCreatedDescriptionPassword": {
     "message": "この Send リンクをコピーして共有してください。この Send は、リンクと設定したパスワードを知っているすべての人が、今後 $TIME$ 利用できます。",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3987,7 +3987,7 @@
   },
   "sendCreatedDescriptionEmail": {
     "message": "この Send リンクをコピーして共有してください。指定した相手は、今後 $TIME$ 表示できます。",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3997,11 +3997,11 @@
   },
   "sendLinkCopied": {
     "message": "Send リンクをコピーしました",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "editedSend": {
     "message": "編集済みの Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "popOut": {
     "message": "ポップアウト"
@@ -4259,10 +4259,10 @@
     "message": "自動入力データの取得に失敗しました"
   },
   "couldNotDecryptVaultItem": {
-    "message": "Bitwarden は以下の保管庫アイテムを復号できませんでした。 Bitwarden カスタマーサポートに以下のアイテム ID と合わせて問い合わせして、復元できるかどうかを確認してください。"
+    "message": "Edge IT Vault は以下の保管庫アイテムを復号できませんでした。 Edge IT Vault カスタマーサポートに以下のアイテム ID と合わせて問い合わせして、復元できるかどうかを確認してください。"
   },
   "couldNotDecryptVaultItems": {
-    "message": "Bitwarden は以下の保管庫アイテムを復号できませんでした。 Bitwarden カスタマーサポートに以下のアイテム ID と合わせて問い合わせして、復元できるかどうかを確認してください。"
+    "message": "Edge IT Vault は以下の保管庫アイテムを復号できませんでした。 Edge IT Vault カスタマーサポートに以下のアイテム ID と合わせて問い合わせして、復元できるかどうかを確認してください。"
   },
   "itemId": {
     "message": "アイテム ID",
@@ -4372,11 +4372,11 @@
     }
   },
   "forwarderGeneratedBy": {
-    "message": "Bitwarden によって生成されました。",
+    "message": "Edge IT Vault によって生成されました。",
     "description": "Displayed with the address on the forwarding service's configuration screen."
   },
   "forwarderGeneratedByWithWebsite": {
-    "message": "ウェブサイト: $WEBSITE$ Bitwarden によって生成されました。",
+    "message": "ウェブサイト: $WEBSITE$ Edge IT Vault によって生成されました。",
     "description": "Displayed with the address on the forwarding service's configuration screen.",
     "placeholders": {
       "WEBSITE": {
@@ -4604,7 +4604,7 @@
     "message": "ウェブアプリ"
   },
   "notificationSentDevicePart2": {
-    "message": "上で、Bitwarden をロック解除してください。承認する前に、フィンガープリントフレーズが以下と一致していることを確認してください。"
+    "message": "上で、Edge IT Vault をロック解除してください。承認する前に、フィンガープリントフレーズが以下と一致していることを確認してください。"
   },
   "aNotificationWasSentToYourDevice": {
     "message": "お使いのデバイスに通知が送信されました"
@@ -4956,11 +4956,11 @@
   },
   "sendsTitleNoItems": {
     "message": "機密情報を安全に送信",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendsBodyNoItems": {
     "message": "どのプラットフォームでも、誰とでも安全にファイルとデータを共有できます。流出を防止しながら、あなたの情報はエンドツーエンドで暗号化されます。",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "inputRequired": {
     "message": "入力が必要です。"
@@ -5098,15 +5098,15 @@
     "message": "コンテンツへ移動"
   },
   "bitwardenOverlayButton": {
-    "message": "Bitwarden 自動入力メニューボタン",
+    "message": "Edge IT Vault 自動入力メニューボタン",
     "description": "Page title for the iframe containing the overlay button"
   },
   "toggleBitwardenVaultOverlay": {
-    "message": "Bitwarden 自動入力メニューの切り替え",
+    "message": "Edge IT Vault 自動入力メニューの切り替え",
     "description": "Screen reader and tool tip label for the overlay button"
   },
   "bitwardenVault": {
-    "message": "Bitwarden 自動入力メニュー",
+    "message": "Edge IT Vault 自動入力メニュー",
     "description": "Page title in overlay"
   },
   "unlockYourAccountToViewMatchingLogins": {
@@ -5178,7 +5178,7 @@
     "description": "Screen reader text (aria-label) for new identity button within inline menu"
   },
   "bitwardenOverlayMenuAvailable": {
-    "message": "Bitwarden 自動入力メニューがあります。下矢印キーを押すと選択できます。",
+    "message": "Edge IT Vault 自動入力メニューがあります。下矢印キーを押すと選択できます。",
     "description": "Screen reader text for announcing when the overlay opens on the page"
   },
   "turnOn": {
@@ -5550,7 +5550,7 @@
     "message": "セキュア・バイ・デザイン"
   },
   "importDataSecureByDesignBody": {
-    "message": "エンドツーエンドで暗号化されたハンドオフ。Bitwarden が $VENDOR$ のログイン情報を目にすることはありません。",
+    "message": "エンドツーエンドで暗号化されたハンドオフ。Edge IT Vault が $VENDOR$ のログイン情報を目にすることはありません。",
     "placeholders": {
       "vendor": {
         "content": "$1",
@@ -5725,7 +5725,7 @@
     "description": "Followed by a literal filename (my_passwords.json) rendered as code."
   },
   "importGnomeInstructionsFileHere": {
-    "message": "ファイルをここで Bitwarden にアップロードします。",
+    "message": "ファイルをここで Edge IT Vault にアップロードします。",
     "description": "Follows the my_passwords.json filename."
   },
   "importPasswordagentInstructions": {
@@ -6392,7 +6392,7 @@
     "message": "アクティブなアカウント"
   },
   "bitwardenAccount": {
-    "message": "Bitwarden アカウント"
+    "message": "Edge IT Vault アカウント"
   },
   "availableAccounts": {
     "message": "利用可能なアカウント"
@@ -6438,8 +6438,8 @@
     "description": "Label indicating the most common import formats"
   },
   "uriMatchDefaultStrategyHint": {
-    "message": "URI の一致検出方法は、Bitwarden が自動入力候補をどのように判別するかを指定します。",
-    "description": "Explains to the user that URI match detection determines how Bitwarden suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
+    "message": "URI の一致検出方法は、Edge IT Vault が自動入力候補をどのように判別するかを指定します。",
+    "description": "Explains to the user that URI match detection determines how Edge IT Vault suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
   },
   "regExAdvancedOptionWarning": {
     "message": "「正規表現」は、認証情報が流出するリスクが高まる高度なオプションです。",
@@ -6482,24 +6482,24 @@
     "description": "Body content for dialog which asks if the user wants to proceed to the browser's keyboard shortcut settings page"
   },
   "overrideDefaultBrowserAutofillTitle": {
-    "message": "Bitwarden をデフォルトのパスワードマネージャーにしますか？",
+    "message": "Edge IT Vault をデフォルトのパスワードマネージャーにしますか？",
     "description": "Dialog title facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutofillDescription": {
-    "message": "このオプションを無視すると、Bitwarden の自動入力メニューとブラウザの自動入力メニューが競合する可能性があります。",
+    "message": "このオプションを無視すると、Edge IT Vault の自動入力メニューとブラウザの自動入力メニューが競合する可能性があります。",
     "description": "Dialog message facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutoFillSettings": {
-    "message": "Bitwarden をデフォルトのパスワードマネージャーにする",
+    "message": "Edge IT Vault をデフォルトのパスワードマネージャーにする",
     "description": "Label for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerCalloutTitle": {
     "message": "自動入力体験を改善する",
-    "description": "Title for the callout that prompts users to set Bitwarden as their default password manager"
+    "description": "Title for the callout that prompts users to set Edge IT Vault as their default password manager"
   },
   "defaultPasswordManagerCalloutDesc": {
-    "message": "Bitwarden を既定のパスワードマネージャーにするために、 $BROWSER$ ブラウザの権限を許可するよう求められます。",
-    "description": "Description for the callout that prompts users to set Bitwarden as their default password manager",
+    "message": "Edge IT Vault を既定のパスワードマネージャーにするために、 $BROWSER$ ブラウザの権限を許可するよう求められます。",
+    "description": "Description for the callout that prompts users to set Edge IT Vault as their default password manager",
     "placeholders": {
       "browser": {
         "content": "$1",
@@ -6508,11 +6508,11 @@
     }
   },
   "privacyPermissionAdditionNotGrantedTitle": {
-    "message": "Bitwarden をデフォルトのパスワードマネージャーとして設定できません",
+    "message": "Edge IT Vault をデフォルトのパスワードマネージャーとして設定できません",
     "description": "Title for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "privacyPermissionAdditionNotGrantedDescription": {
-    "message": "Bitwarden をデフォルトのパスワードマネージャーとして設定するには、ブラウザのプライバシー権限を付与する必要があります。",
+    "message": "Edge IT Vault をデフォルトのパスワードマネージャーとして設定するには、ブラウザのプライバシー権限を付与する必要があります。",
     "description": "Description for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "makeDefault": {
@@ -6520,11 +6520,11 @@
     "description": "Button text for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerPromptTitle": {
-    "message": "Bitwarden をブラウザのデフォルトパスワードマネージャーにする"
+    "message": "Edge IT Vault をブラウザのデフォルトパスワードマネージャーにする"
   },
   "defaultPasswordManagerPromptTitleV2": {
-    "message": "Bitwarden をデフォルトのパスワードマネージャーにする",
-    "description": "Label for the setting to make Bitwarden the default password manager"
+    "message": "Edge IT Vault をデフォルトのパスワードマネージャーにする",
+    "description": "Label for the setting to make Edge IT Vault the default password manager"
   },
   "defaultPasswordManagerSettingHintV2": {
     "message": "競合を避けるためにブラウザの自動入力設定をオフにしてください。",
@@ -6535,13 +6535,13 @@
     "description": "Link text to browser autofill settings in the default password manager setting hint."
   },
   "defaultPasswordManagerPromptStep2AfterAllow": {
-    "message": "ブラウザプロンプトから、Bitwarden に設定を変更する許可を与えてください。"
+    "message": "ブラウザプロンプトから、Edge IT Vault に設定を変更する許可を与えてください。"
   },
   "defaultPasswordManagerPromptStep3": {
     "message": "ブラウザの内蔵パスワードマネージャーをオフにして、安全なログイン体験ができるようにします。"
   },
   "defaultPasswordManagerSuccessToast": {
-    "message": "Bitwarden をブラウザのデフォルトパスワードマネージャーにしました"
+    "message": "Edge IT Vault をブラウザのデフォルトパスワードマネージャーにしました"
   },
   "allow": {
     "message": "許可",
@@ -6952,16 +6952,16 @@
     "message": "添付ファイルをダウンロード"
   },
   "downloadBitwarden": {
-    "message": "Bitwarden をダウンロード"
+    "message": "Edge IT Vault をダウンロード"
   },
   "downloadBitwardenOnAllDevices": {
-    "message": "すべてのデバイスに Bitwarden をダウンロード"
+    "message": "すべてのデバイスに Edge IT Vault をダウンロード"
   },
   "getTheMobileApp": {
     "message": "モバイルアプリを入手"
   },
   "getTheMobileAppDesc": {
-    "message": "Bitwarden モバイルアプリで外出先からでもパスワードにアクセスしましょう。"
+    "message": "Edge IT Vault モバイルアプリで外出先からでもパスワードにアクセスしましょう。"
   },
   "getTheDesktopApp": {
     "message": "デスクトップアプリを入手"
@@ -6970,7 +6970,7 @@
     "message": "ブラウザーを使わずに保管庫にアクセスし、デスクトップアプリとブラウザー拡張機能の両方でロック解除をすばやく行えるように、生体認証によるロック解除を設定します。"
   },
   "downloadFromBitwardenNow": {
-    "message": "bitwarden.com から今すぐダウンロード"
+    "message": "edgeitky.com から今すぐダウンロード"
   },
   "getItOnGooglePlay": {
     "message": "Google Play で入手"
@@ -7401,15 +7401,15 @@
   },
   "fileSends": {
     "message": "ファイル Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "textSends": {
     "message": "テキスト Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "itemSends": {
     "message": "アイテム Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "accountActions": {
     "message": "アカウントの操作"
@@ -7514,10 +7514,10 @@
     "message": "システムファイルの設定が誤っているため、生体認証によるロック解除は利用できません。"
   },
   "biometricsStatusHelptextDesktopDisconnected": {
-    "message": "Bitwarden デスクトップアプリが閉じているため、生体認証によるロック解除は利用できません。"
+    "message": "Edge IT Vault デスクトップアプリが閉じているため、生体認証によるロック解除は利用できません。"
   },
   "biometricsStatusHelptextNotEnabledInDesktop": {
-    "message": "生体認証による $EMAIL$ のロック解除は、 Bitwarden デスクトップアプリ上で有効になっていないため、利用できません。",
+    "message": "生体認証による $EMAIL$ のロック解除は、 Edge IT Vault デスクトップアプリ上で有効になっていないため、利用できません。",
     "placeholders": {
       "email": {
         "content": "$1",
@@ -7549,8 +7549,8 @@
     "description": "Notification message for when a password has been regenerated"
   },
   "saveToBitwarden": {
-    "message": "Bitwarden へ保存",
-    "description": "Confirmation message for saving a login to Bitwarden"
+    "message": "Edge IT Vault へ保存",
+    "description": "Confirmation message for saving a login to Edge IT Vault"
   },
   "spaceCharacterDescriptor": {
     "message": "スペース",
@@ -7793,13 +7793,13 @@
     "message": "フォルダーを使用して保管庫アイテムを整理できます。フォルダーはあなた専用で、他の誰も表示したり使用したりしません。"
   },
   "introCarouselLabel": {
-    "message": "Bitwarden へようこそ"
+    "message": "Edge IT Vault へようこそ"
   },
   "securityPrioritized": {
     "message": "セキュリティが優先"
   },
   "securityPrioritizedBody": {
-    "message": "ログイン情報、カード、ID を安全な保管庫に保存します。 Bitwarden はゼロ知識、エンドツーエンドの暗号化を使用して、あなたにとって重要なものを保護します。"
+    "message": "ログイン情報、カード、ID を安全な保管庫に保存します。 Edge IT Vault はゼロ知識、エンドツーエンドの暗号化を使用して、あなたにとって重要なものを保護します。"
   },
   "quickLogin": {
     "message": "すばやく簡単にログイン"
@@ -7817,7 +7817,7 @@
     "message": "必要なデータを、いつでもどこでも"
   },
   "secureDevicesBody": {
-    "message": "Bitwarden のモバイル、ブラウザ、デスクトップアプリでは、保存できるパスワード数やデバイス数に制限はありません。"
+    "message": "Edge IT Vault のモバイル、ブラウザ、デスクトップアプリでは、保存できるパスワード数やデバイス数に制限はありません。"
   },
   "nudgeBadgeAria": {
     "message": "1件の通知"
@@ -7826,7 +7826,7 @@
     "message": "既存のパスワードをインポート"
   },
   "emptyVaultNudgeBody": {
-    "message": "インポーターを使用すると、ログイン情報を手動で追加せずに Bitwarden にすばやく転送できます。"
+    "message": "インポーターを使用すると、ログイン情報を手動で追加せずに Edge IT Vault にすばやく転送できます。"
   },
   "emptyVaultNudgeButton": {
     "message": "今すぐインポート"
@@ -7945,7 +7945,7 @@
     "message": "この設定について"
   },
   "permitCipherDetailsDescription": {
-    "message": "Bitwarden は、保存されたログイン URI を使用して、どのアイコンまたはパスワード変更 URL を使用するかを判断し、使いやすさを向上させます。このサービスの利用時に、情報が収集または保存されることはありません。"
+    "message": "Edge IT Vault は、保存されたログイン URI を使用して、どのアイコンまたはパスワード変更 URL を使用するかを判断し、使いやすさを向上させます。このサービスの利用時に、情報が収集または保存されることはありません。"
   },
   "showQuickCopyActionsDetailsDescription": {
     "message": "ユーザー名、パスワード、認証コードをクリップボードにコピーするクイックコピーボタンをアイテムの横に追加します。"
@@ -7954,7 +7954,7 @@
     "message": "このページを表示する権限がありません。別のアカウントでログインしてください。"
   },
   "wasmNotSupported": {
-    "message": "WebAssembly はお使いのブラウザでサポートされていないか、有効になっていません。WebAssembly は Bitwarden アプリを使用するために必要です。",
+    "message": "WebAssembly はお使いのブラウザでサポートされていないか、有効になっていません。WebAssembly は Edge IT Vault アプリを使用するために必要です。",
     "description": "'WebAssembly' is a technical term and should not be translated."
   },
   "showMore": {
@@ -8042,7 +8042,7 @@
     "message": "エラー: 復号できません"
   },
   "removeMasterPasswordForOrgUserKeyConnector": {
-    "message": "あなたの組織では、Bitwarden へのログインにマスターパスワードを使用しなくなりました。続行するには、組織とドメインを確認してください。"
+    "message": "あなたの組織では、Edge IT Vault へのログインにマスターパスワードを使用しなくなりました。続行するには、組織とドメインを確認してください。"
   },
   "continueWithLogIn": {
     "message": "ログインして続行"
@@ -8128,7 +8128,7 @@
     "message": "タイムアウト時の動作を変更するには、ロック解除方法を設定してください"
   },
   "sessionTimeoutSuppressedByConnectedDevice": {
-    "message": "Bitwarden デスクトップアプリで管理されています。編集するにはデスクトップアプリを開いてください。"
+    "message": "Edge IT Vault デスクトップアプリで管理されています。編集するにはデスクトップアプリを開いてください。"
   },
   "percentageCompleted": {
     "message": "$PERCENT$% 完了",
@@ -8224,20 +8224,20 @@
     "message": "コンマで区切ると複数のメールアドレスを入力できます。"
   },
   "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
+    "message": "user@edgeitky.com , user@acme.com"
   },
   "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
+    "message": "user@edgeitky.com, user@acme.com"
   },
   "downloadBitwardenApps": {
-    "message": "Bitwarden アプリをダウンロード"
+    "message": "Edge IT Vault アプリをダウンロード"
   },
   "emailProtected": {
     "message": "メールアドレス保護"
   },
   "sendPasswordHelperText": {
     "message": "この Send を表示するには、各個人がパスワードを入力する必要があります",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "userVerificationFailed": {
     "message": "ユーザー認証に失敗しました。"
@@ -8249,7 +8249,7 @@
     "message": "デスクトップアプリとロック解除を連動させる"
   },
   "syncUnlockWithDesktopDescription1": {
-    "message": "Bitwarden ブラウザー拡張機能とデスクトップアプリのロック・ロック解除を一緒に行います。利用可能な場合は生体認証を使用します。"
+    "message": "Edge IT Vault ブラウザー拡張機能とデスクトップアプリのロック・ロック解除を一緒に行います。利用可能な場合は生体認証を使用します。"
   },
   "sharedUnlockUnavailableUntrustedDevice": {
     "message": "このデバイスを記憶しないことを選択したため、共有ロック解除は利用できません。この設定を有効にするには、再度ログインしてください。"
@@ -8258,13 +8258,13 @@
     "message": "新しい権限が必要です"
   },
   "sharedUnlockDesktopPermissionDesc": {
-    "message": "共有ロック解除を使用するには、Bitwarden はデスクトップアプリと通信する権限が必要です。続行するとブラウザが承認を求めます。"
+    "message": "共有ロック解除を使用するには、Edge IT Vault はデスクトップアプリと通信する権限が必要です。続行するとブラウザが承認を求めます。"
   },
   "sharedUnlockDesktopPermissionWarning": {
-    "message": "Bitwarden はロックされ再読み込みされます。承認すると拡張機能が再読み込みされ、保管庫がロックされます。"
+    "message": "Edge IT Vault はロックされ再読み込みされます。承認すると拡張機能が再読み込みされ、保管庫がロックされます。"
   },
   "biometricPermissionDesc": {
-    "message": "生体認証ロック解除を使用するには、Bitwarden はデスクトップアプリと通信する権限が必要です。続行するとブラウザが承認を求めます。"
+    "message": "生体認証ロック解除を使用するには、Edge IT Vault はデスクトップアプリと通信する権限が必要です。続行するとブラウザが承認を求めます。"
   },
   "enterMonth": {
     "message": "月を入力してください。"
@@ -8387,7 +8387,7 @@
   },
   "sendCreated": {
     "message": "Send を作成しました",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "numericInputError": {
     "message": "数値を入力してください"
@@ -8422,26 +8422,26 @@
   },
   "sendNotCompliantWithYourOrgsPolicy": {
     "message": "組織の Send ポリシーに準拠していません",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDisabledNonCompliantBannerMessage": {
     "message": "この Send を編集するには、コピーを作成してください。この Send が設定された削除日時に期限切れになる可能性がある場合は、アクションは必要ありません",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "makeACopy": {
     "message": "コピーを作成"
   },
   "orgDoesNotAllowTextSends": {
     "message": "テキストの Send はあなたの組織では許可されていません",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "orgDoesNotAllowFileSends": {
     "message": "ファイルの Send はあなたの組織では許可されていません",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendWillAutomaticallyExpire": {
     "message": "この Send は設定された削除日時に自動的に期限切れになります",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "errorImportingMyItemsMultiCollection": {
     "message": "複数のコレクションに含まれるアイテムは、マイアイテムにインポートできません"
@@ -8767,15 +8767,15 @@
     "message": "アイテム ID を判断できません"
   },
   "newExperienceDialogTitle": {
-    "message": "Bitwarden が新しい見た目になりました",
+    "message": "Edge IT Vault が新しい見た目になりました",
     "description": "Title of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogDesc": {
-    "message": "信頼できるセキュリティは変わらず、使い勝手を向上。 フィードバックに基づいて再設計された Bitwarden 保管庫で、思い通りの検索や作業を簡単にできます。",
+    "message": "信頼できるセキュリティは変わらず、使い勝手を向上。 フィードバックに基づいて再設計された Edge IT Vault 保管庫で、思い通りの検索や作業を簡単にできます。",
     "description": "Body copy of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogImgAlt": {
-    "message": "再設計された Bitwarden 保管庫のプレビューです。",
+    "message": "再設計された Edge IT Vault 保管庫のプレビューです。",
     "description": "Alt text for the screenshot shown in the dialog that introduces the redesigned vault."
   },
   "exploreTheNewVault": {

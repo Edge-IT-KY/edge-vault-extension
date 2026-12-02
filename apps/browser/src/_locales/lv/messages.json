@@ -1,20 +1,20 @@
 {
   "appName": {
-    "message": "Bitwarden"
+    "message": "Edge IT Vault"
   },
   "appLogoLabel": {
-    "message": "Bitwarden logotips"
+    "message": "Edge IT Vault logotips"
   },
   "extName": {
-    "message": "Bitwarden paroļu pārvaldnieks",
+    "message": "Edge IT Vault paroļu pārvaldnieks",
     "description": "Extension name, MUST be less than 40 characters (Safari restriction)"
   },
   "extNameBeta": {
-    "message": "Bitwarden paroļu pārvaldnieks Beta",
+    "message": "Edge IT Vault paroļu pārvaldnieks Beta",
     "description": "Extension name for the beta channel, MUST be less than 40 characters (Safari restriction)"
   },
   "extDesc": {
-    "message": "Bitwarden viegli aizsargā visas paroles, paroļu atslēgas un jutīgu informāciju mājās, darbā vai ceļā",
+    "message": "Edge IT Vault viegli aizsargā visas paroles, paroļu atslēgas un jutīgu informāciju mājās, darbā vai ceļā",
     "description": "Extension description, MUST be less than 112 characters (Safari restriction)"
   },
   "loginOrCreateNewAccount": {
@@ -27,7 +27,7 @@
     "message": "Izveidot kontu"
   },
   "newToBitwarden": {
-    "message": "Bitwarden iepriekš nav izmantots?"
+    "message": "Edge IT Vault iepriekš nav izmantots?"
   },
   "logInWithPasskey": {
     "message": "Pieteikties ar piekļuves atslēgu"
@@ -324,22 +324,22 @@
     "message": "Pāriet uz tīmekļa lietotni?"
   },
   "continueToWebAppDesc": {
-    "message": "Vairāk sava Bitwarden konta iespēju var izpētīt tīmekļa vietnē."
+    "message": "Vairāk sava Edge IT Vault konta iespēju var izpētīt tīmekļa vietnē."
   },
   "continueToHelpCenter": {
     "message": "Pāriet uz palīdzības centru?"
   },
   "continueToHelpCenterDesc": {
-    "message": "Vairāk par to, kā izmantot Bitwarden, var uzzināt palīdzības centrā."
+    "message": "Vairāk par to, kā izmantot Edge IT Vault, var uzzināt palīdzības centrā."
   },
   "continueToBrowserExtensionStore": {
     "message": "Turpināt pārlūka paplašinājumu veikalā?"
   },
   "continueToBrowserExtensionStoreDesc": {
-    "message": "Var palīdzēt citiem noskaidrot, vai Bitwarden viņiem der. To var izdarīt pārlūka lietotņu veikalā, atstājot vērtējumu."
+    "message": "Var palīdzēt citiem noskaidrot, vai Edge IT Vault viņiem der. To var izdarīt pārlūka lietotņu veikalā, atstājot vērtējumu."
   },
   "changeMasterPasswordOnWebConfirmation": {
-    "message": "Savu galveno paroli var mainīt Bitwarden tīmekļa lietotnē."
+    "message": "Savu galveno paroli var mainīt Edge IT Vault tīmekļa lietotnē."
   },
   "fingerprintPhrase": {
     "message": "Atpazīšanas vārdkopa",
@@ -356,43 +356,43 @@
     "message": "Atteikties"
   },
   "aboutBitwarden": {
-    "message": "Par Bitwarden"
+    "message": "Par Edge IT Vault"
   },
   "about": {
     "message": "Par"
   },
   "moreFromBitwarden": {
-    "message": "Vairāk no Bitwarden"
+    "message": "Vairāk no Edge IT Vault"
   },
   "continueToBitwardenDotCom": {
-    "message": "Pāriet uz bitwarden.com?"
+    "message": "Pāriet uz edgeitky.com?"
   },
   "bitwardenForBusiness": {
-    "message": "Bitwarden uzņēmējdarbībai"
+    "message": "Edge IT Vault uzņēmējdarbībai"
   },
   "bitwardenAuthenticator": {
-    "message": "Bitwarden autentificētājs"
+    "message": "Edge IT Vault autentificētājs"
   },
   "continueToAuthenticatorPageDesc": {
-    "message": "Bitwarden autentificētājs ļauj glabāt autentificētāja atslēgas un izveidot TOTP kodus divpakāpju apliecināšanas plūsmām. Vairāk var uzzināt tīmekļvietnē bitwarden.com"
+    "message": "Edge IT Vault autentificētājs ļauj glabāt autentificētāja atslēgas un izveidot TOTP kodus divpakāpju apliecināšanas plūsmām. Vairāk var uzzināt tīmekļvietnē edgeitky.com"
   },
   "bitwardenSecretsManager": {
-    "message": "Bitwarden noslēpumu pārvaldnieks"
+    "message": "Edge IT Vault noslēpumu pārvaldnieks"
   },
   "continueToSecretsManagerPageDesc": {
-    "message": "Droša izstrādātāju noslēpumu uzglabāšana, pārvaldīšana un kopīgošana ar Bitwarden noslēpumu pārvaldnieku. Vairāk var uzzināt tīmekļvietnē bitwarden.com."
+    "message": "Droša izstrādātāju noslēpumu uzglabāšana, pārvaldīšana un kopīgošana ar Edge IT Vault noslēpumu pārvaldnieku. Vairāk var uzzināt tīmekļvietnē edgeitky.com."
   },
   "passwordlessDotDev": {
     "message": "Passwordless.dev"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Plūdenu un drošu pieteikšanās pieredžu, kas ir brīvas no ierastajām parolēm, izveidošana ar Passwordless.dev. Vairāk var uzzināt tīmekļvietnē bitwarden.com."
+    "message": "Plūdenu un drošu pieteikšanās pieredžu, kas ir brīvas no ierastajām parolēm, izveidošana ar Passwordless.dev. Vairāk var uzzināt tīmekļvietnē edgeitky.com."
   },
   "freeBitwardenFamilies": {
-    "message": "Bezmaksas Bitwarden ģimenēm"
+    "message": "Bezmaksas Edge IT Vault ģimenēm"
   },
   "freeBitwardenFamiliesPageDesc": {
-    "message": "Tev ir tiesības uz bezmaksas Bitwarden ģimenēm. Šo piedāvājumu šodien var pieņemt tīmekļa lietotnē."
+    "message": "Tev ir tiesības uz bezmaksas Edge IT Vault ģimenēm. Šo piedāvājumu šodien var pieņemt tīmekļa lietotnē."
   },
   "version": {
     "message": "Laidiens"
@@ -458,13 +458,13 @@
     "message": "Palīdzība un atsauksmes"
   },
   "helpCenter": {
-    "message": "Bitwarden palīdzības centrs"
+    "message": "Edge IT Vault palīdzības centrs"
   },
   "communityForums": {
-    "message": "Izpētīt Bitwarden kopienas forumus"
+    "message": "Izpētīt Edge IT Vault kopienas forumus"
   },
   "contactSupport": {
-    "message": "Sazināties ar Bitwarden atbalstu"
+    "message": "Sazināties ar Edge IT Vault atbalstu"
   },
   "sync": {
     "message": "Sinhronizēt"
@@ -486,7 +486,7 @@
     "message": "Automātiski veido spēcīgas, neatkārtojamas paroles visiem pieteikšanās vienumiem."
   },
   "bitWebVaultApp": {
-    "message": "Bitwarden tīmekļa lietotne"
+    "message": "Edge IT Vault tīmekļa lietotne"
   },
   "select": {
     "message": "Izvēlēties"
@@ -864,8 +864,8 @@
     "message": "Lejupielādēt un tad kopīgot nepilnību noteikšānas atskaiti ar"
   },
   "bitwardenSupport": {
-    "message": "Bitwarden atbalsts",
-    "description": "Link text following the troubleshooting description sentence. 'Bitwarden' should not be translated."
+    "message": "Edge IT Vault atbalsts",
+    "description": "Link text following the troubleshooting description sentence. 'Edge IT Vault' should not be translated."
   },
   "download": {
     "message": "Lejupielādēt"
@@ -906,7 +906,7 @@
       },
       "hostname": {
         "content": "$2",
-        "example": "bitwarden.com"
+        "example": "vault.edgeitky.com"
       }
     }
   },
@@ -918,7 +918,7 @@
     "placeholders": {
       "host": {
         "content": "$1",
-        "example": "vault.bitwarden.com"
+        "example": "vault.edgeitky.com"
       }
     }
   },
@@ -1081,10 +1081,10 @@
     "message": "Padarīt divpakāpju apliecināšanu plūdenu"
   },
   "totpHelper": {
-    "message": "Bitwarden var glabāt un aizpildīt divpakāpju apliecinājuma kodus. Atslēga jāievieto starpliktuvē un jāielīmē šajā laukā."
+    "message": "Edge IT Vault var glabāt un aizpildīt divpakāpju apliecinājuma kodus. Atslēga jāievieto starpliktuvē un jāielīmē šajā laukā."
   },
   "totpHelperWithCapture": {
-    "message": "Bitwarden var glabāt un aizpildīt divpakāpju apliecinājuma kodus. Jāizvēlas kameras ikona, lai veiktu tīmekļvietnes autentificētāja kvadrātkoda ekrānuzņēmumu, vai jāievieto starpliktuvē atslēga un jāielīmē šajā laukā."
+    "message": "Edge IT Vault var glabāt un aizpildīt divpakāpju apliecinājuma kodus. Jāizvēlas kameras ikona, lai veiktu tīmekļvietnes autentificētāja kvadrātkoda ekrānuzņēmumu, vai jāievieto starpliktuvē atslēga un jāielīmē šajā laukā."
   },
   "learnMoreAboutAuthenticators": {
     "message": "Uzzināt vairāk par autentificētājiem"
@@ -1171,10 +1171,10 @@
     "message": "Jāievada nosaukums."
   },
   "twoStepLoginConfirmation": {
-    "message": "Divpakāpju pieteikšanās padara kontu krietni drošāku, pieprasot apstiprināt pieteikšanos ar tādu citu ierīču vai pakalpojumu starpniecību kā drošības atslēga, autentificētāja lietotne, īsziņa, tālruņa zvans vai e-pasts. Divpakāpju pieteikšanos var iespējot bitwarden.com tīmekļa glabātavā. Vai tagad apmeklēt tīmekļvietni?"
+    "message": "Divpakāpju pieteikšanās padara kontu krietni drošāku, pieprasot apstiprināt pieteikšanos ar tādu citu ierīču vai pakalpojumu starpniecību kā drošības atslēga, autentificētāja lietotne, īsziņa, tālruņa zvans vai e-pasts. Divpakāpju pieteikšanos var iespējot edgeitky.com tīmekļa glabātavā. Vai tagad apmeklēt tīmekļvietni?"
   },
   "twoStepLoginConfirmationContent": {
-    "message": "Savu kontu var padarīt drošāku ar divpakāpju pieteikšanās uzstādīšanu Bitwarden tīmekļa lietotnē."
+    "message": "Savu kontu var padarīt drošāku ar divpakāpju pieteikšanās uzstādīšanu Edge IT Vault tīmekļa lietotnē."
   },
   "twoStepLoginConfirmationTitle": {
     "message": "Pāriet uz tīmekļa lietotni?"
@@ -1225,7 +1225,7 @@
   },
   "addDomain": {
     "message": "Pievienot domēna vārdu",
-    "description": "'Domain' here refers to an internet domain name (e.g. 'bitwarden.com') and the message in whole described the act of putting a domain value into the context."
+    "description": "'Domain' here refers to an internet domain name (e.g. 'edgeitky.com') and the message in whole described the act of putting a domain value into the context."
   },
   "addedItem": {
     "message": "Vienums pievienots"
@@ -1333,7 +1333,7 @@
     "message": "Pārlēkt uz iestatījumu"
   },
   "notificationAddDesc": {
-    "message": "Vai Bitwarden atcerēties šo paroli?"
+    "message": "Vai Edge IT Vault atcerēties šo paroli?"
   },
   "notificationAddSave": {
     "message": "Jā, saglabāt"
@@ -1369,11 +1369,11 @@
     }
   },
   "notificationLoginSaveConfirmation": {
-    "message": "saglabāts Bitwarden.",
+    "message": "saglabāts Edge IT Vault.",
     "description": "Shown to user after item is saved."
   },
   "notificationLoginUpdatedConfirmation": {
-    "message": "atjaunināts Bitwarden.",
+    "message": "atjaunināts Edge IT Vault.",
     "description": "Shown to user after item is updated."
   },
   "selectItemAriaLabel": {
@@ -1471,13 +1471,13 @@
     "message": "Vaicāt, vai saglabāt jaunas piekļuves atslēgas vai pieteikties ar glabātavā esošajām piekļuves atslēgām. Attiecas uz visiem kontiem, kuri ir pieteikušies."
   },
   "notificationChangeDesc": {
-    "message": "Vai atjaunināt šo paroli Bitwarden?"
+    "message": "Vai atjaunināt šo paroli Edge IT Vault?"
   },
   "notificationChangeSave": {
     "message": "Jā, atjaunināt"
   },
   "notificationUnlockDesc": {
-    "message": "Jāatslēdz Bitwarden glabātava, lai pabeigtu automātiskās aizpildes pieprasījumu."
+    "message": "Jāatslēdz Edge IT Vault glabātava, lai pabeigtu automātiskās aizpildes pieprasījumu."
   },
   "notificationUnlock": {
     "message": "Atslēgt"
@@ -1786,10 +1786,10 @@
     "message": "Šī parole tiks izmantota, lai izgūtu un ievietotu šo datni"
   },
   "accountRestrictedOptionDescription": {
-    "message": "Jāizmanto konta šifrēšanas atslēga, kas iegūta no lietotājvārda un galvenās paroles, lai šifrētu izguvi un atļautu ievietošanu tikai pašreizējā Bitwarden kontā."
+    "message": "Jāizmanto konta šifrēšanas atslēga, kas iegūta no lietotājvārda un galvenās paroles, lai šifrētu izguvi un atļautu ievietošanu tikai pašreizējā Edge IT Vault kontā."
   },
   "passwordProtectedOptionDescription": {
-    "message": "Uzstādīt paroli, lai šifrētu izguvi un tad to ievietotu jebkurā Bitwarden kontā, izmantojot atšifrēšanas paroli."
+    "message": "Uzstādīt paroli, lai šifrētu izguvi un tad to ievietotu jebkurā Edge IT Vault kontā, izmantojot atšifrēšanas paroli."
   },
   "exportTypeHeading": {
     "message": "Izgūšanas veids"
@@ -1818,7 +1818,7 @@
     "message": "Šī izguve šifrē datus ar konta šifrēšanas atslēgu. Ja tā jebkad tiks mainīta, izvadi vajadzētu veikt vēlreiz, jo vairs nebūs iespējams atšifrēt šo datni."
   },
   "encExportAccountWarningDesc": {
-    "message": "Katram Bitwarden kontam ir neatkārtojamas šifrēšanas atslēgas, tādēļ nav iespējams ievietot šifrētu izguvi citā kontā."
+    "message": "Katram Edge IT Vault kontam ir neatkārtojamas šifrēšanas atslēgas, tādēļ nav iespējams ievietot šifrētu izguvi citā kontā."
   },
   "exportMasterPassword": {
     "message": "Ievadīt galveno paroli, lai izgūtu glabātavas saturu."
@@ -1842,7 +1842,7 @@
     "message": "Pievienot kopīgotu mapi"
   },
   "bitwardenForBusinessPageDesc": {
-    "message": "Bitwarden uzņēmējdarbībai nodrošina iespēju kopīgot savas glabātavas vienumus ar citiem, kad tiek izmantota apvienība. Vairāk var uzzināt tīmekļvietnē bitwarden.com."
+    "message": "Edge IT Vault uzņēmējdarbībai nodrošina iespēju kopīgot savas glabātavas vienumus ar citiem, kad tiek izmantota apvienība. Vairāk var uzzināt tīmekļvietnē edgeitky.com."
   },
   "moveToOrganization": {
     "message": "Pārvietot uz apvienību"
@@ -1996,7 +1996,7 @@
     "message": "Pārvaldīt dalību"
   },
   "premiumManageAlert": {
-    "message": "Dalību ir iespējams pārvaldīt bitwarden.com tīmekļa glabātavā. Vai tagad apmeklēt tīmekļvietni?"
+    "message": "Dalību ir iespējams pārvaldīt edgeitky.com tīmekļa glabātavā. Vai tagad apmeklēt tīmekļvietni?"
   },
   "premiumRefresh": {
     "message": "Atjaunot dalību"
@@ -2044,7 +2044,7 @@
     "message": "Iegādāties Premium"
   },
   "premiumPurchaseAlertV2": {
-    "message": "Premium var iegādāties Bitwarden tīmekļa lietotnē sava konta iestatījumos."
+    "message": "Premium var iegādāties Edge IT Vault tīmekļa lietotnē sava konta iestatījumos."
   },
   "premiumFeatures": {
     "message": "Uzlabo uz \"Premium\" un saņem:"
@@ -2150,8 +2150,8 @@
     "message": "Autentificētāja lietotne"
   },
   "authenticatorAppDescV2": {
-    "message": "Jāievada autentificētāja lietotnes, piemēram, Bitwarden Authenticator, izveidots kods.",
-    "description": "'Bitwarden Authenticator' is a product name and should not be translated."
+    "message": "Jāievada autentificētāja lietotnes, piemēram, Edge IT Vault Authenticator, izveidots kods.",
+    "description": "'Edge IT Vault Authenticator' is a product name and should not be translated."
   },
   "yubiKeyTitleV2": {
     "message": "Yubico OTP drošības atslēga"
@@ -2183,7 +2183,7 @@
     "message": "Pašmitināta vide"
   },
   "selfHostedBaseUrlHint": {
-    "message": "Jānorāda sava pašizvietotā Bitward servera pamata URL. Piemērs: https://bitwarden.uznemums.lv"
+    "message": "Jānorāda sava pašizvietotā Bitward servera pamata URL. Piemērs: https://Edge IT Vault.uznemums.lv"
   },
   "selfHostedCustomEnvHeader": {
     "message": "Papildu konfigurācijā ir iespējams norādīt URL katram pakalpojumam atsevišķi."
@@ -2236,7 +2236,7 @@
     "message": "Viegla automātiskās aizpildes ieteikumu atrašana"
   },
   "autofillSpotlightDesc": {
-    "message": "Jāizslēdz sava pārlūka automātiskās aizpildes iestatījumi, lai tie nebūtu pretrunā ar Bitwarden."
+    "message": "Jāizslēdz sava pārlūka automātiskās aizpildes iestatījumi, lai tie nebūtu pretrunā ar Edge IT Vault."
   },
   "turnOffBrowserAutofill": {
     "message": "Izslēgt $BROWSER$ automātisko aizpildi",
@@ -2293,7 +2293,7 @@
     "message": "Rādīt automātiskās aizpildes ieteikumuis veidlapu laukos"
   },
   "howDoesBitwardenProtectFromPhishing": {
-    "message": "Kā Bitwarden aizsargā datus no pikšķerēšanas?"
+    "message": "Kā Edge IT Vault aizsargā datus no pikšķerēšanas?"
   },
   "currentWebsite": {
     "message": "Pašreizējā tīmekļvietne"
@@ -3202,7 +3202,7 @@
     "message": "Vāja galvenā parole"
   },
   "weakMasterPasswordDesc": {
-    "message": "Jūsu izvēlētā galvenā parole ir vāja. Jums vajadzētu izmantot drošu galveno paroli (vai paroles vārdkopu), lai pienācīgi aizsargātu savu Bitwarden kontu. Vai tiešām vēlaties izmantot šo galveno paroli?"
+    "message": "Jūsu izvēlētā galvenā parole ir vāja. Jums vajadzētu izmantot drošu galveno paroli (vai paroles vārdkopu), lai pienācīgi aizsargātu savu Edge IT Vault kontu. Vai tiešām vēlaties izmantot šo galveno paroli?"
   },
   "rotateAccountEncKey": {
     "message": "Arī mainīt mana konta šifrēšanas atslēgu"
@@ -3214,7 +3214,7 @@
     "message": "Vai tiešām vēlaties mainīt sava konta šifrēšanas atslēgu?"
   },
   "updateEncryptionKeyWarning": {
-    "message": "Pēc šifrēšanas atslēgas atjaunināšanas ir nepieciešams atteikties un tad pieteikties visās Bitwarden lietotnēs, kas pašreiz tiek izmantotas (piemēram, tālruņa lietotnē vai pārlūku paplašinājumā). Ja tas netiks darīts (tā tiek lejupielādēta jaunā šifrēšanas atslēga), dati var tikt bojāti. Tiks veikts automātisks atteikšanās mēģinājums, tomēr tas var notikt ar aizkavi."
+    "message": "Pēc šifrēšanas atslēgas atjaunināšanas ir nepieciešams atteikties un tad pieteikties visās Edge IT Vault lietotnēs, kas pašreiz tiek izmantotas (piemēram, tālruņa lietotnē vai pārlūku paplašinājumā). Ja tas netiks darīts (tā tiek lejupielādēta jaunā šifrēšanas atslēga), dati var tikt bojāti. Tiks veikts automātisks atteikšanās mēģinājums, tomēr tas var notikt ar aizkavi."
   },
   "updateEncryptionKeyAccountExportWarning": {
     "message": "Visi saglabātie kontam ierobežotie eksporti kļūs nederīgi."
@@ -3242,10 +3242,10 @@
     "message": "Iestatīt PIN"
   },
   "setYourPinCode": {
-    "message": "Iestatīt PIN kodu Bitwarden atslēgšanai. PIN iestatījumi tiks atiestatīti pēc pilnīgas izrakstīšanās no lietotnes."
+    "message": "Iestatīt PIN kodu Edge IT Vault atslēgšanai. PIN iestatījumi tiks atiestatīti pēc pilnīgas izrakstīšanās no lietotnes."
   },
   "setPinCode": {
-    "message": "Šo PIN var izmantot, lai atslēgtu Bitwarden. PIN tiks atiestatīts pēc pilnīgas atteikšanās lietotnē."
+    "message": "Šo PIN var izmantot, lai atslēgtu Edge IT Vault. PIN tiks atiestatīts pēc pilnīgas atteikšanās lietotnē."
   },
   "pinRequired": {
     "message": "Ir nepieciešams PIN kods."
@@ -3266,7 +3266,7 @@
     "message": "Tiek gaidīts apstiprinājums no darbvirsmas"
   },
   "awaitDesktopDesc": {
-    "message": "Lūgums apstiprināt ar biometriju Bitwarden darbvirsmas lietotnē, lai iespējotu biometriju pārlūkā."
+    "message": "Lūgums apstiprināt ar biometriju Edge IT Vault darbvirsmas lietotnē, lai iespējotu biometriju pārlūkā."
   },
   "lockWithMasterPassOnRestart": {
     "message": "Aizslēgt ar galveno paroli pēc pārlūka atsāknēšanas"
@@ -3390,7 +3390,7 @@
     }
   },
   "topLayerHijackWarning": {
-    "message": "Šī lapa traucē Bitwarden darbību. Bitwarden iekļautā izvēlne ir īslaicīgi atspējot kā drošības mērs."
+    "message": "Šī lapa traucē Edge IT Vault darbību. Edge IT Vault iekļautā izvēlne ir īslaicīgi atspējot kā drošības mērs."
   },
   "setMasterPassword": {
     "message": "Uzstādīt galveno paroli"
@@ -3447,7 +3447,7 @@
     "message": "Jaunā galvenā parole neatbilst nosacījumu prasībām."
   },
   "receiveMarketingEmails": {
-    "message": "Saņemiet Bitwarden atjauninājumus savā iesūtnē."
+    "message": "Saņemiet Edge IT Vault atjauninājumus savā iesūtnē."
   },
   "unsubscribe": {
     "message": "Atteikt abonēšanu"
@@ -3492,13 +3492,13 @@
     "message": "Savienojums ar pārlūku nav iespējots"
   },
   "desktopIntegrationDisabledDesc": {
-    "message": "Savienojums ar pārlūku nav iespējots Bitwarden darbvirsmas lietotnē. Lūgums iespējot to darbvirsmas lietotnes iestatījumos."
+    "message": "Savienojums ar pārlūku nav iespējots Edge IT Vault darbvirsmas lietotnē. Lūgums iespējot to darbvirsmas lietotnes iestatījumos."
   },
   "startDesktopTitle": {
-    "message": "Palaist Bitwarden darbvirsmas lietotni"
+    "message": "Palaist Edge IT Vault darbvirsmas lietotni"
   },
   "startDesktopDesc": {
-    "message": "Bitwarden darbvirsmas lietotnei ir jābūt sāknētai, pirms šī iespēja var tikt izmantota."
+    "message": "Edge IT Vault darbvirsmas lietotnei ir jābūt sāknētai, pirms šī iespēja var tikt izmantota."
   },
   "errorEnableBiometricTitle": {
     "message": "Nevar iespējot biometriju"
@@ -3552,13 +3552,13 @@
     "message": "Biometrija neizdevās"
   },
   "biometricsFailedDesc": {
-    "message": "Biometriju nevar pabeigt, jāapsver galvenās paroles izmantošana vai atteikšanās. Ja tas turpinās, lūgums sazināties ar Bitwarden atbalstu."
+    "message": "Biometriju nevar pabeigt, jāapsver galvenās paroles izmantošana vai atteikšanās. Ja tas turpinās, lūgums sazināties ar Edge IT Vault atbalstu."
   },
   "nativeMessagingPermissionErrorTitle": {
     "message": "Atļauja nav piešķirta"
   },
   "nativeMessagingPermissionErrorDesc": {
-    "message": "Bez atļaujas sazināties ar Bitwarden datora lietotni mēs nevaram nodrošināt biometriju pārlūka paplašinājumā. Lūdzu, mēģiniet vēlreiz."
+    "message": "Bez atļaujas sazināties ar Edge IT Vault datora lietotni mēs nevaram nodrošināt biometriju pārlūka paplašinājumā. Lūdzu, mēģiniet vēlreiz."
   },
   "nativeMessagingPermissionSidebarTitle": {
     "message": "Atļaujas pieprasījuma kļūda"
@@ -3595,7 +3595,7 @@
     "message": "Izņēmuma domēni"
   },
   "excludedDomainsDesc": {
-    "message": "Bitwarden nevaicās saglabāt pieteikšanās datus šiem domēniem. Ir jāpārlādē lapa, lai izmaiņas iedarbotos."
+    "message": "Edge IT Vault nevaicās saglabāt pieteikšanās datus šiem domēniem. Ir jāpārlādē lapa, lai izmaiņas iedarbotos."
   },
   "blockedDomainsDesc": {
     "message": "Automātiskā aizpilde un citas saistītās iespējas šajās tīmekļvietnēs netiks piedāvātas. Ir jāatsvaidzina lapa, lai izmaiņas iedarbotos."
@@ -3727,24 +3727,24 @@
     "message": "Riskam pakļauto pieteikšanās vienumu saraksta attēlojums."
   },
   "welcomeDialogGraphicAlt": {
-    "message": "Bitwarden glabātavas lapas izkārtojuma ilustrācija."
+    "message": "Edge IT Vault glabātavas lapas izkārtojuma ilustrācija."
   },
   "generatePasswordSlideDesc": {
     "message": "Riskam pakļauto vienumu vietnē ar automātiskās aizpildes izvēlni var ātri izveidot stipru, neatkārtojamu paroli.",
     "description": "Description of the generate password slide on the at-risk password page carousel"
   },
   "generatePasswordSlideImgAltPeriod": {
-    "message": "Bitwarden automātiskās izvēlnes attēlojums, kurā ir redzama izveidota parole."
+    "message": "Edge IT Vault automātiskās izvēlnes attēlojums, kurā ir redzama izveidota parole."
   },
   "updateInBitwarden": {
-    "message": "Atjaunināt Bitwarden"
+    "message": "Atjaunināt Edge IT Vault"
   },
   "updateInBitwardenSlideDesc": {
-    "message": "Bitwarden tad vaicās atjaunināt paroli paroļu pārvaldniekā.",
-    "description": "Description of the update in Bitwarden slide on the at-risk password page carousel"
+    "message": "Edge IT Vault tad vaicās atjaunināt paroli paroļu pārvaldniekā.",
+    "description": "Description of the update in Edge IT Vault slide on the at-risk password page carousel"
   },
   "updateInBitwardenSlideImgAltPeriod": {
-    "message": "Bitwarden paziņojuma, kas aicina lietotāju atjaunināt pieteikšanās vienumu, attēlojums."
+    "message": "Edge IT Vault paziņojuma, kas aicina lietotāju atjaunināt pieteikšanās vienumu, attēlojums."
   },
   "turnOnAutofill": {
     "message": "Ieslēgt automātisko aizpildi"
@@ -3798,11 +3798,11 @@
   },
   "send": {
     "message": "Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDetails": {
     "message": "Informācija par Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendTypeText": {
     "message": "Teksts"
@@ -3815,7 +3815,7 @@
   },
   "allSends": {
     "message": "Visi Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "maxAccessCountReached": {
     "message": "Sasniegts lielākais pieļaujamais piekļuves reižu skaits",
@@ -3835,7 +3835,7 @@
   },
   "copySendLink": {
     "message": "Ievietot Send saiti starpliktuvē",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "removePassword": {
     "message": "Noņemt paroli"
@@ -3848,11 +3848,11 @@
   },
   "deletedSend": {
     "message": "Send izdzēsts",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendLink": {
     "message": "Send saite",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "disabled": {
     "message": "Atspējots"
@@ -3862,26 +3862,26 @@
   },
   "deleteSend": {
     "message": "Izdzēst Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deleteSendConfirmation": {
     "message": "Vai tiešām izdzēst šo Send?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deleteSendPermanentConfirmation": {
     "message": "Vai tiešām neatgriezeniski izdzēst šo Send?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "editSend": {
     "message": "Labot Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deletionDate": {
     "message": "Dzēšanas datums"
   },
   "deletionDateDescV2": {
     "message": "Send šajā datumā tiks neatgriezeniski izdzēsts.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "expirationDate": {
     "message": "Derīguma beigu datums"
@@ -3903,38 +3903,38 @@
   },
   "createSend": {
     "message": "Jauns Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createSendV2": {
     "message": "Izveidot “Send”",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "newPassword": {
     "message": "Jauna parole"
   },
   "sendDisabled": {
     "message": "Send noņemts",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDisabledWarning": {
     "message": "Uzņēmuma nosacījumu dēļ ir iespējams izdzēst tikai esošu Send.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createdSend": {
     "message": "Send izveidots",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createdSendSuccessfully": {
     "message": "Send tika veiksmīgi izveidots.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInHoursSingle": {
     "message": "Send būs pieejams nākamo stundu ikvienam, kuram ir saite.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInHours": {
     "message": "Send būs pieejams nākamās $HOURS$ stundas ikvienam, kuram ir saite.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "hours": {
         "content": "$1",
@@ -3944,11 +3944,11 @@
   },
   "sendExpiresInDaysSingle": {
     "message": "Send būs pieejams nākamo dienu ikvienam, kuram ir saite.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInDays": {
     "message": "Send būs pieejams nākamās $DAYS$ dienas ikvienam, kuram ir saite.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "days": {
         "content": "$1",
@@ -3967,7 +3967,7 @@
   },
   "sendCreatedDescriptionV2": {
     "message": "Kopējiet un koplietojiet šo Send saiti. Send būs pieejams ikvienam ar saiti nākamās $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3977,7 +3977,7 @@
   },
   "sendCreatedDescriptionPassword": {
     "message": "Kopējiet un koplietojiet šo Send saiti. Send būs pieejams ikvienam ar saiti un jūsu iestatīto paroli nākamās $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3987,7 +3987,7 @@
   },
   "sendCreatedDescriptionEmail": {
     "message": "Kopējiet un koplietojiet šo Send saiti. To varēs skatīt jūsu norādītās personas nākamās $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3997,11 +3997,11 @@
   },
   "sendLinkCopied": {
     "message": "Send saite ievietota starpliktuvē",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "editedSend": {
     "message": "Send saglabāts",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "popOut": {
     "message": "Atvērt atsevišķi"
@@ -4259,10 +4259,10 @@
     "message": "Kļūda automātiskās aizpildes datu iegūšanā"
   },
   "couldNotDecryptVaultItem": {
-    "message": "Bitwarden nevarēja atšifrēt zemāk norādīto glabātavas vienumu. Sazinieties ar Bitwarden klientu atbalstu un norādiet zemāk esošo vienuma ID, lai noskaidrotu, vai to var atgūt."
+    "message": "Edge IT Vault nevarēja atšifrēt zemāk norādīto glabātavas vienumu. Sazinieties ar Edge IT Vault klientu atbalstu un norādiet zemāk esošo vienuma ID, lai noskaidrotu, vai to var atgūt."
   },
   "couldNotDecryptVaultItems": {
-    "message": "Bitwarden nevarēja atšifrēt zemāk norādītos glabātavas vienumus. Sazinieties ar Bitwarden klientu atbalstu un norādiet zemāk esošos vienumu ID, lai noskaidrotu, vai tos var atgūt."
+    "message": "Edge IT Vault nevarēja atšifrēt zemāk norādītos glabātavas vienumus. Sazinieties ar Edge IT Vault klientu atbalstu un norādiet zemāk esošos vienumu ID, lai noskaidrotu, vai tos var atgūt."
   },
   "itemId": {
     "message": "Vienuma ID",
@@ -4372,11 +4372,11 @@
     }
   },
   "forwarderGeneratedBy": {
-    "message": "Izveidoja Bitwarden.",
+    "message": "Izveidoja Edge IT Vault.",
     "description": "Displayed with the address on the forwarding service's configuration screen."
   },
   "forwarderGeneratedByWithWebsite": {
-    "message": "Tīmekļvietne: $WEBSITE$. Izveidoja Bitwarden.",
+    "message": "Tīmekļvietne: $WEBSITE$. Izveidoja Edge IT Vault.",
     "description": "Displayed with the address on the forwarding service's configuration screen.",
     "placeholders": {
       "WEBSITE": {
@@ -4598,7 +4598,7 @@
     "message": "Uz ierīci ir nosūtīts paziņojums."
   },
   "notificationSentDevicePart1": {
-    "message": "Bitwarden jāatslēdz savā ierīcē vai"
+    "message": "Edge IT Vault jāatslēdz savā ierīcē vai"
   },
   "notificationSentDeviceAnchor": {
     "message": "tīmekļa lietotnē"
@@ -4956,11 +4956,11 @@
   },
   "sendsTitleNoItems": {
     "message": "Drošā veidā nosūti jūtīgu informāciju",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendsBodyNoItems": {
     "message": "Drošā veidā kopīgo datnes un datus ar ikvienu jebkurā platformā! Tava informācija paliks pilnībā šifrēta, vienlaikus ierobežojot riskantumu.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "inputRequired": {
     "message": "Jāievada vērtība."
@@ -5098,15 +5098,15 @@
     "message": "Pāriet uz saturu"
   },
   "bitwardenOverlayButton": {
-    "message": "Bitwarden automātiskās aizpildes izvēlnes poga",
+    "message": "Edge IT Vault automātiskās aizpildes izvēlnes poga",
     "description": "Page title for the iframe containing the overlay button"
   },
   "toggleBitwardenVaultOverlay": {
-    "message": "Pārslēgt Bitwarden automātiskās aizpildes izvēlni",
+    "message": "Pārslēgt Edge IT Vault automātiskās aizpildes izvēlni",
     "description": "Screen reader and tool tip label for the overlay button"
   },
   "bitwardenVault": {
-    "message": "Bitwarden automātiskās aizpildes izvēlne",
+    "message": "Edge IT Vault automātiskās aizpildes izvēlne",
     "description": "Page title in overlay"
   },
   "unlockYourAccountToViewMatchingLogins": {
@@ -5178,7 +5178,7 @@
     "description": "Screen reader text (aria-label) for new identity button within inline menu"
   },
   "bitwardenOverlayMenuAvailable": {
-    "message": "Ir pieejama Bitwarden automātiskās aizpildes izvēlne. Jānospiež poga ar bultu uz leju, lai atlasītu.",
+    "message": "Ir pieejama Edge IT Vault automātiskās aizpildes izvēlne. Jānospiež poga ar bultu uz leju, lai atlasītu.",
     "description": "Screen reader text for announcing when the overlay opens on the page"
   },
   "turnOn": {
@@ -5550,7 +5550,7 @@
     "message": "Secure by design"
   },
   "importDataSecureByDesignBody": {
-    "message": "End-to-end encrypted handoff. Bitwarden never sees your $VENDOR$ login details.",
+    "message": "End-to-end encrypted handoff. Edge IT Vault never sees your $VENDOR$ login details.",
     "placeholders": {
       "vendor": {
         "content": "$1",
@@ -5725,7 +5725,7 @@
     "description": "Followed by a literal filename (my_passwords.json) rendered as code."
   },
   "importGnomeInstructionsFileHere": {
-    "message": "failu šeit uz Bitwarden.",
+    "message": "failu šeit uz Edge IT Vault.",
     "description": "Follows the my_passwords.json filename."
   },
   "importPasswordagentInstructions": {
@@ -6392,7 +6392,7 @@
     "message": "Pašlaik izmantotais konts"
   },
   "bitwardenAccount": {
-    "message": "Bitwarden konts"
+    "message": "Edge IT Vault konts"
   },
   "availableAccounts": {
     "message": "Pieejamie konti"
@@ -6438,8 +6438,8 @@
     "description": "Label indicating the most common import formats"
   },
   "uriMatchDefaultStrategyHint": {
-    "message": "URI atbilstības noteikšana ir veids, kā Bitwarden atpazīst automātiskās aizpildes ieteikumus.",
-    "description": "Explains to the user that URI match detection determines how Bitwarden suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
+    "message": "URI atbilstības noteikšana ir veids, kā Edge IT Vault atpazīst automātiskās aizpildes ieteikumus.",
+    "description": "Explains to the user that URI match detection determines how Edge IT Vault suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
   },
   "regExAdvancedOptionWarning": {
     "message": "\"Regulārā izteiksme\" ir lietpratējiem paredzēta iespēja ar paaugstinātu piekļuves datu atklāšanas bīstamību.",
@@ -6482,24 +6482,24 @@
     "description": "Body content for dialog which asks if the user wants to proceed to the browser's keyboard shortcut settings page"
   },
   "overrideDefaultBrowserAutofillTitle": {
-    "message": "Padarīt Bitwarden par noklusējuma paroļu pārvaldnieku?",
+    "message": "Padarīt Edge IT Vault par noklusējuma paroļu pārvaldnieku?",
     "description": "Dialog title facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutofillDescription": {
-    "message": "Šīs iespējas neņemšana vērā var radīt nesaderības starp Bitwarden automātiskās aizpildes izvēlni un pārlūka.",
+    "message": "Šīs iespējas neņemšana vērā var radīt nesaderības starp Edge IT Vault automātiskās aizpildes izvēlni un pārlūka.",
     "description": "Dialog message facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutoFillSettings": {
-    "message": "Padarīt Bitwarden par noklusējuma paroļu pārvaldnieku",
+    "message": "Padarīt Edge IT Vault par noklusējuma paroļu pārvaldnieku",
     "description": "Label for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerCalloutTitle": {
     "message": "Padari savu automātiskās aizpildes pieredzi labāku",
-    "description": "Title for the callout that prompts users to set Bitwarden as their default password manager"
+    "description": "Title for the callout that prompts users to set Edge IT Vault as their default password manager"
   },
   "defaultPasswordManagerCalloutDesc": {
-    "message": "Tiks vaicāts piešķirt pārlūkam $BROWSER$ atļauju padarīt Bitwarden par galveno paroļu pārvaldnieku.",
-    "description": "Description for the callout that prompts users to set Bitwarden as their default password manager",
+    "message": "Tiks vaicāts piešķirt pārlūkam $BROWSER$ atļauju padarīt Edge IT Vault par galveno paroļu pārvaldnieku.",
+    "description": "Description for the callout that prompts users to set Edge IT Vault as their default password manager",
     "placeholders": {
       "browser": {
         "content": "$1",
@@ -6508,11 +6508,11 @@
     }
   },
   "privacyPermissionAdditionNotGrantedTitle": {
-    "message": "Nebija iespējams iestatīt Bitwarden kā noklusējuma paroļu pārvaldnieku",
+    "message": "Nebija iespējams iestatīt Edge IT Vault kā noklusējuma paroļu pārvaldnieku",
     "description": "Title for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "privacyPermissionAdditionNotGrantedDescription": {
-    "message": "Ir nepieciešams Bitwarden nodrošināt pārlūka privātuma atļaujas, lai iestatītu to kā noklusējuma paroļu pārvaldnieku.",
+    "message": "Ir nepieciešams Edge IT Vault nodrošināt pārlūka privātuma atļaujas, lai iestatītu to kā noklusējuma paroļu pārvaldnieku.",
     "description": "Description for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "makeDefault": {
@@ -6520,11 +6520,11 @@
     "description": "Button text for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerPromptTitle": {
-    "message": "Padarīt Bitwarden par pārlūka noklusējuma paroļu pārvaldnieku"
+    "message": "Padarīt Edge IT Vault par pārlūka noklusējuma paroļu pārvaldnieku"
   },
   "defaultPasswordManagerPromptTitleV2": {
-    "message": "Padarīt Bitwarden par noklusējuma paroļu pārvaldnieku",
-    "description": "Label for the setting to make Bitwarden the default password manager"
+    "message": "Padarīt Edge IT Vault par noklusējuma paroļu pārvaldnieku",
+    "description": "Label for the setting to make Edge IT Vault the default password manager"
   },
   "defaultPasswordManagerSettingHintV2": {
     "message": "Jāizslēdz pārlūka automātiskās aizpildes iestatījumi, lai izvairītos no nesaderībām.",
@@ -6535,13 +6535,13 @@
     "description": "Link text to browser autofill settings in the default password manager setting hint."
   },
   "defaultPasswordManagerPromptStep2AfterAllow": {
-    "message": "pārlūka uzvednē, lai dotu Bitwarden atļauju mainīt iestatījumus."
+    "message": "pārlūka uzvednē, lai dotu Edge IT Vault atļauju mainīt iestatījumus."
   },
   "defaultPasswordManagerPromptStep3": {
     "message": "Mēs izslēgsim pārlūka iebūvēto paroļu pārvaldnieku, lai varētu izbaudīt drošu pieteikšanāš pieredzi."
   },
   "defaultPasswordManagerSuccessToast": {
-    "message": "Bitwarden tika padarīts par pārlūka noklusējuma paroļu pārvaldnieku"
+    "message": "Edge IT Vault tika padarīts par pārlūka noklusējuma paroļu pārvaldnieku"
   },
   "allow": {
     "message": "Atļaut",
@@ -6952,16 +6952,16 @@
     "message": "Lejupielādēt pielikumu"
   },
   "downloadBitwarden": {
-    "message": "Lejupielādē Bitwarden"
+    "message": "Lejupielādē Edge IT Vault"
   },
   "downloadBitwardenOnAllDevices": {
-    "message": "Lejupielādē Bitwarden visās ierīcēs"
+    "message": "Lejupielādē Edge IT Vault visās ierīcēs"
   },
   "getTheMobileApp": {
     "message": "Iegūsti viedierīču lietotni"
   },
   "getTheMobileAppDesc": {
-    "message": "Piekļūsti savām parolēm kustībā ar Bitwarden viedierīču lietotni!"
+    "message": "Piekļūsti savām parolēm kustībā ar Edge IT Vault viedierīču lietotni!"
   },
   "getTheDesktopApp": {
     "message": "Iegūsti darbvirsmas lietotni"
@@ -6970,7 +6970,7 @@
     "message": "Piekļūsti savai glabātavai bez pārlūka, tad iestati atslēgšanu ar biometriju, lai paātrinātu atslēgšanu gan darbvirsmas lietotnē, gan pārlūka paplašinājumā!"
   },
   "downloadFromBitwardenNow": {
-    "message": "Lejupielādē no bitwarden.com tagad"
+    "message": "Lejupielādē no edgeitky.com tagad"
   },
   "getItOnGooglePlay": {
     "message": "Iegūt to Google Play"
@@ -7401,15 +7401,15 @@
   },
   "fileSends": {
     "message": "Datņu Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "textSends": {
     "message": "Teksta Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "itemSends": {
     "message": "Vienuma Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "accountActions": {
     "message": "Konta darbības"
@@ -7514,10 +7514,10 @@
     "message": "Atslēgšana ar biometriju nav pieejama nepareizi konfigurētu sistēmas datņu dēļ."
   },
   "biometricsStatusHelptextDesktopDisconnected": {
-    "message": "Atslēgšana ar biometriju nav pieejama, jo Bitwarden darbvirsmas lietotne ir aizvērta."
+    "message": "Atslēgšana ar biometriju nav pieejama, jo Edge IT Vault darbvirsmas lietotne ir aizvērta."
   },
   "biometricsStatusHelptextNotEnabledInDesktop": {
-    "message": "Atslēgšana ar biometriju nav pieejama, jo tā nav iespējota $EMAIL$ Bitwarden darbvirsmas lietotnē.",
+    "message": "Atslēgšana ar biometriju nav pieejama, jo tā nav iespējota $EMAIL$ Edge IT Vault darbvirsmas lietotnē.",
     "placeholders": {
       "email": {
         "content": "$1",
@@ -7549,8 +7549,8 @@
     "description": "Notification message for when a password has been regenerated"
   },
   "saveToBitwarden": {
-    "message": "Saglabāt Bitwarden",
-    "description": "Confirmation message for saving a login to Bitwarden"
+    "message": "Saglabāt Edge IT Vault",
+    "description": "Confirmation message for saving a login to Edge IT Vault"
   },
   "spaceCharacterDescriptor": {
     "message": "Atstarpe",
@@ -7793,13 +7793,13 @@
     "message": "Use folders to organize vault items. They're just for you. No one else will see or use them."
   },
   "introCarouselLabel": {
-    "message": "Laipni lūdzam Bitwarden"
+    "message": "Laipni lūdzam Edge IT Vault"
   },
   "securityPrioritized": {
     "message": "Drošība pirmajā vietā"
   },
   "securityPrioritizedBody": {
-    "message": "Pieteikšanās vienumu, karšu un identitāšu glabāšana savā drošajā glabātavā. Bitwarden izmanto nulles zināšanu pilnīgu šifrēšanu, lai aizsargātu to, kas Tev ir svarīgs."
+    "message": "Pieteikšanās vienumu, karšu un identitāšu glabāšana savā drošajā glabātavā. Edge IT Vault izmanto nulles zināšanu pilnīgu šifrēšanu, lai aizsargātu to, kas Tev ir svarīgs."
   },
   "quickLogin": {
     "message": "Ātra un vienkārša pieteikšanās"
@@ -7817,7 +7817,7 @@
     "message": "Tavi dati, kad un kur vien tie ir nepieciešami"
   },
   "secureDevicesBody": {
-    "message": "Neierobežotu paroļu skaitu var saglabāt neierobežotā ierīdžu daudzumā ar Bitwarden viedtālruņa, pārlūka un darbvirsmas lietotni."
+    "message": "Neierobežotu paroļu skaitu var saglabāt neierobežotā ierīdžu daudzumā ar Edge IT Vault viedtālruņa, pārlūka un darbvirsmas lietotni."
   },
   "nudgeBadgeAria": {
     "message": "1 paziņojums"
@@ -7826,7 +7826,7 @@
     "message": "Ievietot esošas paroles"
   },
   "emptyVaultNudgeBody": {
-    "message": "Ievietotājs ir izmantojams, lai pieteikšanās vienumus ātri pārnest uz Bitwarden bez pašrocīgas to pievienošanas."
+    "message": "Ievietotājs ir izmantojams, lai pieteikšanās vienumus ātri pārnest uz Edge IT Vault bez pašrocīgas to pievienošanas."
   },
   "emptyVaultNudgeButton": {
     "message": "Ievietot tagad"
@@ -7945,7 +7945,7 @@
     "message": "Par šo iestatījumu"
   },
   "permitCipherDetailsDescription": {
-    "message": "Bitwarden izmantos saglabātos pieteikšanās vienuma URI, lai noteiktu, kuru ikonu vai paroles nomaiņas URL izmantot, lai uzlabotu pieredzi. Šī pakalpojuma izmantošanas laikā nekāda informācija netiek ievākta vai saglabāta."
+    "message": "Edge IT Vault izmantos saglabātos pieteikšanās vienuma URI, lai noteiktu, kuru ikonu vai paroles nomaiņas URL izmantot, lai uzlabotu pieredzi. Šī pakalpojuma izmantošanas laikā nekāda informācija netiek ievākta vai saglabāta."
   },
   "showQuickCopyActionsDetailsDescription": {
     "message": "Pievienojiet 3 ātrās kopēšanas pogas blakus vienumiem, lai kopētu lietotājvārdu, paroli vai verifikācijas kodu starpliktuvē."
@@ -7954,7 +7954,7 @@
     "message": "Nav atļaujas apskatīt šo lapu. Jāmēģina pieteikties ar citu kontu."
   },
   "wasmNotSupported": {
-    "message": "WebAssembly šajā pārlūkā netiek atbalstīts vai nav iespējots. WebAssebly ir nepieciešams, lai izmantotu Bitwarden lietotni.",
+    "message": "WebAssembly šajā pārlūkā netiek atbalstīts vai nav iespējots. WebAssebly ir nepieciešams, lai izmantotu Edge IT Vault lietotni.",
     "description": "'WebAssembly' is a technical term and should not be translated."
   },
   "showMore": {
@@ -8042,7 +8042,7 @@
     "message": "Kļūda: nevar atšifrēt"
   },
   "removeMasterPasswordForOrgUserKeyConnector": {
-    "message": "Apvienība vairs neizmanto galvenās paroles, lai pieteiktos Bitwarden. Lai turpinātu, jāapliecina apvienība un domēns."
+    "message": "Apvienība vairs neizmanto galvenās paroles, lai pieteiktos Edge IT Vault. Lai turpinātu, jāapliecina apvienība un domēns."
   },
   "continueWithLogIn": {
     "message": "Turpināt ar pieteikšanos"
@@ -8128,7 +8128,7 @@
     "message": "Iestatiet atslēgšanas metodi, lai mainītu taimauta darbību"
   },
   "sessionTimeoutSuppressedByConnectedDevice": {
-    "message": "Pārvalda Bitwarden datora lietotne. Lai rediģētu, atveriet datora lietotni."
+    "message": "Pārvalda Edge IT Vault datora lietotne. Lai rediģētu, atveriet datora lietotni."
   },
   "percentageCompleted": {
     "message": "$PERCENT$% pabeigts",
@@ -8224,20 +8224,20 @@
     "message": "Ievadiet vairākus e-pastus, atdalot tos ar komatu."
   },
   "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
+    "message": "user@edgeitky.com , user@acme.com"
   },
   "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
+    "message": "user@edgeitky.com, user@acme.com"
   },
   "downloadBitwardenApps": {
-    "message": "Lejupielādēt Bitwarden lietotnes"
+    "message": "Lejupielādēt Edge IT Vault lietotnes"
   },
   "emailProtected": {
     "message": "E-pasts aizsargāts"
   },
   "sendPasswordHelperText": {
     "message": "Cilvēkiem būs jāievada parole, lai apskatītu šo Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "userVerificationFailed": {
     "message": "Lietotāja apliecināšana neizdevās."
@@ -8249,7 +8249,7 @@
     "message": "Synchronize unlock with desktop"
   },
   "syncUnlockWithDesktopDescription1": {
-    "message": "The Bitwarden browser extension and desktop app lock and unlock together. Biometrics will be used if available."
+    "message": "The Edge IT Vault browser extension and desktop app lock and unlock together. Biometrics will be used if available."
   },
   "sharedUnlockUnavailableUntrustedDevice": {
     "message": "Koplietotā atslēgšana nav pieejama, jo izvēlējāties neatcerēties šo ierīci. Lai iespējotu šo iestatījumu, mēģiniet pierakstīties vēlreiz."
@@ -8258,13 +8258,13 @@
     "message": "Nepieciešama jauna atļauja"
   },
   "sharedUnlockDesktopPermissionDesc": {
-    "message": "Lai izmantotu koplietoto atslēgšanu, Bitwarden ir nepieciešama atļauja sazināties ar datora lietotni. Turpinot, pārlūks lūgs to apstiprināt."
+    "message": "Lai izmantotu koplietoto atslēgšanu, Edge IT Vault ir nepieciešama atļauja sazināties ar datora lietotni. Turpinot, pārlūks lūgs to apstiprināt."
   },
   "sharedUnlockDesktopPermissionWarning": {
-    "message": "Bitwarden bloķēs un pārloadēs. Pēc apstiprināšanas paplašinājums pārloadēsies un bloķēs jūsu glabātavu."
+    "message": "Edge IT Vault bloķēs un pārloadēs. Pēc apstiprināšanas paplašinājums pārloadēsies un bloķēs jūsu glabātavu."
   },
   "biometricPermissionDesc": {
-    "message": "Lai izmantotu biometrisko atslēgšanu, Bitwarden ir nepieciešama atļauja sazināties ar datora lietotni. Turpinot, pārlūks lūgs to apstiprināt."
+    "message": "Lai izmantotu biometrisko atslēgšanu, Edge IT Vault ir nepieciešama atļauja sazināties ar datora lietotni. Turpinot, pārlūks lūgs to apstiprināt."
   },
   "enterMonth": {
     "message": "Ievadiet mēnesi."
@@ -8387,7 +8387,7 @@
   },
   "sendCreated": {
     "message": "Send izveidots",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "numericInputError": {
     "message": "Ievadei jābūt skaitliskai"
@@ -8422,26 +8422,26 @@
   },
   "sendNotCompliantWithYourOrgsPolicy": {
     "message": "Neatbilst jūsu organizācijas Send politikai",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDisabledNonCompliantBannerMessage": {
     "message": "Lai labotu šo “Send”, jāizveido kopija. Ja šis “Send” var beigties iestatītajā izdzēšanas datumā, nav nepieciešams veikt nekādas darbības",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "makeACopy": {
     "message": "Izveidot kopiju"
   },
   "orgDoesNotAllowTextSends": {
     "message": "Jūsu organizācijai nav atļauti teksta Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "orgDoesNotAllowFileSends": {
     "message": "Jūsu organizācijai nav atļauti failu Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendWillAutomaticallyExpire": {
     "message": "Šis Send automātiski beigsies iestatītajā dzēšanas datumā",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "errorImportingMyItemsMultiCollection": {
     "message": "“Mani vienumi” nevar ievietot vienumus, kas ir daļa no vairākiem krājumiem"
@@ -8767,15 +8767,15 @@
     "message": "Unable to determine item ID"
   },
   "newExperienceDialogTitle": {
-    "message": "Bitwarden has a new look",
+    "message": "Edge IT Vault has a new look",
     "description": "Title of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogDesc": {
-    "message": "Better experience, same trusted security. The Bitwarden vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
+    "message": "Better experience, same trusted security. The Edge IT Vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
     "description": "Body copy of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogImgAlt": {
-    "message": "A preview of the redesigned Bitwarden vault.",
+    "message": "A preview of the redesigned Edge IT Vault.",
     "description": "Alt text for the screenshot shown in the dialog that introduces the redesigned vault."
   },
   "exploreTheNewVault": {

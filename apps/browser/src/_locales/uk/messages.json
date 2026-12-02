@@ -1,20 +1,20 @@
 {
   "appName": {
-    "message": "Bitwarden"
+    "message": "Edge IT Vault"
   },
   "appLogoLabel": {
-    "message": "Логотип Bitwarden"
+    "message": "Логотип Edge IT Vault"
   },
   "extName": {
-    "message": "Bitwarden – менеджер паролів",
+    "message": "Edge IT Vault – менеджер паролів",
     "description": "Extension name, MUST be less than 40 characters (Safari restriction)"
   },
   "extNameBeta": {
-    "message": "Bitwarden – менеджер паролів Beta",
+    "message": "Edge IT Vault – менеджер паролів Beta",
     "description": "Extension name for the beta channel, MUST be less than 40 characters (Safari restriction)"
   },
   "extDesc": {
-    "message": "Вдома, на роботі чи в дорозі, Bitwarden захищає ваші паролі, ключі доступу та конфіденційну інформацію",
+    "message": "Вдома, на роботі чи в дорозі, Edge IT Vault захищає ваші паролі, ключі доступу та конфіденційну інформацію",
     "description": "Extension description, MUST be less than 112 characters (Safari restriction)"
   },
   "loginOrCreateNewAccount": {
@@ -27,7 +27,7 @@
     "message": "Створити обліковий запис"
   },
   "newToBitwarden": {
-    "message": "Вперше у Bitwarden?"
+    "message": "Вперше у Edge IT Vault?"
   },
   "logInWithPasskey": {
     "message": "Увійти з ключем доступу"
@@ -324,22 +324,22 @@
     "message": "Продовжити у вебпрограмі?"
   },
   "continueToWebAppDesc": {
-    "message": "Ознайомтеся з іншими функціями вашого облікового запису Bitwarden у вебпрограмі."
+    "message": "Ознайомтеся з іншими функціями вашого облікового запису Edge IT Vault у вебпрограмі."
   },
   "continueToHelpCenter": {
     "message": "Перейти до довідкового центру?"
   },
   "continueToHelpCenterDesc": {
-    "message": "Дізнайтеся більше про те, як використовувати Bitwarden в довідковому центрі."
+    "message": "Дізнайтеся більше про те, як використовувати Edge IT Vault в довідковому центрі."
   },
   "continueToBrowserExtensionStore": {
     "message": "Перейти до вебмагазину розширень?"
   },
   "continueToBrowserExtensionStoreDesc": {
-    "message": "Допоможіть іншим дізнатися про Bitwarden. Відвідайте вебмагазин розширень для вашого браузера і поставте оцінку."
+    "message": "Допоможіть іншим дізнатися про Edge IT Vault. Відвідайте вебмагазин розширень для вашого браузера і поставте оцінку."
   },
   "changeMasterPasswordOnWebConfirmation": {
-    "message": "Ви можете змінити головний пароль у вебпрограмі Bitwarden."
+    "message": "Ви можете змінити головний пароль у вебпрограмі Edge IT Vault."
   },
   "fingerprintPhrase": {
     "message": "Фраза відбитка",
@@ -356,43 +356,43 @@
     "message": "Вийти"
   },
   "aboutBitwarden": {
-    "message": "Про Bitwarden"
+    "message": "Про Edge IT Vault"
   },
   "about": {
     "message": "Про розширення"
   },
   "moreFromBitwarden": {
-    "message": "Більше від Bitwarden"
+    "message": "Більше від Edge IT Vault"
   },
   "continueToBitwardenDotCom": {
-    "message": "Продовжити на bitwarden.com?"
+    "message": "Продовжити на edgeitky.com?"
   },
   "bitwardenForBusiness": {
-    "message": "Bitwarden для бізнесу"
+    "message": "Edge IT Vault для бізнесу"
   },
   "bitwardenAuthenticator": {
-    "message": "Bitwarden Authenticator"
+    "message": "Edge IT Vault Authenticator"
   },
   "continueToAuthenticatorPageDesc": {
-    "message": "Bitwarden Authenticator дозволяє зберігати ключі авторизації та генерувати одноразові коди TOTP для двоетапної перевірки. Дізнайтеся більше про це на вебсайті bitwarden.com"
+    "message": "Edge IT Vault Authenticator дозволяє зберігати ключі авторизації та генерувати одноразові коди TOTP для двоетапної перевірки. Дізнайтеся більше про це на вебсайті edgeitky.com"
   },
   "bitwardenSecretsManager": {
-    "message": "Менеджер секретів Bitwarden"
+    "message": "Менеджер секретів Edge IT Vault"
   },
   "continueToSecretsManagerPageDesc": {
-    "message": "Надійно зберігайте секретні ключі розробників та діліться ними за допомогою менеджера секретів Bitwarden. Докладніше на вебсайті bitwarden.com."
+    "message": "Надійно зберігайте секретні ключі розробників та діліться ними за допомогою менеджера секретів Edge IT Vault. Докладніше на вебсайті edgeitky.com."
   },
   "passwordlessDotDev": {
     "message": "Passwordless.dev"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Організуйте функціональну та безпечну роботу без використання традиційного методу входу з паролями за допомогою Passwordless.dev. Дізнайтеся більше на вебсайті bitwarden.com."
+    "message": "Організуйте функціональну та безпечну роботу без використання традиційного методу входу з паролями за допомогою Passwordless.dev. Дізнайтеся більше на вебсайті edgeitky.com."
   },
   "freeBitwardenFamilies": {
-    "message": "Bitwarden Families безплатно"
+    "message": "Edge IT Vault Families безплатно"
   },
   "freeBitwardenFamiliesPageDesc": {
-    "message": "Для вас доступна безплатна можливість Bitwarden Families. Отримайте цю пропозицію у вебпрограмі."
+    "message": "Для вас доступна безплатна можливість Edge IT Vault Families. Отримайте цю пропозицію у вебпрограмі."
   },
   "version": {
     "message": "Версія"
@@ -458,13 +458,13 @@
     "message": "Допомога і зворотний зв'язок"
   },
   "helpCenter": {
-    "message": "Центр допомоги Bitwarden"
+    "message": "Центр допомоги Edge IT Vault"
   },
   "communityForums": {
-    "message": "Форуми спільноти Bitwarden"
+    "message": "Форуми спільноти Edge IT Vault"
   },
   "contactSupport": {
-    "message": "Звернутися в службу підтримки Bitwarden"
+    "message": "Звернутися в службу підтримки Edge IT Vault"
   },
   "sync": {
     "message": "Синхронізація"
@@ -486,7 +486,7 @@
     "message": "Автоматичне генерування стійких, унікальних паролів."
   },
   "bitWebVaultApp": {
-    "message": "Вебпрограма Bitwarden"
+    "message": "Вебпрограма Edge IT Vault"
   },
   "select": {
     "message": "Обрати"
@@ -864,8 +864,8 @@
     "message": "Завантажте, а потім поширте діагностичний звіт"
   },
   "bitwardenSupport": {
-    "message": "Підтримка Bitwarden",
-    "description": "Link text following the troubleshooting description sentence. 'Bitwarden' should not be translated."
+    "message": "Підтримка Edge IT Vault",
+    "description": "Link text following the troubleshooting description sentence. 'Edge IT Vault' should not be translated."
   },
   "download": {
     "message": "Завантажити"
@@ -906,7 +906,7 @@
       },
       "hostname": {
         "content": "$2",
-        "example": "bitwarden.com"
+        "example": "vault.edgeitky.com"
       }
     }
   },
@@ -918,7 +918,7 @@
     "placeholders": {
       "host": {
         "content": "$1",
-        "example": "vault.bitwarden.com"
+        "example": "vault.edgeitky.com"
       }
     }
   },
@@ -1081,10 +1081,10 @@
     "message": "Спростіть двоетапну перевірку"
   },
   "totpHelper": {
-    "message": "Bitwarden може автоматично заповнювати одноразові коди двоетапної перевірки. Скопіюйте і вставте ключ у це поле."
+    "message": "Edge IT Vault може автоматично заповнювати одноразові коди двоетапної перевірки. Скопіюйте і вставте ключ у це поле."
   },
   "totpHelperWithCapture": {
-    "message": "Bitwarden може автоматично заповнювати одноразові коди двоетапної перевірки. Відкрийте камеру, щоб сканувати QR-код на цьому вебсайті, або скопіюйте і вставте ключ у це поле."
+    "message": "Edge IT Vault може автоматично заповнювати одноразові коди двоетапної перевірки. Відкрийте камеру, щоб сканувати QR-код на цьому вебсайті, або скопіюйте і вставте ключ у це поле."
   },
   "learnMoreAboutAuthenticators": {
     "message": "Докладніше про програми автентифікації"
@@ -1171,10 +1171,10 @@
     "message": "Введіть назву."
   },
   "twoStepLoginConfirmation": {
-    "message": "Двоетапна перевірка дає змогу надійніше захистити ваш обліковий запис, вимагаючи підтвердження входу з використанням іншого пристрою, наприклад, за допомогою ключа безпеки, програми автентифікації, SMS, телефонного виклику, або е-пошти. Ви можете налаштувати двоетапну перевірку в сховищі на bitwarden.com. Хочете перейти на вебсайт зараз?"
+    "message": "Двоетапна перевірка дає змогу надійніше захистити ваш обліковий запис, вимагаючи підтвердження входу з використанням іншого пристрою, наприклад, за допомогою ключа безпеки, програми автентифікації, SMS, телефонного виклику, або е-пошти. Ви можете налаштувати двоетапну перевірку в сховищі на edgeitky.com. Хочете перейти на вебсайт зараз?"
   },
   "twoStepLoginConfirmationContent": {
-    "message": "Додайте вищий рівень захисту облікового запису, налаштувавши двоетапну перевірку у вебпрограмі Bitwarden."
+    "message": "Додайте вищий рівень захисту облікового запису, налаштувавши двоетапну перевірку у вебпрограмі Edge IT Vault."
   },
   "twoStepLoginConfirmationTitle": {
     "message": "Продовжити у вебпрограмі?"
@@ -1225,7 +1225,7 @@
   },
   "addDomain": {
     "message": "Додати домен",
-    "description": "'Domain' here refers to an internet domain name (e.g. 'bitwarden.com') and the message in whole described the act of putting a domain value into the context."
+    "description": "'Domain' here refers to an internet domain name (e.g. 'edgeitky.com') and the message in whole described the act of putting a domain value into the context."
   },
   "addedItem": {
     "message": "Запис додано"
@@ -1333,7 +1333,7 @@
     "message": "Перейти до налаштування"
   },
   "notificationAddDesc": {
-    "message": "Чи має Bitwarden зберегти цей пароль?"
+    "message": "Чи має Edge IT Vault зберегти цей пароль?"
   },
   "notificationAddSave": {
     "message": "Зберегти"
@@ -1369,11 +1369,11 @@
     }
   },
   "notificationLoginSaveConfirmation": {
-    "message": "збережено до Bitwarden.",
+    "message": "збережено до Edge IT Vault.",
     "description": "Shown to user after item is saved."
   },
   "notificationLoginUpdatedConfirmation": {
-    "message": "оновлено в Bitwarden.",
+    "message": "оновлено в Edge IT Vault.",
     "description": "Shown to user after item is updated."
   },
   "selectItemAriaLabel": {
@@ -1471,13 +1471,13 @@
     "message": "Запитувати про збереження нових ключів доступу та використання збережених ключів доступу. Застосовується для всіх облікових записів, до яких виконано вхід."
   },
   "notificationChangeDesc": {
-    "message": "Ви хочете оновити цей пароль в Bitwarden?"
+    "message": "Ви хочете оновити цей пароль в Edge IT Vault?"
   },
   "notificationChangeSave": {
     "message": "Оновити"
   },
   "notificationUnlockDesc": {
-    "message": "Розблокуйте своє сховище Bitwarden, щоб завершити запит автозаповнення."
+    "message": "Розблокуйте своє сховище Edge IT Vault, щоб завершити запит автозаповнення."
   },
   "notificationUnlock": {
     "message": "Розблокувати"
@@ -1786,10 +1786,10 @@
     "message": "Цей пароль буде використано для експортування та імпортування цього файлу"
   },
   "accountRestrictedOptionDescription": {
-    "message": "Використовуйте ключ шифрування свого облікового запису, створений на основі імені користувача й головного пароля, щоб зашифрувати експортовані дані та обмежити можливість імпортування лише до поточного облікового запису Bitwarden."
+    "message": "Використовуйте ключ шифрування свого облікового запису, створений на основі імені користувача й головного пароля, щоб зашифрувати експортовані дані та обмежити можливість імпортування лише до поточного облікового запису Edge IT Vault."
   },
   "passwordProtectedOptionDescription": {
-    "message": "Встановіть пароль файлу, щоб зашифрувати експортовані дані та імпортувати до будь-якого облікового запису Bitwarden за допомогою цього пароля."
+    "message": "Встановіть пароль файлу, щоб зашифрувати експортовані дані та імпортувати до будь-якого облікового запису Edge IT Vault за допомогою цього пароля."
   },
   "exportTypeHeading": {
     "message": "Тип експорту"
@@ -1818,7 +1818,7 @@
     "message": "Цей експорт шифрує ваші дані за допомогою ключа шифрування облікового запису. Якщо ви коли-небудь оновите ключ шифрування облікового запису, необхідно виконати експорт знову, оскільки не зможете розшифрувати цей файл експорту."
   },
   "encExportAccountWarningDesc": {
-    "message": "Ключі шифрування унікальні для кожного облікового запису користувача Bitwarden, тому ви не можете імпортувати зашифрований експорт до іншого облікового запису."
+    "message": "Ключі шифрування унікальні для кожного облікового запису користувача Edge IT Vault, тому ви не можете імпортувати зашифрований експорт до іншого облікового запису."
   },
   "exportMasterPassword": {
     "message": "Введіть головний пароль, щоб експортувати дані сховища."
@@ -1842,7 +1842,7 @@
     "message": "Додати спільну теку"
   },
   "bitwardenForBusinessPageDesc": {
-    "message": "Bitwarden для бізнесу дозволяє доступ до записів сховища спільно з іншими користувачами за допомогою організації. Дізнайтеся більше про це на вебсайті bitwarden.com."
+    "message": "Edge IT Vault для бізнесу дозволяє доступ до записів сховища спільно з іншими користувачами за допомогою організації. Дізнайтеся більше про це на вебсайті edgeitky.com."
   },
   "moveToOrganization": {
     "message": "Перемістити до організації"
@@ -1996,7 +1996,7 @@
     "message": "Керувати передплатою"
   },
   "premiumManageAlert": {
-    "message": "Ви можете керувати передплатою у сховищі на bitwarden.com. Хочете перейти на вебсайт зараз?"
+    "message": "Ви можете керувати передплатою у сховищі на edgeitky.com. Хочете перейти на вебсайт зараз?"
   },
   "premiumRefresh": {
     "message": "Оновити стан передплати"
@@ -2044,7 +2044,7 @@
     "message": "Придбати Premium"
   },
   "premiumPurchaseAlertV2": {
-    "message": "Ви можете придбати Premium у налаштуваннях облікового запису вебпрограми Bitwarden."
+    "message": "Ви можете придбати Premium у налаштуваннях облікового запису вебпрограми Edge IT Vault."
   },
   "premiumFeatures": {
     "message": "Передплатіть Premium та отримайте:"
@@ -2150,8 +2150,8 @@
     "message": "Програма автентифікації"
   },
   "authenticatorAppDescV2": {
-    "message": "Введіть код, згенерований програмою для автентифікації, як-от Bitwarden Authenticator.",
-    "description": "'Bitwarden Authenticator' is a product name and should not be translated."
+    "message": "Введіть код, згенерований програмою для автентифікації, як-от Edge IT Vault Authenticator.",
+    "description": "'Edge IT Vault Authenticator' is a product name and should not be translated."
   },
   "yubiKeyTitleV2": {
     "message": "Ключ безпеки Yubico OTP"
@@ -2183,7 +2183,7 @@
     "message": "Середовище власного хостингу"
   },
   "selfHostedBaseUrlHint": {
-    "message": "Вкажіть основну URL-адресу вашого встановлення Bitwarden на власному хостингу. Зразок: https://bitwarden.company.com"
+    "message": "Вкажіть основну URL-адресу вашого встановлення Edge IT Vault на власному хостингу. Зразок: https://vault.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "Для розширеної конфігурації ви можете вказати основну URL-адресу окремо для кожної служби."
@@ -2236,7 +2236,7 @@
     "message": "Користуйтеся пропозиціями автозаповнення"
   },
   "autofillSpotlightDesc": {
-    "message": "Вимкніть налаштування автозаповнення вашого браузера, щоб вони не конфліктували з Bitwarden."
+    "message": "Вимкніть налаштування автозаповнення вашого браузера, щоб вони не конфліктували з Edge IT Vault."
   },
   "turnOffBrowserAutofill": {
     "message": "Вимкнути автозаповнення $BROWSER$",
@@ -2293,7 +2293,7 @@
     "message": "Пропозиції автозаповнення на полях форм"
   },
   "howDoesBitwardenProtectFromPhishing": {
-    "message": "Як Bitwarden захищає ваші дані від шахрайства?"
+    "message": "Як Edge IT Vault захищає ваші дані від шахрайства?"
   },
   "currentWebsite": {
     "message": "Поточний вебсайт"
@@ -3202,7 +3202,7 @@
     "message": "Ненадійний головний пароль"
   },
   "weakMasterPasswordDesc": {
-    "message": "Ваш головний пароль ненадійний. Для належного захисту свого облікового запису Bitwarden використовуйте надійний головний пароль (або парольну фразу). Ви дійсно хочете використати цей пароль?"
+    "message": "Ваш головний пароль ненадійний. Для належного захисту свого облікового запису Edge IT Vault використовуйте надійний головний пароль (або парольну фразу). Ви дійсно хочете використати цей пароль?"
   },
   "rotateAccountEncKey": {
     "message": "Також оновити ключ шифрування мого облікового запису"
@@ -3214,7 +3214,7 @@
     "message": "Ви справді хочете оновити ключ шифрування облікового запису?"
   },
   "updateEncryptionKeyWarning": {
-    "message": "Після оновлення вашого ключа шифрування вам необхідно вийти з системи і потім виконати повторний вхід у всіх програмах Bitwarden, які ви використовуєте. Збій під час виходу й повторного входу (коли завантажується ваш новий ключ шифрування) може призвести до пошкодження даних. Ми спробуємо завершити ваші сеанси автоматично, однак, цей процес може відбутись із затримкою."
+    "message": "Після оновлення вашого ключа шифрування вам необхідно вийти з системи і потім виконати повторний вхід у всіх програмах Edge IT Vault, які ви використовуєте. Збій під час виходу й повторного входу (коли завантажується ваш новий ключ шифрування) може призвести до пошкодження даних. Ми спробуємо завершити ваші сеанси автоматично, однак, цей процес може відбутись із затримкою."
   },
   "updateEncryptionKeyAccountExportWarning": {
     "message": "Будь-які збережені експорти, обмежені обліковим записом, стануть недійсними."
@@ -3242,10 +3242,10 @@
     "message": "Встановити PIN-код"
   },
   "setYourPinCode": {
-    "message": "Встановіть PIN-код для розблокування Bitwarden. Налаштування PIN-коду будуть скинуті, якщо ви коли-небудь повністю вийдете з програми."
+    "message": "Встановіть PIN-код для розблокування Edge IT Vault. Налаштування PIN-коду будуть скинуті, якщо ви коли-небудь повністю вийдете з програми."
   },
   "setPinCode": {
-    "message": "Ви можете використовувати цей PIN-код для розблокування Bitwarden. PIN-код буде скинуто, якщо ви вийдете з програми."
+    "message": "Ви можете використовувати цей PIN-код для розблокування Edge IT Vault. PIN-код буде скинуто, якщо ви вийдете з програми."
   },
   "pinRequired": {
     "message": "Необхідний PIN-код."
@@ -3266,7 +3266,7 @@
     "message": "Очікується підтвердження з комп'ютера"
   },
   "awaitDesktopDesc": {
-    "message": "Щоб увімкнути біометрію в браузері, спершу виконайте це у програмі Bitwarden на комп'ютері."
+    "message": "Щоб увімкнути біометрію в браузері, спершу виконайте це у програмі Edge IT Vault на комп'ютері."
   },
   "lockWithMasterPassOnRestart": {
     "message": "Блокувати головним паролем при перезапуску браузера"
@@ -3381,7 +3381,7 @@
     "message": "Домен форми входу відрізняється від URL-адреси, за якою його було збережено. Оберіть OK, якщо ви все одно хочете її заповнити, або Скасувати для зупинки."
   },
   "autofillIframeWarningTip": {
-    "message": "Щоб надалі не бачити таке попередження, збережіть цей URI, $HOSTNAME$ у записі входу Bitwarden для цього сайту.",
+    "message": "Щоб надалі не бачити таке попередження, збережіть цей URI, $HOSTNAME$ у записі входу Edge IT Vault для цього сайту.",
     "placeholders": {
       "hostname": {
         "content": "$1",
@@ -3390,7 +3390,7 @@
     }
   },
   "topLayerHijackWarning": {
-    "message": "Ця сторінка заважає роботі Bitwarden. Задля безпеки вбудоване меню Bitwarden тимчасово вимкнено."
+    "message": "Ця сторінка заважає роботі Edge IT Vault. Задля безпеки вбудоване меню Edge IT Vault тимчасово вимкнено."
   },
   "setMasterPassword": {
     "message": "Встановити головний пароль"
@@ -3447,7 +3447,7 @@
     "message": "Ваш новий головний пароль не задовольняє вимоги політики."
   },
   "receiveMarketingEmails": {
-    "message": "Отримувати оновлення від Bitwarden електронною поштою."
+    "message": "Отримувати оновлення від Edge IT Vault електронною поштою."
   },
   "unsubscribe": {
     "message": "Відписатися"
@@ -3492,13 +3492,13 @@
     "message": "Інтеграцію з браузером не налаштовано"
   },
   "desktopIntegrationDisabledDesc": {
-    "message": "Інтеграцію з браузером не налаштовано в Bitwarden на комп'ютері. Увімкніть її в налаштуваннях програми на комп'ютері."
+    "message": "Інтеграцію з браузером не налаштовано в Edge IT Vault на комп'ютері. Увімкніть її в налаштуваннях програми на комп'ютері."
   },
   "startDesktopTitle": {
-    "message": "Запустіть програму Bitwarden на комп'ютері"
+    "message": "Запустіть програму Edge IT Vault на комп'ютері"
   },
   "startDesktopDesc": {
-    "message": "Для можливості розблокування з біометрією необхідно запустити програму Bitwarden на комп'ютері."
+    "message": "Для можливості розблокування з біометрією необхідно запустити програму Edge IT Vault на комп'ютері."
   },
   "errorEnableBiometricTitle": {
     "message": "Не вдається налаштувати біометрію"
@@ -3552,13 +3552,13 @@
     "message": "Збій біометрії"
   },
   "biometricsFailedDesc": {
-    "message": "Неможливо виконати біометрію. Скористайтеся головним паролем або вийдіть із системи. Якщо проблема не зникне, зверніться до служби підтримки Bitwarden."
+    "message": "Неможливо виконати біометрію. Скористайтеся головним паролем або вийдіть із системи. Якщо проблема не зникне, зверніться до служби підтримки Edge IT Vault."
   },
   "nativeMessagingPermissionErrorTitle": {
     "message": "Дозвіл не надано"
   },
   "nativeMessagingPermissionErrorDesc": {
-    "message": "Без дозволу з'єднання з програмою Bitwarden на комп'ютері неможливо використовувати біометрію в розширенні браузера. Повторіть спробу."
+    "message": "Без дозволу з'єднання з програмою Edge IT Vault на комп'ютері неможливо використовувати біометрію в розширенні браузера. Повторіть спробу."
   },
   "nativeMessagingPermissionSidebarTitle": {
     "message": "Помилка запиту дозволу"
@@ -3595,7 +3595,7 @@
     "message": "Виключені домени"
   },
   "excludedDomainsDesc": {
-    "message": "Bitwarden не запитуватиме про збереження даних входу для цих доменів. Потрібно оновити сторінку для застосування змін."
+    "message": "Edge IT Vault не запитуватиме про збереження даних входу для цих доменів. Потрібно оновити сторінку для застосування змін."
   },
   "blockedDomainsDesc": {
     "message": "Автозаповнення та інші пов'язані функції не пропонуватимуться для цих вебсайтів. Вам слід оновити сторінку для застосування змін."
@@ -3727,24 +3727,24 @@
     "message": "Ілюстрація списку ризикованих записів."
   },
   "welcomeDialogGraphicAlt": {
-    "message": "Ілюстрація макету сторінки сховища Bitwarden."
+    "message": "Ілюстрація макету сторінки сховища Edge IT Vault."
   },
   "generatePasswordSlideDesc": {
-    "message": "Швидко згенеруйте надійний, унікальний пароль через меню автозаповнення Bitwarden на сайті з ризикованим паролем.",
+    "message": "Швидко згенеруйте надійний, унікальний пароль через меню автозаповнення Edge IT Vault на сайті з ризикованим паролем.",
     "description": "Description of the generate password slide on the at-risk password page carousel"
   },
   "generatePasswordSlideImgAltPeriod": {
-    "message": "Ілюстрація меню автозаповнення Bitwarden, що показує згенерований пароль."
+    "message": "Ілюстрація меню автозаповнення Edge IT Vault, що показує згенерований пароль."
   },
   "updateInBitwarden": {
-    "message": "Оновити в Bitwarden"
+    "message": "Оновити в Edge IT Vault"
   },
   "updateInBitwardenSlideDesc": {
-    "message": "Потім Bitwarden запропонує вам оновити пароль у менеджері паролів.",
-    "description": "Description of the update in Bitwarden slide on the at-risk password page carousel"
+    "message": "Потім Edge IT Vault запропонує вам оновити пароль у менеджері паролів.",
+    "description": "Description of the update in Edge IT Vault slide on the at-risk password page carousel"
   },
   "updateInBitwardenSlideImgAltPeriod": {
-    "message": "Ілюстрація сповіщення Bitwarden, що спонукає користувача оновити пароль."
+    "message": "Ілюстрація сповіщення Edge IT Vault, що спонукає користувача оновити пароль."
   },
   "turnOnAutofill": {
     "message": "Увімкніть автозаповнення"
@@ -3798,11 +3798,11 @@
   },
   "send": {
     "message": "Відправлення",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDetails": {
     "message": "Подробиці відправлення",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendTypeText": {
     "message": "Текст"
@@ -3815,7 +3815,7 @@
   },
   "allSends": {
     "message": "Усі відправлення",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "maxAccessCountReached": {
     "message": "Досягнуто максимальної кількості доступів",
@@ -3835,7 +3835,7 @@
   },
   "copySendLink": {
     "message": "Копіювати посилання відправлення",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "removePassword": {
     "message": "Вилучити пароль"
@@ -3848,11 +3848,11 @@
   },
   "deletedSend": {
     "message": "Відправлення видалено",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendLink": {
     "message": "Посилання на відправлення",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "disabled": {
     "message": "Вимкнено"
@@ -3862,26 +3862,26 @@
   },
   "deleteSend": {
     "message": "Видалити відправлення",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deleteSendConfirmation": {
     "message": "Ви дійсно хочете видалити це відправлення?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deleteSendPermanentConfirmation": {
     "message": "Ви дійсно хочете остаточно видалити це відправлення?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "editSend": {
     "message": "Редагування",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deletionDate": {
     "message": "Термін дії"
   },
   "deletionDateDescV2": {
     "message": "Відправлення буде остаточно видалено у вказану дату.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "expirationDate": {
     "message": "Дата завершення"
@@ -3903,38 +3903,38 @@
   },
   "createSend": {
     "message": "Нове відправлення",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createSendV2": {
     "message": "Створити відправлення",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "newPassword": {
     "message": "Новий пароль"
   },
   "sendDisabled": {
     "message": "Відправлення вилучено",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDisabledWarning": {
     "message": "У зв'язку з політикою компанії, ви можете лише видалити наявне відправлення.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createdSend": {
     "message": "Відправлення створено",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createdSendSuccessfully": {
     "message": "Відправлення успішно створено!",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInHoursSingle": {
     "message": "Це відправлення буде доступним будь-кому за посиланням протягом 1 години.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInHours": {
     "message": "Це відправлення буде доступним будь-кому за посиланням протягом $HOURS$ годин.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "hours": {
         "content": "$1",
@@ -3944,11 +3944,11 @@
   },
   "sendExpiresInDaysSingle": {
     "message": "Це відправлення буде доступним будь-кому за посиланням протягом 1 дня.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInDays": {
     "message": "Це відправлення буде доступним будь-кому за посиланням протягом $DAYS$ днів.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "days": {
         "content": "$1",
@@ -3967,7 +3967,7 @@
   },
   "sendCreatedDescriptionV2": {
     "message": "Скопіюйте посилання на це відправлення і поділіться ним. Відправлення буде доступне за посиланням усім протягом $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3977,7 +3977,7 @@
   },
   "sendCreatedDescriptionPassword": {
     "message": "Скопіюйте посилання на це відправлення і поділіться ним. Відправлення буде доступне за посиланням і встановленим вами паролем усім протягом $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3987,7 +3987,7 @@
   },
   "sendCreatedDescriptionEmail": {
     "message": "Скопіюйте посилання на це відправлення і поділіться ним. Його зможуть переглядати зазначені вами користувачі протягом $TIME$.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3997,11 +3997,11 @@
   },
   "sendLinkCopied": {
     "message": "Посилання на відправлення скопійовано",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "editedSend": {
     "message": "Відправлення збережено",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "popOut": {
     "message": "Відкріпити"
@@ -4259,10 +4259,10 @@
     "message": "Помилка отримання даних автозаповнення"
   },
   "couldNotDecryptVaultItem": {
-    "message": "Bitwarden не зміг розшифрувати наведений нижче запис сховища. Зверніться до служби підтримки Bitwarden і надайте ID цього запису, щоб дізнатися, чи можна його відновити."
+    "message": "Edge IT Vault не зміг розшифрувати наведений нижче запис сховища. Зверніться до служби підтримки Edge IT Vault і надайте ID цього запису, щоб дізнатися, чи можна його відновити."
   },
   "couldNotDecryptVaultItems": {
-    "message": "Bitwarden не зміг розшифрувати наведені нижче записи сховища. Зверніться до служби підтримки Bitwarden і надайте ID цих записів, щоб дізнатися, чи можна їх відновити."
+    "message": "Edge IT Vault не зміг розшифрувати наведені нижче записи сховища. Зверніться до служби підтримки Edge IT Vault і надайте ID цих записів, щоб дізнатися, чи можна їх відновити."
   },
   "itemId": {
     "message": "ID запису",
@@ -4372,11 +4372,11 @@
     }
   },
   "forwarderGeneratedBy": {
-    "message": "Згенеровано Bitwarden.",
+    "message": "Згенеровано Edge IT Vault.",
     "description": "Displayed with the address on the forwarding service's configuration screen."
   },
   "forwarderGeneratedByWithWebsite": {
-    "message": "Вебсайт: $WEBSITE$. Згенеровано Bitwarden.",
+    "message": "Вебсайт: $WEBSITE$. Згенеровано Edge IT Vault.",
     "description": "Displayed with the address on the forwarding service's configuration screen.",
     "placeholders": {
       "WEBSITE": {
@@ -4598,7 +4598,7 @@
     "message": "Сповіщення було надіслано на ваш пристрій."
   },
   "notificationSentDevicePart1": {
-    "message": "Розблокуйте Bitwarden на своєму пристрої або у"
+    "message": "Розблокуйте Edge IT Vault на своєму пристрої або у"
   },
   "notificationSentDeviceAnchor": {
     "message": "вебпрограмі"
@@ -4956,11 +4956,11 @@
   },
   "sendsTitleNoItems": {
     "message": "Безпечно надсилайте конфіденційну інформацію",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendsBodyNoItems": {
     "message": "Безпечно діліться файлами й даними з ким завгодно, на будь-якій платформі. Ваша інформація наскрізно зашифрована та має обмежений доступ.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "inputRequired": {
     "message": "Необхідно ввести дані."
@@ -5098,15 +5098,15 @@
     "message": "Перейти до вмісту"
   },
   "bitwardenOverlayButton": {
-    "message": "Кнопка меню автозаповнення Bitwarden",
+    "message": "Кнопка меню автозаповнення Edge IT Vault",
     "description": "Page title for the iframe containing the overlay button"
   },
   "toggleBitwardenVaultOverlay": {
-    "message": "Перемкнути меню автозаповнення Bitwarden",
+    "message": "Перемкнути меню автозаповнення Edge IT Vault",
     "description": "Screen reader and tool tip label for the overlay button"
   },
   "bitwardenVault": {
-    "message": "Меню автозаповнення Bitwarden",
+    "message": "Меню автозаповнення Edge IT Vault",
     "description": "Page title in overlay"
   },
   "unlockYourAccountToViewMatchingLogins": {
@@ -5178,7 +5178,7 @@
     "description": "Screen reader text (aria-label) for new identity button within inline menu"
   },
   "bitwardenOverlayMenuAvailable": {
-    "message": "Доступне меню автозаповнення Bitwarden. Натисніть клавішу стрілки для вибору.",
+    "message": "Доступне меню автозаповнення Edge IT Vault. Натисніть клавішу стрілки для вибору.",
     "description": "Screen reader text for announcing when the overlay opens on the page"
   },
   "turnOn": {
@@ -5550,7 +5550,7 @@
     "message": "Безпечний за дизайном"
   },
   "importDataSecureByDesignBody": {
-    "message": "Передавання даних із наскрізним шифруванням. Bitwarden ніколи не бачить ваших облікових даних для $VENDOR$.",
+    "message": "Передавання даних із наскрізним шифруванням. Edge IT Vault ніколи не бачить ваших облікових даних для $VENDOR$.",
     "placeholders": {
       "vendor": {
         "content": "$1",
@@ -5725,7 +5725,7 @@
     "description": "Followed by a literal filename (my_passwords.json) rendered as code."
   },
   "importGnomeInstructionsFileHere": {
-    "message": "сюди на Bitwarden.",
+    "message": "сюди на Edge IT Vault.",
     "description": "Follows the my_passwords.json filename."
   },
   "importPasswordagentInstructions": {
@@ -6392,7 +6392,7 @@
     "message": "Активний обліковий запис"
   },
   "bitwardenAccount": {
-    "message": "Обліковий запис Bitwarden"
+    "message": "Обліковий запис Edge IT Vault"
   },
   "availableAccounts": {
     "message": "Доступні облікові записи"
@@ -6438,8 +6438,8 @@
     "description": "Label indicating the most common import formats"
   },
   "uriMatchDefaultStrategyHint": {
-    "message": "Виявлення збігів URI – це спосіб ідентифікації пропозицій автозаповнення Bitwarden.",
-    "description": "Explains to the user that URI match detection determines how Bitwarden suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
+    "message": "Виявлення збігів URI – це спосіб ідентифікації пропозицій автозаповнення Edge IT Vault.",
+    "description": "Explains to the user that URI match detection determines how Edge IT Vault suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
   },
   "regExAdvancedOptionWarning": {
     "message": "Регулярний вираз – це функція, що має підвищений ризик розкриття облікових даних, призначена для досвідчених користувачів.",
@@ -6482,24 +6482,24 @@
     "description": "Body content for dialog which asks if the user wants to proceed to the browser's keyboard shortcut settings page"
   },
   "overrideDefaultBrowserAutofillTitle": {
-    "message": "Зробити Bitwarden типовим менеджером паролів?",
+    "message": "Зробити Edge IT Vault типовим менеджером паролів?",
     "description": "Dialog title facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutofillDescription": {
-    "message": "Якщо ігнорувати цей параметр, можуть виникнути конфлікти пропозицій автозаповнення між Bitwarden і браузером.",
+    "message": "Якщо ігнорувати цей параметр, можуть виникнути конфлікти пропозицій автозаповнення між Edge IT Vault і браузером.",
     "description": "Dialog message facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutoFillSettings": {
-    "message": "Зробити Bitwarden типовим менеджером паролів",
+    "message": "Зробити Edge IT Vault типовим менеджером паролів",
     "description": "Label for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerCalloutTitle": {
     "message": "Зробіть процес автозаповнення кращим",
-    "description": "Title for the callout that prompts users to set Bitwarden as their default password manager"
+    "description": "Title for the callout that prompts users to set Edge IT Vault as their default password manager"
   },
   "defaultPasswordManagerCalloutDesc": {
-    "message": "Ви отримаєте запит надати браузеру $BROWSER$ дозвіл на встановлення Bitwarden вашим типовим менеджером паролів.",
-    "description": "Description for the callout that prompts users to set Bitwarden as their default password manager",
+    "message": "Ви отримаєте запит надати браузеру $BROWSER$ дозвіл на встановлення Edge IT Vault вашим типовим менеджером паролів.",
+    "description": "Description for the callout that prompts users to set Edge IT Vault as their default password manager",
     "placeholders": {
       "browser": {
         "content": "$1",
@@ -6508,11 +6508,11 @@
     }
   },
   "privacyPermissionAdditionNotGrantedTitle": {
-    "message": "Неможливо зробити Bitwarden типовим менеджером паролів",
+    "message": "Неможливо зробити Edge IT Vault типовим менеджером паролів",
     "description": "Title for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "privacyPermissionAdditionNotGrantedDescription": {
-    "message": "Щоб зробити Bitwarden типовим менеджером паролів, ви маєте надати дозволи приватності у налаштуваннях розширень браузера.",
+    "message": "Щоб зробити Edge IT Vault типовим менеджером паролів, ви маєте надати дозволи приватності у налаштуваннях розширень браузера.",
     "description": "Description for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "makeDefault": {
@@ -6520,11 +6520,11 @@
     "description": "Button text for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerPromptTitle": {
-    "message": "Зробити Bitwarden типовим менеджером паролів браузера"
+    "message": "Зробити Edge IT Vault типовим менеджером паролів браузера"
   },
   "defaultPasswordManagerPromptTitleV2": {
-    "message": "Зробити Bitwarden типовим менеджером паролів",
-    "description": "Label for the setting to make Bitwarden the default password manager"
+    "message": "Зробити Edge IT Vault типовим менеджером паролів",
+    "description": "Label for the setting to make Edge IT Vault the default password manager"
   },
   "defaultPasswordManagerSettingHintV2": {
     "message": "Вимкніть налаштування автозаповнення браузера, щоб уникнути конфліктів.",
@@ -6535,13 +6535,13 @@
     "description": "Link text to browser autofill settings in the default password manager setting hint."
   },
   "defaultPasswordManagerPromptStep2AfterAllow": {
-    "message": "із запиту браузера про надання дозволу Bitwarden для зміни налаштувань."
+    "message": "із запиту браузера про надання дозволу Edge IT Vault для зміни налаштувань."
   },
   "defaultPasswordManagerPromptStep3": {
     "message": "Ми вимкнемо вбудований менеджер паролів у браузері, щоб ви могли користуватися безпечним входом у свої облікові записи."
   },
   "defaultPasswordManagerSuccessToast": {
-    "message": "Зробити Bitwarden типовим менеджером паролів браузера"
+    "message": "Зробити Edge IT Vault типовим менеджером паролів браузера"
   },
   "allow": {
     "message": "Дозволити",
@@ -6952,16 +6952,16 @@
     "message": "Завантажити вкладення"
   },
   "downloadBitwarden": {
-    "message": "Завантажити Bitwarden"
+    "message": "Завантажити Edge IT Vault"
   },
   "downloadBitwardenOnAllDevices": {
-    "message": "Завантажити Bitwarden на всіх пристроях"
+    "message": "Завантажити Edge IT Vault на всіх пристроях"
   },
   "getTheMobileApp": {
     "message": "Отримати програму для мобільного пристрою"
   },
   "getTheMobileAppDesc": {
-    "message": "Користуйтеся своїми паролями звідусіль за допомогою програми Bitwarden для мобільних пристроїв."
+    "message": "Користуйтеся своїми паролями звідусіль за допомогою програми Edge IT Vault для мобільних пристроїв."
   },
   "getTheDesktopApp": {
     "message": "Отримати програму для комп'ютера"
@@ -6970,7 +6970,7 @@
     "message": "Користуйтеся сховищем без браузера, налаштуйте біометричне розблокування, щоб спростити доступ у програмі на комп'ютері та в розширенні браузера."
   },
   "downloadFromBitwardenNow": {
-    "message": "Завантажити з bitwarden.com"
+    "message": "Завантажити з edgeitky.com"
   },
   "getItOnGooglePlay": {
     "message": "Завантажити з Google Play"
@@ -7401,15 +7401,15 @@
   },
   "fileSends": {
     "message": "Відправлення файлів",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "textSends": {
     "message": "Відправлення тексту",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "itemSends": {
     "message": "Відправлення запису",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "accountActions": {
     "message": "Дії з обліковим записом"
@@ -7514,10 +7514,10 @@
     "message": "Біометричне розблокування недоступне через неправильно налаштовані системні файли."
   },
   "biometricsStatusHelptextDesktopDisconnected": {
-    "message": "Біометричне розблокування недоступне, оскільки програму Bitwarden для комп'ютера закрито."
+    "message": "Біометричне розблокування недоступне, оскільки програму Edge IT Vault для комп'ютера закрито."
   },
   "biometricsStatusHelptextNotEnabledInDesktop": {
-    "message": "Біометричне розблокування недоступне, оскільки воно не увімкнене для $EMAIL$ у програмі Bitwarden для комп'ютера.",
+    "message": "Біометричне розблокування недоступне, оскільки воно не увімкнене для $EMAIL$ у програмі Edge IT Vault для комп'ютера.",
     "placeholders": {
       "email": {
         "content": "$1",
@@ -7549,8 +7549,8 @@
     "description": "Notification message for when a password has been regenerated"
   },
   "saveToBitwarden": {
-    "message": "Зберегти в Bitwarden",
-    "description": "Confirmation message for saving a login to Bitwarden"
+    "message": "Зберегти в Edge IT Vault",
+    "description": "Confirmation message for saving a login to Edge IT Vault"
   },
   "spaceCharacterDescriptor": {
     "message": "Пробіл",
@@ -7793,13 +7793,13 @@
     "message": "Використовуйте теки для впорядкування записів. Вони доступні тільки вам. Ніхто інший їх не побачить і не зможе використати."
   },
   "introCarouselLabel": {
-    "message": "Вітаємо в Bitwarden"
+    "message": "Вітаємо в Edge IT Vault"
   },
   "securityPrioritized": {
     "message": "Безпека понад усе"
   },
   "securityPrioritizedBody": {
-    "message": "Зберігайте записи входу, картки та посвідчення в захищеному сховищі. Для захисту ваших даних Bitwarden використовує наскрізне шифрування з нульовим рівнем доступу."
+    "message": "Зберігайте записи входу, картки та посвідчення в захищеному сховищі. Для захисту ваших даних Edge IT Vault використовує наскрізне шифрування з нульовим рівнем доступу."
   },
   "quickLogin": {
     "message": "Швидкий і легкий вхід"
@@ -7817,7 +7817,7 @@
     "message": "Ваші дані завжди з вами"
   },
   "secureDevicesBody": {
-    "message": "Зберігайте скільки завгодно паролів на необмеженій кількості пристроїв, використовуючи Bitwarden для мобільних пристроїв, браузерів та комп'ютерів."
+    "message": "Зберігайте скільки завгодно паролів на необмеженій кількості пристроїв, використовуючи Edge IT Vault для мобільних пристроїв, браузерів та комп'ютерів."
   },
   "nudgeBadgeAria": {
     "message": "1 сповіщення"
@@ -7826,7 +7826,7 @@
     "message": "Імпортуйте наявні паролі"
   },
   "emptyVaultNudgeBody": {
-    "message": "Скористайтеся інструментом імпортування, щоб швидко перенести записи до Bitwarden, а не додавати їх вручну."
+    "message": "Скористайтеся інструментом імпортування, щоб швидко перенести записи до Edge IT Vault, а не додавати їх вручну."
   },
   "emptyVaultNudgeButton": {
     "message": "Імпортувати"
@@ -7945,7 +7945,7 @@
     "message": "Про ці налаштування"
   },
   "permitCipherDetailsDescription": {
-    "message": "Bitwarden використовуватиме збережені URI-адреси записів для визначення піктограм вебсайтів або URL-адрес для зміни паролів, щоб вдосконалити вашу роботу. Під час використання цієї послуги ваша інформація не збирається і не зберігається."
+    "message": "Edge IT Vault використовуватиме збережені URI-адреси записів для визначення піктограм вебсайтів або URL-адрес для зміни паролів, щоб вдосконалити вашу роботу. Під час використання цієї послуги ваша інформація не збирається і не зберігається."
   },
   "showQuickCopyActionsDetailsDescription": {
     "message": "Додайте 3 кнопки швидкого копіювання поруч із записами, щоб скопіювати своє ім’я користувача, пароль або код підтвердження в буфер обміну."
@@ -7954,7 +7954,7 @@
     "message": "У вас немає дозволу переглядати цю сторінку. Спробуйте ввійти з іншим обліковим записом."
   },
   "wasmNotSupported": {
-    "message": "WebAssembly не підтримується або не ввімкнено у вашому браузері. WebAssembly є обов'язковою вимогою для програми Bitwarden.",
+    "message": "WebAssembly не підтримується або не ввімкнено у вашому браузері. WebAssembly є обов'язковою вимогою для програми Edge IT Vault.",
     "description": "'WebAssembly' is a technical term and should not be translated."
   },
   "showMore": {
@@ -8042,7 +8042,7 @@
     "message": "Помилка: неможливо розшифрувати"
   },
   "removeMasterPasswordForOrgUserKeyConnector": {
-    "message": "Ваша організація більше не використовує головні паролі для входу в Bitwarden. Щоб продовжити, підтвердьте організацію та домен."
+    "message": "Ваша організація більше не використовує головні паролі для входу в Edge IT Vault. Щоб продовжити, підтвердьте організацію та домен."
   },
   "continueWithLogIn": {
     "message": "Перейти до входу"
@@ -8128,7 +8128,7 @@
     "message": "Встановіть спосіб розблокування, щоб змінити дію під час очікування"
   },
   "sessionTimeoutSuppressedByConnectedDevice": {
-    "message": "Керується розширенням для браузера Bitwarden. Щоб редагувати, відкрийте браузер."
+    "message": "Керується розширенням для браузера Edge IT Vault. Щоб редагувати, відкрийте браузер."
   },
   "percentageCompleted": {
     "message": "$PERCENT$% виконано",
@@ -8224,20 +8224,20 @@
     "message": "Введіть декілька адрес е-пошти, розділяючи їх комою."
   },
   "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
+    "message": "user@edgeitky.com , user@acme.com"
   },
   "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
+    "message": "user@edgeitky.com, user@acme.com"
   },
   "downloadBitwardenApps": {
-    "message": "Завантажити програми Bitwarden"
+    "message": "Завантажити програми Edge IT Vault"
   },
   "emailProtected": {
     "message": "Е-пошту захищено"
   },
   "sendPasswordHelperText": {
     "message": "Користувачі мають ввести пароль для перегляду цього відправлення",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "userVerificationFailed": {
     "message": "Не вдалося перевірити користувача."
@@ -8249,7 +8249,7 @@
     "message": "Синхронізувати розблокування з комп'ютером"
   },
   "syncUnlockWithDesktopDescription1": {
-    "message": "Розширення браузера та комп'ютерна програма Bitwarden блокуються та розблоковуються разом. За можливості буде використовуватись біометрія."
+    "message": "Розширення браузера та комп'ютерна програма Edge IT Vault блокуються та розблоковуються разом. За можливості буде використовуватись біометрія."
   },
   "sharedUnlockUnavailableUntrustedDevice": {
     "message": "Функція спільного розблокування недоступна, оскільки ви вирішили не запам'ятовувати цей пристрій. Щоб увімкнути цю функцію, спробуйте ввійти ще раз."
@@ -8258,13 +8258,13 @@
     "message": "Потрібен новий дозвіл"
   },
   "sharedUnlockDesktopPermissionDesc": {
-    "message": "Щоб використовувати спільне розблокування, Bitwarden потребує дозволу на обмін даними з комп'ютерною програмою. Коли ви продовжите, браузер попросить вас схвалити запит."
+    "message": "Щоб використовувати спільне розблокування, Edge IT Vault потребує дозволу на обмін даними з комп'ютерною програмою. Коли ви продовжите, браузер попросить вас схвалити запит."
   },
   "sharedUnlockDesktopPermissionWarning": {
-    "message": "Bitwarden заблокується і перезавантажиться. Після вашого схвалення розширення перезавантажиться і заблокує ваше сховище."
+    "message": "Edge IT Vault заблокується і перезавантажиться. Після вашого схвалення розширення перезавантажиться і заблокує ваше сховище."
   },
   "biometricPermissionDesc": {
-    "message": "Щоб використовувати біометричне розблокування, Bitwarden потребує дозволу на обмін даними з комп'ютерною програмою. Коли ви продовжите, браузер попросить вас схвалити запит."
+    "message": "Щоб використовувати біометричне розблокування, Edge IT Vault потребує дозволу на обмін даними з комп'ютерною програмою. Коли ви продовжите, браузер попросить вас схвалити запит."
   },
   "enterMonth": {
     "message": "Введіть місяць."
@@ -8387,7 +8387,7 @@
   },
   "sendCreated": {
     "message": "Відправлення створено",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "numericInputError": {
     "message": "Необхідно ввести числове значення"
@@ -8422,26 +8422,26 @@
   },
   "sendNotCompliantWithYourOrgsPolicy": {
     "message": "Не відповідає політиці вашої організації для відправлень",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDisabledNonCompliantBannerMessage": {
     "message": "Щоб редагувати це відправлення, зробіть копію. Якщо термін дії цього відправлення може завершитися у встановлену дату видалення, жодних дій виконувати не потрібно",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "makeACopy": {
     "message": "Зробити копію"
   },
   "orgDoesNotAllowTextSends": {
     "message": "Текстові відправлення не дозволені у вашій організації",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "orgDoesNotAllowFileSends": {
     "message": "Файлові відправлення не дозволені у вашій організації",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendWillAutomaticallyExpire": {
     "message": "Термін дії цього відправлення автоматично завершиться у встановлену дату видалення",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "errorImportingMyItemsMultiCollection": {
     "message": "Ви не можете імпортувати записи в \"Мої записи\", які є частиною різних збірок"
@@ -8767,15 +8767,15 @@
     "message": "Не вдалося визначити ID запису"
   },
   "newExperienceDialogTitle": {
-    "message": "Bitwarden має новий вигляд",
+    "message": "Edge IT Vault має новий вигляд",
     "description": "Title of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogDesc": {
-    "message": "Краща робота з такою ж довіреною безпекою. Сховище Bitwarden тепер має оновлений дизайн, у якому враховано ваші  побажання, тому працювати з ним стало ще зручніше.",
+    "message": "Краща робота з такою ж довіреною безпекою. Сховище Edge IT Vault тепер має оновлений дизайн, у якому враховано ваші  побажання, тому працювати з ним стало ще зручніше.",
     "description": "Body copy of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogImgAlt": {
-    "message": "Знайомство з оновленим сховищем Bitwarden.",
+    "message": "Знайомство з оновленим сховищем Edge IT Vault.",
     "description": "Alt text for the screenshot shown in the dialog that introduces the redesigned vault."
   },
   "exploreTheNewVault": {

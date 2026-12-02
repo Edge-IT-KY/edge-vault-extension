@@ -30,10 +30,10 @@
   --color-background-alt3: 22 55 146;
   --color-background-alt4: 2 15 102;
 
-  --color-primary-100: 219 229 246;
-  --color-primary-300: 121 161 233;
-  --color-primary-600: 23 93 220;
-  --color-primary-700: 26 65 172;
+  --color-primary-100: 224 231 251;
+  --color-primary-300: 140 163 238;
+  --color-primary-600: 67 107 226;
+  --color-primary-700: 6 0 79;
 
   --color-secondary-100: 230 233 239;
   --color-secondary-300: 168 179 200;
@@ -91,20 +91,20 @@
    * ======================================== */
 
   /* Brand Colors */
-  --color-brand-050: #eef6ff;
-  --color-brand-100: #dbeafe;
-  --color-brand-200: #bedbff;
-  --color-brand-300: #8ec5ff;
-  --color-brand-400: #6baefa;
-  --color-brand-500: #418bfb;
-  --color-brand-600: #2a70f4;
-  --color-brand-700: #175ddc;
-  --color-brand-700-rgb: 23, 93, 220;
-  --color-brand-800: #0d43af;
-  --color-brand-900: #0c3276;
-  --color-brand-950: #162455;
-  --color-brand-800-rgb: 13, 67, 175;
-  --color-brand-950-rgb: 22, 36, 85;
+  --color-brand-050: #eef2fd;
+  --color-brand-100: #dfe7fb;
+  --color-brand-200: #c3d1f7;
+  --color-brand-300: #98aff0;
+  --color-brand-400: #6e8aea;
+  --color-brand-500: #5578e5;
+  --color-brand-600: #4a72e4;
+  --color-brand-700: #436be2;
+  --color-brand-700-rgb: 67, 107, 226;
+  --color-brand-800: #1e2a8c;
+  --color-brand-900: #0f0f6b;
+  --color-brand-950: #06004f;
+  --color-brand-800-rgb: 30, 42, 140;
+  --color-brand-950-rgb: 6, 0, 79;
 
   /* Gray Colors */
   --color-gray-050: #f7f9fa;
@@ -500,10 +500,10 @@
   --color-background-alt3: 48 57 70;
   --color-background-alt4: 18 26 39;
 
-  --color-primary-100: 29 46 99;
-  --color-primary-300: 26 65 172;
-  --color-primary-600: 101 171 255;
-  --color-primary-700: 170 195 239;
+  --color-primary-100: 22 20 90;
+  --color-primary-300: 67 107 226;
+  --color-primary-600: 133 160 238;
+  --color-primary-700: 190 205 245;
 
   --color-secondary-100: 48 57 70;
   --color-secondary-300: 82 91 106;

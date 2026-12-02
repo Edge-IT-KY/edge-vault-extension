@@ -1,17 +1,19 @@
-Source code in this repository is covered by one of two licenses: (i) the
-GNU General Public License (GPL) v3.0 (ii) the Bitwarden License v1.0. The
-default license throughout the repository is GPL v3.0 unless the header
-specifies another license. Bitwarden Licensed code is found only in the
-/bitwarden_license directory.
+Edge IT Vault browser extension
 
-GPL v3.0:
-https://github.com/bitwarden/clients/blob/main/LICENSE_GPL.txt
+Source code in this repository is licensed under the GNU General Public License
+(GPL) v3.0. The full text is in LICENSE_GPL.txt.
 
-Bitwarden License v1.0:
-https://github.com/bitwarden/clients/blob/main/LICENSE_BITWARDEN.txt
+This project is a fork of the open-source browser extension from
+https://github.com/bitwarden/clients (release tag browser-v2026.11.0). Only the
+GPL v3.0 code from that repository is included. The proprietary-licensed
+directory of the upstream repository (bitwarden_license) is not part of this
+project and must never be added to it.
 
-No grant of any rights in the trademarks, service marks, or logos of Bitwarden is
-made (except as may be necessary to comply with the notice requirements as
-applicable), and use of any Bitwarden trademarks must comply with Bitwarden
-Trademark Guidelines 
-<https://github.com/bitwarden/server/blob/main/TRADEMARK_GUIDELINES.md>.
+Upstream copyright notices and the GPL v3.0 terms continue to apply to all code
+derived from the upstream project. Modifications by Edge IT, LLC are
+Copyright (c) 2026 Edge IT, LLC and are released under the same GPL v3.0 terms.
+
+No grant of any rights in the trademarks, service marks, or logos of the upstream
+project is made or claimed. The upstream names and logos are not used in this
+product. The Edge IT name and emblem are marks of Edge IT, LLC and are not
+licensed under the GPL.

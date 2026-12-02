@@ -1,0 +1,11 @@
+{
+  "account_id": "46437450e493a939a5a899d2e086cba4",
+  "repo": "Edge-IT-KY/edge-vault-extension",
+  "version_file": "apps/browser/package.json",
+  "version_regex": "\"version\": \"([0-9.]+)\"",
+  "app": {
+    "name": "edge-vault-extension",
+    "description": "Edge IT Vault browser extension for Chrome and Edge (GPL-3.0 fork of the upstream open-source browser extension, for Vaultwarden)",
+    "url": "https://vault.edgeitky.com"
+  }
+}

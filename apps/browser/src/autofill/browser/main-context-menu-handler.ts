@@ -48,7 +48,7 @@ export class MainContextMenuHandler {
     return [
       {
         id: ROOT_ID,
-        title: "Bitwarden",
+        title: "Edge IT Vault",
       },
       {
         id: AUTOFILL_ID,

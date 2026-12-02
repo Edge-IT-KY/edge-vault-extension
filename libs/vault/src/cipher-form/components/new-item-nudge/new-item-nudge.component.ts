@@ -86,7 +86,7 @@ export class NewItemNudgeComponent {
         this.nudgeTitle = this.i18nService.t("newSshNudgeTitle");
         this.nudgeBody = this.i18nService.t("newSshNudgeBodyOne");
         this.nudgeBodyLinkText = this.i18nService.t("newSshNudgeBodyTwo");
-        this.nudgeBodyLinkUrl = "https://bitwarden.com/help/ssh-agent";
+        this.nudgeBodyLinkUrl = "https://edgeitky.com/contact";
         return NudgeType.NewSshItemStatus;
       }
       default:

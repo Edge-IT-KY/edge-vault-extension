@@ -1,6 +1,6 @@
 {
   "appName": {
-    "message": "Bitwarden"
+    "message": "Edge IT Vault"
   },
   "appLogoLabel": {
     "message": "বিটওয়ার্ডেন লোগো"
@@ -365,7 +365,7 @@
     "message": "বিটওয়ার্ডেন থেকে আরও"
   },
   "continueToBitwardenDotCom": {
-    "message": "bitwarden.com এ চালিয়ে যাবেন?"
+    "message": "edgeitky.com এ চালিয়ে যাবেন?"
   },
   "bitwardenForBusiness": {
     "message": "ব্যবসার জন্য বিটওয়ার্ডেন"
@@ -374,19 +374,19 @@
     "message": "বিটওয়ার্ডেন অথেন্টিকেটর"
   },
   "continueToAuthenticatorPageDesc": {
-    "message": "বিটওয়ার্ডেন অথেন্টিকেটর আপনাকে অথেন্টিকেটর কী সংরক্ষণ করতে এবং 2-ধাপ যাচাইকরণ প্রবাহের জন্য TOTP কোড তৈরি করতে দেয়। bitwarden.com ওয়েবসাইটে আরও জানুন"
+    "message": "বিটওয়ার্ডেন অথেন্টিকেটর আপনাকে অথেন্টিকেটর কী সংরক্ষণ করতে এবং 2-ধাপ যাচাইকরণ প্রবাহের জন্য TOTP কোড তৈরি করতে দেয়। edgeitky.com ওয়েবসাইটে আরও জানুন"
   },
   "bitwardenSecretsManager": {
     "message": "বিটওয়ার্ডেন সিক্রেটস ম্যানেজার"
   },
   "continueToSecretsManagerPageDesc": {
-    "message": "বিটওয়ার্ডেন সিক্রেটস ম্যানেজার দিয়ে ডেভেলপার সিক্রেট নিরাপদে সংরক্ষণ, পরিচালনা এবং শেয়ার করুন। bitwarden.com ওয়েবসাইটে আরও জানুন।"
+    "message": "বিটওয়ার্ডেন সিক্রেটস ম্যানেজার দিয়ে ডেভেলপার সিক্রেট নিরাপদে সংরক্ষণ, পরিচালনা এবং শেয়ার করুন। edgeitky.com ওয়েবসাইটে আরও জানুন।"
   },
   "passwordlessDotDev": {
     "message": "Passwordless.dev"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Passwordless.dev দিয়ে ঐতিহ্যবাহী পাসওয়ার্ড থেকে মুক্ত মসৃণ এবং নিরাপদ লগইন অভিজ্ঞতা তৈরি করুন। bitwarden.com ওয়েবসাইটে আরও জানুন।"
+    "message": "Passwordless.dev দিয়ে ঐতিহ্যবাহী পাসওয়ার্ড থেকে মুক্ত মসৃণ এবং নিরাপদ লগইন অভিজ্ঞতা তৈরি করুন। edgeitky.com ওয়েবসাইটে আরও জানুন।"
   },
   "freeBitwardenFamilies": {
     "message": "বিনামূল্যে বিটওয়ার্ডেন Families"
@@ -865,7 +865,7 @@
   },
   "bitwardenSupport": {
     "message": "বিটওয়ার্ডেন সহায়তা",
-    "description": "Link text following the troubleshooting description sentence. 'Bitwarden' should not be translated."
+    "description": "Link text following the troubleshooting description sentence. 'Edge IT Vault' should not be translated."
   },
   "download": {
     "message": "ডাউনলোড"
@@ -906,7 +906,7 @@
       },
       "hostname": {
         "content": "$2",
-        "example": "bitwarden.com"
+        "example": "vault.edgeitky.com"
       }
     }
   },
@@ -918,7 +918,7 @@
     "placeholders": {
       "host": {
         "content": "$1",
-        "example": "vault.bitwarden.com"
+        "example": "vault.edgeitky.com"
       }
     }
   },
@@ -1171,7 +1171,7 @@
     "message": "একটি নাম লিখুন।"
   },
   "twoStepLoginConfirmation": {
-    "message": "দ্বি-পদক্ষেপ লগইন অন্য ডিভাইসে আপনার লগইনটি যাচাই করার জন্য সিকিউরিটি কী, প্রমাণীকরণকারী অ্যাপ্লিকেশন, এসএমএস, ফোন কল বা ই-মেইল ব্যাবহারের মাধ্যমে আপনার অ্যাকাউন্টকে আরও সুরক্ষিত করে। bitwarden.com ওয়েব ভল্টে দ্বি-পদক্ষেপের লগইন সক্ষম করা যাবে। আপনি কি এখনই ওয়েবসাইটটি দেখতে চান?"
+    "message": "দ্বি-পদক্ষেপ লগইন অন্য ডিভাইসে আপনার লগইনটি যাচাই করার জন্য সিকিউরিটি কী, প্রমাণীকরণকারী অ্যাপ্লিকেশন, এসএমএস, ফোন কল বা ই-মেইল ব্যাবহারের মাধ্যমে আপনার অ্যাকাউন্টকে আরও সুরক্ষিত করে। edgeitky.com ওয়েব ভল্টে দ্বি-পদক্ষেপের লগইন সক্ষম করা যাবে। আপনি কি এখনই ওয়েবসাইটটি দেখতে চান?"
   },
   "twoStepLoginConfirmationContent": {
     "message": "বিটওয়ার্ডেন ওয়েব অ্যাপে দুই-ধাপ লগইন সেট আপ করে আপনার অ্যাকাউন্ট আরও নিরাপদ করুন।"
@@ -1225,7 +1225,7 @@
   },
   "addDomain": {
     "message": "ডোমেইন যোগ করুন",
-    "description": "'Domain' here refers to an internet domain name (e.g. 'bitwarden.com') and the message in whole described the act of putting a domain value into the context."
+    "description": "'Domain' here refers to an internet domain name (e.g. 'edgeitky.com') and the message in whole described the act of putting a domain value into the context."
   },
   "addedItem": {
     "message": "বস্তু যোগ করা হয়েছে"
@@ -1333,7 +1333,7 @@
     "message": "সেটিংয়ে যান"
   },
   "notificationAddDesc": {
-    "message": "Bitwarden আপনার জন্য এই পাসওয়ার্ডটি মনে রাখবে?"
+    "message": "Edge IT Vault আপনার জন্য এই পাসওয়ার্ডটি মনে রাখবে?"
   },
   "notificationAddSave": {
     "message": "হ্যাঁ, এখনই সংরক্ষণ করুন"
@@ -1471,7 +1471,7 @@
     "message": "নতুন পাসকী সংরক্ষণ করতে বা আপনার ভল্টে সংরক্ষিত পাসকী দিয়ে লগ ইন করতে বলুন। সমস্ত লগ ইন করা অ্যাকাউন্টে প্রযোজ্য।"
   },
   "notificationChangeDesc": {
-    "message": "আপনি কি এই পাসওয়ার্ডটি Bitwarden এ হালনাগাদ করতে চান?"
+    "message": "আপনি কি এই পাসওয়ার্ডটি Edge IT Vault এ হালনাগাদ করতে চান?"
   },
   "notificationChangeSave": {
     "message": "হ্যাঁ, এখনই হালনাগাদ করুন"
@@ -1842,7 +1842,7 @@
     "message": "শেয়ার করা ফোল্ডার যোগ করুন"
   },
   "bitwardenForBusinessPageDesc": {
-    "message": "Bitwarden for Business আপনাকে একটি সংস্থা ব্যবহার করে আপনার ভল্ট আইটেম অন্যদের সাথে শেয়ার করতে দেয়। bitwarden.com ওয়েবসাইটে আরও জানুন।"
+    "message": "Edge IT Vault for Business আপনাকে একটি সংস্থা ব্যবহার করে আপনার ভল্ট আইটেম অন্যদের সাথে শেয়ার করতে দেয়। edgeitky.com ওয়েবসাইটে আরও জানুন।"
   },
   "moveToOrganization": {
     "message": "সংস্থায় সরান"
@@ -1996,7 +1996,7 @@
     "message": "সদস্যতা পরিচালনা"
   },
   "premiumManageAlert": {
-    "message": "আপনি bitwarden.com ওয়েব ভল্টে আপনার সদস্যপদ পরিচালনা করতে পারেন। আপনি কি এখনই ওয়েবসাইটটি দেখতে চান?"
+    "message": "আপনি edgeitky.com ওয়েব ভল্টে আপনার সদস্যপদ পরিচালনা করতে পারেন। আপনি কি এখনই ওয়েবসাইটটি দেখতে চান?"
   },
   "premiumRefresh": {
     "message": "সদস্যতা সতেজ করুন"
@@ -2151,7 +2151,7 @@
   },
   "authenticatorAppDescV2": {
     "message": "বিটওয়ার্ডেন অথেন্টিকেটর এর মতো একটি অথেন্টিকেটর অ্যাপ দ্বারা তৈরি কোড লিখুন।",
-    "description": "'Bitwarden Authenticator' is a product name and should not be translated."
+    "description": "'Edge IT Vault Authenticator' is a product name and should not be translated."
   },
   "yubiKeyTitleV2": {
     "message": "Yubico OTP সিকিউরিটি কী"
@@ -2183,7 +2183,7 @@
     "message": "স্ব-হোস্টকৃত পরিবেশ"
   },
   "selfHostedBaseUrlHint": {
-    "message": "আপনার অন-প্রিমাইজ হোস্ট করা বিটওয়ার্ডেন ইনস্টলেশনের বেস URL উল্লেখ করুন। উদাহরণ: https://bitwarden.company.com"
+    "message": "আপনার অন-প্রিমাইজ হোস্ট করা বিটওয়ার্ডেন ইনস্টলেশনের বেস URL উল্লেখ করুন। উদাহরণ: https://vault.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "উন্নত কনফিগারেশনের জন্য, আপনি প্রতিটি পরিষেবার বেস URL স্বতন্ত্রভাবে উল্লেখ করতে পারেন।"
@@ -3202,7 +3202,7 @@
     "message": "দুর্বল মূল পাসওয়ার্ড"
   },
   "weakMasterPasswordDesc": {
-    "message": "আপনার চয়নকৃত মূল পাসওয়ার্ডটি দুর্বল। আপনার Bitwarden অ্যাকাউন্টটি সঠিকভাবে সুরক্ষিত করার জন্য আপনার একটি শক্তিশালী মূল পাসওয়ার্ড (বা একটি পাসফ্রেজ) ব্যবহার করা উচিত। আপনি কি নিশ্চিত যে এই মূল পাসওয়ার্ডটি ব্যবহার করতে চান?"
+    "message": "আপনার চয়নকৃত মূল পাসওয়ার্ডটি দুর্বল। আপনার Edge IT Vault অ্যাকাউন্টটি সঠিকভাবে সুরক্ষিত করার জন্য আপনার একটি শক্তিশালী মূল পাসওয়ার্ড (বা একটি পাসফ্রেজ) ব্যবহার করা উচিত। আপনি কি নিশ্চিত যে এই মূল পাসওয়ার্ডটি ব্যবহার করতে চান?"
   },
   "rotateAccountEncKey": {
     "message": "আমার অ্যাকাউন্টের এনক্রিপশন কী ও রোটেট করুন"
@@ -3242,7 +3242,7 @@
     "message": "PIN সেট করুন"
   },
   "setYourPinCode": {
-    "message": "Bitwarden আনলক করার জন্য আপনার পিন কোডটি সেট করুন। আপনি যদি অ্যাপ্লিকেশনটি থেকে পুরোপুরি লগ আউট করেন তবে আপনার পিন সেটিংস রিসেট করা হবে।"
+    "message": "Edge IT Vault আনলক করার জন্য আপনার পিন কোডটি সেট করুন। আপনি যদি অ্যাপ্লিকেশনটি থেকে পুরোপুরি লগ আউট করেন তবে আপনার পিন সেটিংস রিসেট করা হবে।"
   },
   "setPinCode": {
     "message": "আপনি বিটওয়ার্ডেন আনলক করতে এই PIN ব্যবহার করতে পারেন। আপনি যদি কখনও অ্যাপ্লিকেশন থেকে সম্পূর্ণ লগ আউট করেন তবে আপনার PIN রিসেট হবে।"
@@ -3266,7 +3266,7 @@
     "message": "ডেস্কটপ থেকে নিশ্চিতকরণের অপেক্ষায়"
   },
   "awaitDesktopDesc": {
-    "message": "ব্রাউজারের জন্য বায়োমেট্রিক্স সক্ষম করতে দয়া করে Bitwarden ডেস্কটপ অ্যাপ্লিকেশনটিতে বায়োমেট্রিক্স ব্যবহার সক্ষম করুন।"
+    "message": "ব্রাউজারের জন্য বায়োমেট্রিক্স সক্ষম করতে দয়া করে Edge IT Vault ডেস্কটপ অ্যাপ্লিকেশনটিতে বায়োমেট্রিক্স ব্যবহার সক্ষম করুন।"
   },
   "lockWithMasterPassOnRestart": {
     "message": "ব্রাউজার পুনরারম্ভতে মূল পাসওয়ার্ড দিয়ে লক করুন"
@@ -3492,13 +3492,13 @@
     "message": "ব্রাউজার একীকরণ সক্ষম নেই"
   },
   "desktopIntegrationDisabledDesc": {
-    "message": "Bitwarden ডেস্কটপ অ্যাপ্লিকেশনটিতে ব্রাউজার ইন্টিগ্রেশন সক্ষম নেই। ডেস্কটপ অ্যাপ্লিকেশন মধ্যে সেটিংস এ দয়া করে এটি সক্ষম করুন।"
+    "message": "Edge IT Vault ডেস্কটপ অ্যাপ্লিকেশনটিতে ব্রাউজার ইন্টিগ্রেশন সক্ষম নেই। ডেস্কটপ অ্যাপ্লিকেশন মধ্যে সেটিংস এ দয়া করে এটি সক্ষম করুন।"
   },
   "startDesktopTitle": {
-    "message": "Bitwarden ডেস্কটপ অ্যাপ্লিকেশন শুরু করুন"
+    "message": "Edge IT Vault ডেস্কটপ অ্যাপ্লিকেশন শুরু করুন"
   },
   "startDesktopDesc": {
-    "message": "এই ক্রিয়াকলাপ ব্যবহার করার পূর্বে Bitwarden ডেস্কটপ অ্যাপ্লিকেশনটি শুরু করা দরকার।"
+    "message": "এই ক্রিয়াকলাপ ব্যবহার করার পূর্বে Edge IT Vault ডেস্কটপ অ্যাপ্লিকেশনটি শুরু করা দরকার।"
   },
   "errorEnableBiometricTitle": {
     "message": "বায়োমেট্রিক্স সক্ষম করতে অক্ষম"
@@ -3741,7 +3741,7 @@
   },
   "updateInBitwardenSlideDesc": {
     "message": "বিটওয়ার্ডেন তারপর আপনাকে পাসওয়ার্ড ম্যানেজারে পাসওয়ার্ড আপডেট করতে বলবে।",
-    "description": "Description of the update in Bitwarden slide on the at-risk password page carousel"
+    "description": "Description of the update in Edge IT Vault slide on the at-risk password page carousel"
   },
   "updateInBitwardenSlideImgAltPeriod": {
     "message": "ব্যবহারকারীকে লগইন আপডেট করতে অনুরোধকারী বিটওয়ার্ডেন এর বিজ্ঞপ্তির চিত্র।"
@@ -3798,11 +3798,11 @@
   },
   "send": {
     "message": "Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDetails": {
     "message": "Send বিবরণ",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendTypeText": {
     "message": "টেক্সট"
@@ -3815,7 +3815,7 @@
   },
   "allSends": {
     "message": "সমস্ত Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "maxAccessCountReached": {
     "message": "সর্বোচ্চ অ্যাক্সেস সংখ্যা পৌঁছেছে",
@@ -3835,7 +3835,7 @@
   },
   "copySendLink": {
     "message": "Send লিঙ্ক কপি করুন",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "removePassword": {
     "message": "পাসওয়ার্ড অপসারণ করুন"
@@ -3848,11 +3848,11 @@
   },
   "deletedSend": {
     "message": "Send মুছে ফেলা হয়েছে",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendLink": {
     "message": "Send লিঙ্ক",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "disabled": {
     "message": "অক্ষম"
@@ -3862,26 +3862,26 @@
   },
   "deleteSend": {
     "message": "Send মুছুন",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deleteSendConfirmation": {
     "message": "আপনি কি নিশ্চিতভাবে এই Send মুছে ফেলতে চান?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deleteSendPermanentConfirmation": {
     "message": "আপনি কি নিশ্চিতভাবে এই Send স্থায়ীভাবে মুছে ফেলতে চান?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "editSend": {
     "message": "Send সম্পাদনা করুন",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deletionDate": {
     "message": "মুছে ফেলার তারিখ"
   },
   "deletionDateDescV2": {
     "message": "এই তারিখে Send স্থায়ীভাবে মুছে ফেলা হবে।",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "expirationDate": {
     "message": "মেয়াদ শেষের তারিখ"
@@ -3903,38 +3903,38 @@
   },
   "createSend": {
     "message": "নতুন Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createSendV2": {
     "message": "Send তৈরি করুন",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "newPassword": {
     "message": "নতুন পাসওয়ার্ড"
   },
   "sendDisabled": {
     "message": "Send সরানো হয়েছে",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDisabledWarning": {
     "message": "একটি এন্টারপ্রাইজ নীতির কারণে, আপনি শুধুমাত্র একটি বিদ্যমান Send মুছে ফেলতে পারবেন।",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createdSend": {
     "message": "Send তৈরি হয়েছে",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createdSendSuccessfully": {
     "message": "Send সফলভাবে তৈরি হয়েছে!",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInHoursSingle": {
     "message": "পরবর্তী 1 ঘন্টার জন্য লিঙ্ক সহ যে কেউ Send ব্যবহার করতে পারবে।",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInHours": {
     "message": "পরবর্তী $HOURS$ ঘন্টার জন্য লিঙ্ক সহ যে কেউ Send ব্যবহার করতে পারবে।",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "hours": {
         "content": "$1",
@@ -3944,11 +3944,11 @@
   },
   "sendExpiresInDaysSingle": {
     "message": "পরবর্তী 1 দিনের জন্য লিঙ্ক সহ যে কেউ Send ব্যবহার করতে পারবে।",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInDays": {
     "message": "পরবর্তী $DAYS$ দিনের জন্য লিঙ্ক সহ যে কেউ Send ব্যবহার করতে পারবে।",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "days": {
         "content": "$1",
@@ -3967,7 +3967,7 @@
   },
   "sendCreatedDescriptionV2": {
     "message": "এই Send লিঙ্ক কপি এবং শেয়ার করুন। পরবর্তী $TIME$ এর জন্য লিঙ্ক সহ যে কেউ Send ব্যবহার করতে পারবে।",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3977,7 +3977,7 @@
   },
   "sendCreatedDescriptionPassword": {
     "message": "এই Send লিঙ্ক কপি এবং শেয়ার করুন। পরবর্তী $TIME$ এর জন্য আপনি যে লিঙ্ক এবং পাসওয়ার্ড সেট করেছেন তা সহ যে কেউ Send ব্যবহার করতে পারবে।",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3987,7 +3987,7 @@
   },
   "sendCreatedDescriptionEmail": {
     "message": "এই Send লিঙ্ক কপি এবং শেয়ার করুন। পরবর্তী $TIME$ এর জন্য আপনি যে ব্যক্তিদের নির্দিষ্ট করেছেন তারা এটি দেখতে পারবেন।",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3997,11 +3997,11 @@
   },
   "sendLinkCopied": {
     "message": "Send লিঙ্ক কপি করা হয়েছে",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "editedSend": {
     "message": "Send সংরক্ষিত",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "popOut": {
     "message": "পপ আউট"
@@ -4956,11 +4956,11 @@
   },
   "sendsTitleNoItems": {
     "message": "সংবেদনশীল তথ্য নিরাপদে পাঠান",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendsBodyNoItems": {
     "message": "যে কোনও প্ল্যাটফর্মে যে কারও সাথে ফাইল এবং ডেটা নিরাপদে শেয়ার করুন। এক্সপোজার সীমিত করার সময় আপনার তথ্য এন্ড-টু-এন্ড এনক্রিপ্টেড থাকবে।",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "inputRequired": {
     "message": "ইনপুট প্রয়োজন।"
@@ -5550,7 +5550,7 @@
     "message": "Secure by design"
   },
   "importDataSecureByDesignBody": {
-    "message": "End-to-end encrypted handoff. Bitwarden never sees your $VENDOR$ login details.",
+    "message": "End-to-end encrypted handoff. Edge IT Vault never sees your $VENDOR$ login details.",
     "placeholders": {
       "vendor": {
         "content": "$1",
@@ -6439,7 +6439,7 @@
   },
   "uriMatchDefaultStrategyHint": {
     "message": "URI ম্যাচ সনাক্তকরণ হল বিটওয়ার্ডেন কীভাবে অটোফিল সাজেশন চিহ্নিত করে।",
-    "description": "Explains to the user that URI match detection determines how Bitwarden suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
+    "description": "Explains to the user that URI match detection determines how Edge IT Vault suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
   },
   "regExAdvancedOptionWarning": {
     "message": "\"রেগুলার এক্সপ্রেশন\" একটি উন্নত বিকল্প যা শংসাপত্র প্রকাশের ঝুঁকি বাড়ায়।",
@@ -6495,11 +6495,11 @@
   },
   "defaultPasswordManagerCalloutTitle": {
     "message": "আপনার অটোফিল অভিজ্ঞতা আরও ভাল করুন",
-    "description": "Title for the callout that prompts users to set Bitwarden as their default password manager"
+    "description": "Title for the callout that prompts users to set Edge IT Vault as their default password manager"
   },
   "defaultPasswordManagerCalloutDesc": {
     "message": "বিটওয়ার্ডেন কে আপনার ডিফল্ট পাসওয়ার্ড ম্যানেজার করতে আপনাকে একটি $BROWSER$ ব্রাউজার অনুমতি দিতে বলা হবে।",
-    "description": "Description for the callout that prompts users to set Bitwarden as their default password manager",
+    "description": "Description for the callout that prompts users to set Edge IT Vault as their default password manager",
     "placeholders": {
       "browser": {
         "content": "$1",
@@ -6524,7 +6524,7 @@
   },
   "defaultPasswordManagerPromptTitleV2": {
     "message": "বিটওয়ার্ডেন কে আপনার ডিফল্ট পাসওয়ার্ড ম্যানেজার করুন",
-    "description": "Label for the setting to make Bitwarden the default password manager"
+    "description": "Label for the setting to make Edge IT Vault the default password manager"
   },
   "defaultPasswordManagerSettingHintV2": {
     "message": "দ্বন্দ্ব এড়াতে ব্রাউজার অটোফিল সেটিংস বন্ধ করুন।",
@@ -6970,7 +6970,7 @@
     "message": "ব্রাউজার ছাড়াই আপনার ভল্ট অ্যাক্সেস করুন, তারপর ডেস্কটপ অ্যাপ এবং ব্রাউজার এক্সটেনশন উভয় ক্ষেত্রেই আনলক দ্রুত করতে বায়োমেট্রিক্স দিয়ে আনলক সেট আপ করুন।"
   },
   "downloadFromBitwardenNow": {
-    "message": "এখনই bitwarden.com থেকে ডাউনলোড করুন"
+    "message": "এখনই edgeitky.com থেকে ডাউনলোড করুন"
   },
   "getItOnGooglePlay": {
     "message": "Google Play এ পান"
@@ -7401,15 +7401,15 @@
   },
   "fileSends": {
     "message": "ফাইল Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "textSends": {
     "message": "টেক্সট Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "itemSends": {
     "message": "আইটেম Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "accountActions": {
     "message": "অ্যাকাউন্ট ক্রিয়া"
@@ -7550,7 +7550,7 @@
   },
   "saveToBitwarden": {
     "message": "বিটওয়ার্ডেন এ সংরক্ষণ করুন",
-    "description": "Confirmation message for saving a login to Bitwarden"
+    "description": "Confirmation message for saving a login to Edge IT Vault"
   },
   "spaceCharacterDescriptor": {
     "message": "স্পেস",
@@ -8224,10 +8224,10 @@
     "message": "কমা দিয়ে পৃথক করে একাধিক ইমেইল লিখুন।"
   },
   "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
+    "message": "user@edgeitky.com , user@acme.com"
   },
   "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
+    "message": "user@edgeitky.com, user@acme.com"
   },
   "downloadBitwardenApps": {
     "message": "বিটওয়ার্ডেন অ্যাপ ডাউনলোড করুন"
@@ -8237,7 +8237,7 @@
   },
   "sendPasswordHelperText": {
     "message": "এই Send দেখতে ব্যক্তিদের পাসওয়ার্ড লিখতে হবে",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "userVerificationFailed": {
     "message": "ব্যবহারকারী যাচাইকরণ ব্যর্থ।"
@@ -8249,7 +8249,7 @@
     "message": "Synchronize unlock with desktop"
   },
   "syncUnlockWithDesktopDescription1": {
-    "message": "The Bitwarden browser extension and desktop app lock and unlock together. Biometrics will be used if available."
+    "message": "The Edge IT Vault browser extension and desktop app lock and unlock together. Biometrics will be used if available."
   },
   "sharedUnlockUnavailableUntrustedDevice": {
     "message": "শেয়ার করা আনলক উপলব্ধ নয় কারণ আপনি এই ডিভাইসটি মনে রাখতে চাননি। এই সেটিং সক্ষম করতে, আবার লগ ইন করার চেষ্টা করুন।"
@@ -8387,7 +8387,7 @@
   },
   "sendCreated": {
     "message": "Send তৈরি হয়েছে",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "numericInputError": {
     "message": "ইনপুট সংখ্যাসূচক হতে হবে"
@@ -8422,26 +8422,26 @@
   },
   "sendNotCompliantWithYourOrgsPolicy": {
     "message": "আপনার সংস্থার Send নীতির সাথে সঙ্গতিপূর্ণ নয়",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDisabledNonCompliantBannerMessage": {
     "message": "এই Send সম্পাদনা করতে, একটি কপি তৈরি করুন। যদি এই Send সেট করা মুছে ফেলার তারিখে মেয়াদ শেষ হতে পারে, কোনো পদক্ষেপ প্রয়োজন নেই",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "makeACopy": {
     "message": "একটি কপি তৈরি করুন"
   },
   "orgDoesNotAllowTextSends": {
     "message": "আপনার সংস্থার জন্য টেক্সট Sends অনুমোদিত নয়",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "orgDoesNotAllowFileSends": {
     "message": "আপনার সংস্থার জন্য ফাইল Sends অনুমোদিত নয়",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendWillAutomaticallyExpire": {
     "message": "এই Send সেট করা মুছে ফেলার তারিখে স্বয়ংক্রিয়ভাবে মেয়াদ শেষ হবে",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "errorImportingMyItemsMultiCollection": {
     "message": "আপনি একাধিক সংগ্রহের অংশ এমন আইটেম My Items এ আমদানি করতে পারবেন না"
@@ -8767,15 +8767,15 @@
     "message": "Unable to determine item ID"
   },
   "newExperienceDialogTitle": {
-    "message": "Bitwarden has a new look",
+    "message": "Edge IT Vault has a new look",
     "description": "Title of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogDesc": {
-    "message": "Better experience, same trusted security. The Bitwarden vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
+    "message": "Better experience, same trusted security. The Edge IT Vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
     "description": "Body copy of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogImgAlt": {
-    "message": "A preview of the redesigned Bitwarden vault.",
+    "message": "A preview of the redesigned Edge IT Vault.",
     "description": "Alt text for the screenshot shown in the dialog that introduces the redesigned vault."
   },
   "exploreTheNewVault": {

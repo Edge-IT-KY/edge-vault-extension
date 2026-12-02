@@ -1,20 +1,20 @@
 {
   "appName": {
-    "message": "Bitwarden"
+    "message": "Edge IT Vault"
   },
   "appLogoLabel": {
-    "message": "Bitwarden логотиби"
+    "message": "Edge IT Vault логотиби"
   },
   "extName": {
-    "message": "Bitwarden Купуясөз башкаруучусу",
+    "message": "Edge IT Vault Купуясөз башкаруучусу",
     "description": "Extension name, MUST be less than 40 characters (Safari restriction)"
   },
   "extNameBeta": {
-    "message": "Bitwarden Password Manager Beta",
+    "message": "Edge IT Vault Beta",
     "description": "Extension name for the beta channel, MUST be less than 40 characters (Safari restriction)"
   },
   "extDesc": {
-    "message": "Үйдө, жумушта, жолдо - Bitwarden дайыма купуясөздөрүңүздү, passkey'лериңизди, жашыруун маалыматыңызды коргойт",
+    "message": "Үйдө, жумушта, жолдо - Edge IT Vault дайыма купуясөздөрүңүздү, passkey'лериңизди, жашыруун маалыматыңызды коргойт",
     "description": "Extension description, MUST be less than 112 characters (Safari restriction)"
   },
   "loginOrCreateNewAccount": {
@@ -27,7 +27,7 @@
     "message": "Катталуу"
   },
   "newToBitwarden": {
-    "message": "Bitwarden'ге жаңы келдиңизби?"
+    "message": "Edge IT Vault'ге жаңы келдиңизби?"
   },
   "logInWithPasskey": {
     "message": "Passkey менен кирүү"
@@ -324,22 +324,22 @@
     "message": "Веб-тиркемеде улантылсынбы?"
   },
   "continueToWebAppDesc": {
-    "message": "Веб колдонмодо Bitwarden аккаунтуңуздун кошумча функцияларын изилдеңиз."
+    "message": "Веб колдонмодо Edge IT Vault аккаунтуңуздун кошумча функцияларын изилдеңиз."
   },
   "continueToHelpCenter": {
     "message": "Жардам борборунда улантылсынбы?"
   },
   "continueToHelpCenterDesc": {
-    "message": "Жардам борборунда Bitwardenди кантип колдонуу тууралуу кененирээк билиңиз."
+    "message": "Жардам борборунда Edge IT Vaultди кантип колдонуу тууралуу кененирээк билиңиз."
   },
   "continueToBrowserExtensionStore": {
     "message": "Браузер кеңейтмелери дүкөнүндө улантылсынбы?"
   },
   "continueToBrowserExtensionStoreDesc": {
-    "message": "Башкаларга Bitwarden аларга ылайыктуубу же жокпу билүүгө жардам бериңиз. Браузериңиздин кеңейтүүлөр дүкөнүнө кирип, азыр баа бериңиз."
+    "message": "Башкаларга Edge IT Vault аларга ылайыктуубу же жокпу билүүгө жардам бериңиз. Браузериңиздин кеңейтүүлөр дүкөнүнө кирип, азыр баа бериңиз."
   },
   "changeMasterPasswordOnWebConfirmation": {
-    "message": "Башкы сырсөзүңүздү Bitwarden веб колдонмосунда өзгөртө аласыз."
+    "message": "Башкы сырсөзүңүздү Edge IT Vault веб колдонмосунда өзгөртө аласыз."
   },
   "fingerprintPhrase": {
     "message": "Манжа изи сүйлөмү",
@@ -356,43 +356,43 @@
     "message": "Чыгуу"
   },
   "aboutBitwarden": {
-    "message": "Bitwarden жөнүндө"
+    "message": "Edge IT Vault жөнүндө"
   },
   "about": {
-    "message": "Bitwarden жөнүндө"
+    "message": "Edge IT Vault жөнүндө"
   },
   "moreFromBitwarden": {
-    "message": "Bitwarden'ден кененирээк"
+    "message": "Edge IT Vault'ден кененирээк"
   },
   "continueToBitwardenDotCom": {
-    "message": "bitwarden.com'до улантылсынбы?"
+    "message": "edgeitky.com'до улантылсынбы?"
   },
   "bitwardenForBusiness": {
-    "message": "Бизнес үчүн Bitwarden"
+    "message": "Бизнес үчүн Edge IT Vault"
   },
   "bitwardenAuthenticator": {
-    "message": "Bitwarden Authenticator"
+    "message": "Edge IT Vault Authenticator"
   },
   "continueToAuthenticatorPageDesc": {
-    "message": "Bitwarden Authenticator аутентификатордук ачкычтарды сактоого жана эки баскычтуу текшерүү үчүн TOTP коддорун түзүүгө мүмкүндүк берет. Кененирээк bitwarden.com сайтынан билиңиз"
+    "message": "Edge IT Vault Authenticator аутентификатордук ачкычтарды сактоого жана эки баскычтуу текшерүү үчүн TOTP коддорун түзүүгө мүмкүндүк берет. Кененирээк edgeitky.com сайтынан билиңиз"
   },
   "bitwardenSecretsManager": {
-    "message": "Bitwarden Сырлар башкаруучусу"
+    "message": "Edge IT Vault Сырлар башкаруучусу"
   },
   "continueToSecretsManagerPageDesc": {
-    "message": "Bitwarden Secrets Manager менен иштеп чыгуучунун сырларын коопсуз сактаңыз, башкарыңыз жана бөлүшүңүз. Кененирээк bitwarden.com сайтынан билиңиз."
+    "message": "Edge IT Vault Secrets Manager менен иштеп чыгуучунун сырларын коопсуз сактаңыз, башкарыңыз жана бөлүшүңүз. Кененирээк edgeitky.com сайтынан билиңиз."
   },
   "passwordlessDotDev": {
     "message": "Passwordless.dev"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Passwordless.dev менен салттуу сырсөздөрдөн эркин, жылмакай жана коопсуз кирүү тажрыйбасын түзүңүз. Кененирээк bitwarden.com сайтынан билиңиз."
+    "message": "Passwordless.dev менен салттуу сырсөздөрдөн эркин, жылмакай жана коопсуз кирүү тажрыйбасын түзүңүз. Кененирээк edgeitky.com сайтынан билиңиз."
   },
   "freeBitwardenFamilies": {
-    "message": "Үй-бүлө үчүн акысыз Bitwarden"
+    "message": "Үй-бүлө үчүн акысыз Edge IT Vault"
   },
   "freeBitwardenFamiliesPageDesc": {
-    "message": "Сиз акысыз Bitwarden Families үчүн жарамдуусуз. Бул сунушту бүгүн веб колдонмодо колдонуңуз."
+    "message": "Сиз акысыз Edge IT Vault Families үчүн жарамдуусуз. Бул сунушту бүгүн веб колдонмодо колдонуңуз."
   },
   "version": {
     "message": "Версия"
@@ -458,13 +458,13 @@
     "message": "Жардам жана ой-пикир"
   },
   "helpCenter": {
-    "message": "Bitwarden Жардам борбору"
+    "message": "Edge IT Vault Жардам борбору"
   },
   "communityForums": {
-    "message": "Bitwarden жамаатынын форумдарын изилдеңиз"
+    "message": "Edge IT Vault жамаатынын форумдарын изилдеңиз"
   },
   "contactSupport": {
-    "message": "Bitwarden колдоо борбору менен байланышуу"
+    "message": "Edge IT Vault колдоо борбору менен байланышуу"
   },
   "sync": {
     "message": "Синхрондоштуруу"
@@ -486,7 +486,7 @@
     "message": "Кирүүлөрүңүз үчүн күчтүү, уникалдуу сырсөздөрдү автоматтык түрдө түзүңүз."
   },
   "bitWebVaultApp": {
-    "message": "Bitwarden веб колдонмосу"
+    "message": "Edge IT Vault веб колдонмосу"
   },
   "select": {
     "message": "Тандоо"
@@ -864,8 +864,8 @@
     "message": "Диагностикалык отчетту жүктөп алып, бөлүшүңүз"
   },
   "bitwardenSupport": {
-    "message": "Bitwarden колдоо кызматы",
-    "description": "Link text following the troubleshooting description sentence. 'Bitwarden' should not be translated."
+    "message": "Edge IT Vault колдоо кызматы",
+    "description": "Link text following the troubleshooting description sentence. 'Edge IT Vault' should not be translated."
   },
   "download": {
     "message": "Жүктөө"
@@ -906,7 +906,7 @@
       },
       "hostname": {
         "content": "$2",
-        "example": "bitwarden.com"
+        "example": "vault.edgeitky.com"
       }
     }
   },
@@ -918,7 +918,7 @@
     "placeholders": {
       "host": {
         "content": "$1",
-        "example": "vault.bitwarden.com"
+        "example": "vault.edgeitky.com"
       }
     }
   },
@@ -1081,10 +1081,10 @@
     "message": "Эки баскычтуу текшерүүнү үзгүлтүксүз кылыңыз"
   },
   "totpHelper": {
-    "message": "Bitwarden эки баскычтуу текшерүү коддорун сактай жана толтура алат. Ачкычты бул талаага көчүрүп чаптаңыз."
+    "message": "Edge IT Vault эки баскычтуу текшерүү коддорун сактай жана толтура алат. Ачкычты бул талаага көчүрүп чаптаңыз."
   },
   "totpHelperWithCapture": {
-    "message": "Bitwarden эки баскычтуу текшерүү коддорун сактай жана толтура алат. Бул веб сайттын аутентификатор QR кодун сүрөткө тартуу үчүн камера сүрөтчөсүн тандаңыз же ачкычты бул талаага көчүрүп чаптаңыз."
+    "message": "Edge IT Vault эки баскычтуу текшерүү коддорун сактай жана толтура алат. Бул веб сайттын аутентификатор QR кодун сүрөткө тартуу үчүн камера сүрөтчөсүн тандаңыз же ачкычты бул талаага көчүрүп чаптаңыз."
   },
   "learnMoreAboutAuthenticators": {
     "message": "Аутентификаторлор тууралуу кененирээк билиңиз"
@@ -1171,10 +1171,10 @@
     "message": "Ат киргизиңиз."
   },
   "twoStepLoginConfirmation": {
-    "message": "Эки баскычтуу кирүү коопсуздук ачкычы, аутентификатор колдонмосу, SMS, телефон чалуу же электрондук почта сыяктуу башка түзмөк менен кирүүңүздү ырастоону талап кылуу менен аккаунтуңузду коопсуз кылат. Эки баскычтуу кирүүнү bitwarden.com веб сактоосунда орнотууга болот. Азыр веб сайтка кирүүнү каалайсызбы?"
+    "message": "Эки баскычтуу кирүү коопсуздук ачкычы, аутентификатор колдонмосу, SMS, телефон чалуу же электрондук почта сыяктуу башка түзмөк менен кирүүңүздү ырастоону талап кылуу менен аккаунтуңузду коопсуз кылат. Эки баскычтуу кирүүнү edgeitky.com веб сактоосунда орнотууга болот. Азыр веб сайтка кирүүнү каалайсызбы?"
   },
   "twoStepLoginConfirmationContent": {
-    "message": "Bitwarden веб колдонмосунда эки баскычтуу кирүүнү орнотуу менен аккаунтуңузду коопсуз кылыңыз."
+    "message": "Edge IT Vault веб колдонмосунда эки баскычтуу кирүүнү орнотуу менен аккаунтуңузду коопсуз кылыңыз."
   },
   "twoStepLoginConfirmationTitle": {
     "message": "Веб-тиркемеде улантылсынбы?"
@@ -1225,7 +1225,7 @@
   },
   "addDomain": {
     "message": "Домен кошуу",
-    "description": "'Domain' here refers to an internet domain name (e.g. 'bitwarden.com') and the message in whole described the act of putting a domain value into the context."
+    "description": "'Domain' here refers to an internet domain name (e.g. 'edgeitky.com') and the message in whole described the act of putting a domain value into the context."
   },
   "addedItem": {
     "message": "Элемент кошулду"
@@ -1333,7 +1333,7 @@
     "message": "Орнотууларга өтүү"
   },
   "notificationAddDesc": {
-    "message": "Bitwarden бул сырсөздү сиз үчүн эстеп калсынбы?"
+    "message": "Edge IT Vault бул сырсөздү сиз үчүн эстеп калсынбы?"
   },
   "notificationAddSave": {
     "message": "Сактоо"
@@ -1369,7 +1369,7 @@
     }
   },
   "notificationLoginSaveConfirmation": {
-    "message": "Bitwarden'ге сакталды.",
+    "message": "Edge IT Vault'ге сакталды.",
     "description": "Shown to user after item is saved."
   },
   "notificationLoginUpdatedConfirmation": {
@@ -1471,13 +1471,13 @@
     "message": "Жаңы passkeyлерди сактоону же сактооңузда сакталган passkeyлер менен кирүүнү сураңыз. Бардык кирген аккаунттарга тиешелүү."
   },
   "notificationChangeDesc": {
-    "message": "Бул сырсөздү Bitwardenде жаңыртууну каалайсызбы?"
+    "message": "Бул сырсөздү Edge IT Vaultде жаңыртууну каалайсызбы?"
   },
   "notificationChangeSave": {
     "message": "Жаңыртуу"
   },
   "notificationUnlockDesc": {
-    "message": "Автотолтуруу сурамын аткаруу үчүн Bitwarden сактооңузду ачыңыз."
+    "message": "Автотолтуруу сурамын аткаруу үчүн Edge IT Vault сактооңузду ачыңыз."
   },
   "notificationUnlock": {
     "message": "Ачуу"
@@ -1786,10 +1786,10 @@
     "message": "Бул сырсөз бул файлды экспорттоо жана импорттоо үчүн колдонулат"
   },
   "accountRestrictedOptionDescription": {
-    "message": "Аккаунтуңуздун колдонуучу атынан жана Башкы Сырсөзүнөн алынган аккаунт шифрлөө ачкычын экспортту шифрлөө жана импортту ушул Bitwarden аккаунтуна чектөө үчүн колдонуңуз."
+    "message": "Аккаунтуңуздун колдонуучу атынан жана Башкы Сырсөзүнөн алынган аккаунт шифрлөө ачкычын экспортту шифрлөө жана импортту ушул Edge IT Vault аккаунтуна чектөө үчүн колдонуңуз."
   },
   "passwordProtectedOptionDescription": {
-    "message": "Экспортту шифрлөө үчүн файл сырсөзүн орнотуңуз жана чечмелөө үчүн сырсөздү колдонуп, аны каалаган Bitwarden аккаунтуна импорттоңуз."
+    "message": "Экспортту шифрлөө үчүн файл сырсөзүн орнотуңуз жана чечмелөө үчүн сырсөздү колдонуп, аны каалаган Edge IT Vault аккаунтуна импорттоңуз."
   },
   "exportTypeHeading": {
     "message": "Экспорт түрү"
@@ -1818,7 +1818,7 @@
     "message": "Бул экспорт маалыматтарыңызды аккаунтуңуздун шифрлөө ачкычы менен шифрлейт. Эгерде сиз аккаунтуңуздун шифрлөө ачкычын ротацияласаңыз, кайра экспорттооңуз керек, анткени бул экспорт файлын чечмелей албайсыз."
   },
   "encExportAccountWarningDesc": {
-    "message": "Аккаунт шифрлөө ачкычтары ар бир Bitwarden колдонуучу аккаунту үчүн уникалдуу, ошондуктан шифрленген экспортту башка аккаунтка импорттой албайсыз."
+    "message": "Аккаунт шифрлөө ачкычтары ар бир Edge IT Vault колдонуучу аккаунту үчүн уникалдуу, ошондуктан шифрленген экспортту башка аккаунтка импорттой албайсыз."
   },
   "exportMasterPassword": {
     "message": "Сактоо маалыматтарыңызды экспорттоо үчүн башкы сырсөзүңүздү киргизиңиз."
@@ -1842,7 +1842,7 @@
     "message": "Бөлүшүлгөн папка кошуу"
   },
   "bitwardenForBusinessPageDesc": {
-    "message": "Bitwarden for Business уюмду колдонуу менен сактоо элементтериңизди башкалар менен бөлүшүүгө мүмкүндүк берет. Кененирээк bitwarden.com сайтынан билиңиз."
+    "message": "Edge IT Vault for Business уюмду колдонуу менен сактоо элементтериңизди башкалар менен бөлүшүүгө мүмкүндүк берет. Кененирээк edgeitky.com сайтынан билиңиз."
   },
   "moveToOrganization": {
     "message": "Уюмга жылдыруу"
@@ -1996,7 +1996,7 @@
     "message": "Мүчөлүктү башкаруу"
   },
   "premiumManageAlert": {
-    "message": "Мүчөлүгүңүздү bitwarden.com веб сактоосунда башкара аласыз. Азыр веб сайтка кирүүнү каалайсызбы?"
+    "message": "Мүчөлүгүңүздү edgeitky.com веб сактоосунда башкара аласыз. Азыр веб сайтка кирүүнү каалайсызбы?"
   },
   "premiumRefresh": {
     "message": "Мүчөлүктү жаңыртуу"
@@ -2044,7 +2044,7 @@
     "message": "Премиум сатып алуу"
   },
   "premiumPurchaseAlertV2": {
-    "message": "Bitwarden веб колдонмосундагы аккаунт жөндөөлөрүңүздөн Premium сатып ала аласыз."
+    "message": "Edge IT Vault веб колдонмосундагы аккаунт жөндөөлөрүңүздөн Premium сатып ала аласыз."
   },
   "premiumFeatures": {
     "message": "Premiumга жаңыртып, алыңыз:"
@@ -2150,8 +2150,8 @@
     "message": "Аутентификатор колдонмосу"
   },
   "authenticatorAppDescV2": {
-    "message": "Bitwarden Authenticator сыяктуу аутентификатор колдонмосу тарабынан түзүлгөн кодду киргизиңиз.",
-    "description": "'Bitwarden Authenticator' is a product name and should not be translated."
+    "message": "Edge IT Vault Authenticator сыяктуу аутентификатор колдонмосу тарабынан түзүлгөн кодду киргизиңиз.",
+    "description": "'Edge IT Vault Authenticator' is a product name and should not be translated."
   },
   "yubiKeyTitleV2": {
     "message": "Yubico OTP коопсуздук ачкычы"
@@ -2183,7 +2183,7 @@
     "message": "Өзүн-өзү хосттогон чөйрө"
   },
   "selfHostedBaseUrlHint": {
-    "message": "Жергиликтүү хосттолгон Bitwarden орнотууңуздун негизги URLин көрсөтүңүз. Мисалы: https://bitwarden.company.com"
+    "message": "Жергиликтүү хосттолгон Edge IT Vault орнотууңуздун негизги URLин көрсөтүңүз. Мисалы: https://vault.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "Кеңейтилген конфигурация үчүн ар бир кызматтын негизги URLин өзүнчө көрсөтө аласыз."
@@ -2236,7 +2236,7 @@
     "message": "Автотолтуруу сунуштарын оңой табыңыз"
   },
   "autofillSpotlightDesc": {
-    "message": "Браузериңиздин автотолтуруу жөндөөлөрүн өчүрүңүз, алар Bitwarden менен кагылышпашы үчүн."
+    "message": "Браузериңиздин автотолтуруу жөндөөлөрүн өчүрүңүз, алар Edge IT Vault менен кагылышпашы үчүн."
   },
   "turnOffBrowserAutofill": {
     "message": "$BROWSER$ автотолтуруусун өчүрүү",
@@ -2293,7 +2293,7 @@
     "message": "Форма талааларында автотолтуруу сунуштарын көрсөтүү"
   },
   "howDoesBitwardenProtectFromPhishing": {
-    "message": "Bitwarden маалыматтарыңызды фишингден кантип коргойт?"
+    "message": "Edge IT Vault маалыматтарыңызды фишингден кантип коргойт?"
   },
   "currentWebsite": {
     "message": "Азыркы сайт"
@@ -3202,7 +3202,7 @@
     "message": "Алсыз башкы купуя сөз"
   },
   "weakMasterPasswordDesc": {
-    "message": "Сиз тандаган башкы сырсөз алсыз. Bitwarden аккаунтуңузду туура коргоо үчүн күчтүү башкы сырсөздү (же сырсөз сүйлөмүн) колдонуңуз. Бул башкы сырсөздү колдонууну каалайсызбы?"
+    "message": "Сиз тандаган башкы сырсөз алсыз. Edge IT Vault аккаунтуңузду туура коргоо үчүн күчтүү башкы сырсөздү (же сырсөз сүйлөмүн) колдонуңуз. Бул башкы сырсөздү колдонууну каалайсызбы?"
   },
   "rotateAccountEncKey": {
     "message": "Ошондой эле аккаунтумдун шифрлөө ачкычын ротациялаңыз"
@@ -3214,7 +3214,7 @@
     "message": "Аккаунтуңуздун шифрлөө ачкычын ротациялоону каалайсызбы?"
   },
   "updateEncryptionKeyWarning": {
-    "message": "Шифрлөө ачкычыңызды жаңырткандан кийин, учурда колдонуп жаткан бардык Bitwarden колдонмолорунан (мисалы, мобилдик колдонмо же браузер кеңейтүүлөрү) чыгып, кайра кирүүңүз талап кылынат. Чыкпай жана кайра кирбей калуу (жаңы шифрлөө ачкычыңызды жүктөө) маалыматтын бузулушуна алып келиши мүмкүн. Биз сизди автоматтык түрдө чыгарууга аракет кылабыз, бирок ал кечиктирилиши мүмкүн."
+    "message": "Шифрлөө ачкычыңызды жаңырткандан кийин, учурда колдонуп жаткан бардык Edge IT Vault колдонмолорунан (мисалы, мобилдик колдонмо же браузер кеңейтүүлөрү) чыгып, кайра кирүүңүз талап кылынат. Чыкпай жана кайра кирбей калуу (жаңы шифрлөө ачкычыңызды жүктөө) маалыматтын бузулушуна алып келиши мүмкүн. Биз сизди автоматтык түрдө чыгарууга аракет кылабыз, бирок ал кечиктирилиши мүмкүн."
   },
   "updateEncryptionKeyAccountExportWarning": {
     "message": "Сактаган аккаунт менен чектелген экспортторуңуз жараксыз болуп калат."
@@ -3242,10 +3242,10 @@
     "message": "PIN-код орнотуу"
   },
   "setYourPinCode": {
-    "message": "Bitwardenди ачуу үчүн PIN кодун орнотуңуз. Колдонмодон толук чыксаңыз, PIN жөндөөлөрүңүз баштапкы абалга келтирилет."
+    "message": "Edge IT Vaultди ачуу үчүн PIN кодун орнотуңуз. Колдонмодон толук чыксаңыз, PIN жөндөөлөрүңүз баштапкы абалга келтирилет."
   },
   "setPinCode": {
-    "message": "Бул PINди Bitwardenди ачуу үчүн колдонсоңуз болот. Колдонмодон толук чыксаңыз, PINиңиз баштапкы абалга келтирилет."
+    "message": "Бул PINди Edge IT Vaultди ачуу үчүн колдонсоңуз болот. Колдонмодон толук чыксаңыз, PINиңиз баштапкы абалга келтирилет."
   },
   "pinRequired": {
     "message": "PIN код талап кылынат."
@@ -3266,7 +3266,7 @@
     "message": "Иш тактадан ырастоо күтүлүүдө"
   },
   "awaitDesktopDesc": {
-    "message": "Браузер үчүн биометрияны орнотуу үчүн Bitwarden иш такта колдонмосунда биометрияны колдонуп ырастаңыз."
+    "message": "Браузер үчүн биометрияны орнотуу үчүн Edge IT Vault иш такта колдонмосунда биометрияны колдонуп ырастаңыз."
   },
   "lockWithMasterPassOnRestart": {
     "message": "Браузер кайра башталганда башкы сырсөз менен кулпулоо"
@@ -3381,7 +3381,7 @@
     "message": "Форма сакталган кирүүңүздүн URIинен башка доменде хосттолгон. Баары бир автотолтуруу үчүн OK баскычын тандаңыз же токтотуу үчүн Cancel баскычын тандаңыз."
   },
   "autofillIframeWarningTip": {
-    "message": "Келечекте бул эскертүүнү болтурбоо үчүн, бул URIди, $HOSTNAME$, бул сайт үчүн Bitwarden кирүү элементиңизге сактаңыз.",
+    "message": "Келечекте бул эскертүүнү болтурбоо үчүн, бул URIди, $HOSTNAME$, бул сайт үчүн Edge IT Vault кирүү элементиңизге сактаңыз.",
     "placeholders": {
       "hostname": {
         "content": "$1",
@@ -3390,7 +3390,7 @@
     }
   },
   "topLayerHijackWarning": {
-    "message": "Бул бет Bitwarden тажрыйбасына тоскоол болууда. Коопсуздук чарасы катары Bitwarden ички менюсу убактылуу өчүрүлдү."
+    "message": "Бул бет Edge IT Vault тажрыйбасына тоскоол болууда. Коопсуздук чарасы катары Edge IT Vault ички менюсу убактылуу өчүрүлдү."
   },
   "setMasterPassword": {
     "message": "Башкы сырсөздү орнотуу"
@@ -3447,7 +3447,7 @@
     "message": "Жаңы башкы сырсөзүңүз саясат талаптарына жооп бербейт."
   },
   "receiveMarketingEmails": {
-    "message": "Bitwardenден жаңыртууларды кирүү кутучаңызда алыңыз."
+    "message": "Edge IT Vaultден жаңыртууларды кирүү кутучаңызда алыңыз."
   },
   "unsubscribe": {
     "message": "Жазылуудан баш тартуу"
@@ -3492,13 +3492,13 @@
     "message": "Браузер интеграциясы орнотулган эмес"
   },
   "desktopIntegrationDisabledDesc": {
-    "message": "Bitwarden иш такта колдонмосунда браузер интеграциясы орнотулган эмес. Аны иш такта колдонмосундагы жөндөөлөрдө орнотуңуз."
+    "message": "Edge IT Vault иш такта колдонмосунда браузер интеграциясы орнотулган эмес. Аны иш такта колдонмосундагы жөндөөлөрдө орнотуңуз."
   },
   "startDesktopTitle": {
-    "message": "Bitwarden иш такта колдонмосун баштоо"
+    "message": "Edge IT Vault иш такта колдонмосун баштоо"
   },
   "startDesktopDesc": {
-    "message": "Биометрия менен ачууну колдонуудан мурун Bitwarden иш такта колдонмосу башталышы керек."
+    "message": "Биометрия менен ачууну колдонуудан мурун Edge IT Vault иш такта колдонмосу башталышы керек."
   },
   "errorEnableBiometricTitle": {
     "message": "Биометрияны орнотуу мүмкүн эмес"
@@ -3552,13 +3552,13 @@
     "message": "Биометрия ишке ашкан жок"
   },
   "biometricsFailedDesc": {
-    "message": "Биометрия аяктай албайт, башкы сырсөздү колдонууну же чыгууну караңыз. Эгерде бул уланса, Bitwarden колдоо кызматына кайрылыңыз."
+    "message": "Биометрия аяктай албайт, башкы сырсөздү колдонууну же чыгууну караңыз. Эгерде бул уланса, Edge IT Vault колдоо кызматына кайрылыңыз."
   },
   "nativeMessagingPermissionErrorTitle": {
     "message": "Уруксат берилген эмес"
   },
   "nativeMessagingPermissionErrorDesc": {
-    "message": "Bitwarden Иш такта Колдонмосу менен байланышуу уруксаты жок болсо, браузер кеңейтүүсүндө биометрияны камсыз кыла албайбыз. Кайра аракет кылыңыз."
+    "message": "Edge IT Vault Иш такта Колдонмосу менен байланышуу уруксаты жок болсо, браузер кеңейтүүсүндө биометрияны камсыз кыла албайбыз. Кайра аракет кылыңыз."
   },
   "nativeMessagingPermissionSidebarTitle": {
     "message": "Уруксат суроо катасы"
@@ -3595,7 +3595,7 @@
     "message": "Чыгарылган домендер"
   },
   "excludedDomainsDesc": {
-    "message": "Bitwarden бул домендер үчүн кирүү маалыматтарын сактоону сурабайт. Өзгөртүүлөр күчүнө кириши үчүн бетти жаңыртышыңыз керек."
+    "message": "Edge IT Vault бул домендер үчүн кирүү маалыматтарын сактоону сурабайт. Өзгөртүүлөр күчүнө кириши үчүн бетти жаңыртышыңыз керек."
   },
   "blockedDomainsDesc": {
     "message": "Бул веб сайттар үчүн автотолтуруу жана башка тиешелүү функциялар сунушталбайт. Өзгөртүүлөр күчүнө кириши үчүн бетти жаңыртышыңыз керек."
@@ -3727,24 +3727,24 @@
     "message": "Тобокелдиктеги кирүүлөрдүн тизмесинин иллюстрациясы."
   },
   "welcomeDialogGraphicAlt": {
-    "message": "Bitwarden сактоо бетиннүн иреттелишинин иллюстрациясы."
+    "message": "Edge IT Vault сактоо бетиннүн иреттелишинин иллюстрациясы."
   },
   "generatePasswordSlideDesc": {
-    "message": "Тобокелдиктеги сайтта Bitwarden автотолтуруу менюсу менен күчтүү, уникалдуу сырсөздү тез түзүңүз.",
+    "message": "Тобокелдиктеги сайтта Edge IT Vault автотолтуруу менюсу менен күчтүү, уникалдуу сырсөздү тез түзүңүз.",
     "description": "Description of the generate password slide on the at-risk password page carousel"
   },
   "generatePasswordSlideImgAltPeriod": {
-    "message": "Түзүлгөн сырсөздү көрсөткөн Bitwarden автотолтуруу менюсунун иллюстрациясы."
+    "message": "Түзүлгөн сырсөздү көрсөткөн Edge IT Vault автотолтуруу менюсунун иллюстрациясы."
   },
   "updateInBitwarden": {
-    "message": "Bitwardenде жаңыртуу"
+    "message": "Edge IT Vaultде жаңыртуу"
   },
   "updateInBitwardenSlideDesc": {
-    "message": "Андан кийин Bitwarden сизди сырсөз менеджериндеги сырсөздү жаңыртууга чакырат.",
-    "description": "Description of the update in Bitwarden slide on the at-risk password page carousel"
+    "message": "Андан кийин Edge IT Vault сизди сырсөз менеджериндеги сырсөздү жаңыртууга чакырат.",
+    "description": "Description of the update in Edge IT Vault slide on the at-risk password page carousel"
   },
   "updateInBitwardenSlideImgAltPeriod": {
-    "message": "Колдонуучуну кирүүнү жаңыртууга чакырган Bitwarden эскертмесинин иллюстрациясы."
+    "message": "Колдонуучуну кирүүнү жаңыртууга чакырган Edge IT Vault эскертмесинин иллюстрациясы."
   },
   "turnOnAutofill": {
     "message": "Автотолтурууну күйгүзүү"
@@ -3798,11 +3798,11 @@
   },
   "send": {
     "message": "Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDetails": {
     "message": "Send маалыматтары",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendTypeText": {
     "message": "Текст"
@@ -3815,7 +3815,7 @@
   },
   "allSends": {
     "message": "Бардык Sendдер",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "maxAccessCountReached": {
     "message": "Максималдуу жетүү санына жетти",
@@ -3835,7 +3835,7 @@
   },
   "copySendLink": {
     "message": "Send шилтемесин көчүрүү",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "removePassword": {
     "message": "Сырсөздү алып салуу"
@@ -3848,11 +3848,11 @@
   },
   "deletedSend": {
     "message": "Send жок кылынды",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendLink": {
     "message": "Send шилтемеси",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "disabled": {
     "message": "Өчүрүлгөн"
@@ -3862,26 +3862,26 @@
   },
   "deleteSend": {
     "message": "Sendди жок кылуу",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deleteSendConfirmation": {
     "message": "Бул Sendди жок кылууну каалайсызбы?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deleteSendPermanentConfirmation": {
     "message": "Бул Sendди биротоло жок кылууну каалайсызбы?",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "editSend": {
     "message": "Sendди оңдоо",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deletionDate": {
     "message": "Жок кылуу күнү"
   },
   "deletionDateDescV2": {
     "message": "Send ушул күнү биротоло жок кылынат.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "expirationDate": {
     "message": "Мөөнөтү бүтүү күнү"
@@ -3903,38 +3903,38 @@
   },
   "createSend": {
     "message": "Жаңы Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createSendV2": {
     "message": "Send түзүү",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "newPassword": {
     "message": "Жаңы сырсөз"
   },
   "sendDisabled": {
     "message": "Send алып салынды",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDisabledWarning": {
     "message": "Ишкана саясатына байланыштуу, сиз учурдагы Sendди гана жок кыла аласыз.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createdSend": {
     "message": "Send түзүлдү",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createdSendSuccessfully": {
     "message": "Send ийгиликтүү түзүлдү!",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInHoursSingle": {
     "message": "Send шилтемеси бар ар бир адамга кийинки 1 саат бою жеткиликтүү болот.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInHours": {
     "message": "Send шилтемеси бар ар бир адамга кийинки $HOURS$ саат бою жеткиликтүү болот.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "hours": {
         "content": "$1",
@@ -3944,11 +3944,11 @@
   },
   "sendExpiresInDaysSingle": {
     "message": "Send шилтемеси бар ар бир адамга кийинки 1 күн бою жеткиликтүү болот.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInDays": {
     "message": "Send шилтемеси бар ар бир адамга кийинки $DAYS$ күн бою жеткиликтүү болот.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "days": {
         "content": "$1",
@@ -3967,7 +3967,7 @@
   },
   "sendCreatedDescriptionV2": {
     "message": "Бул Send шилтемесин көчүрүп, бөлүшүңүз. Send шилтемеси бар ар бир адамга кийинки $TIME$ бою жеткиликтүү болот.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3977,7 +3977,7 @@
   },
   "sendCreatedDescriptionPassword": {
     "message": "Бул Send шилтемесин көчүрүп, бөлүшүңүз. Send шилтемеси жана сиз орноткон сырсөз менен ар бир адамга кийинки $TIME$ бою жеткиликтүү болот.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3987,7 +3987,7 @@
   },
   "sendCreatedDescriptionEmail": {
     "message": "Бул Send шилтемесин көчүрүп, бөлүшүңүз. Аны сиз көрсөткөн адамдар кийинки $TIME$ бою көрө алышат.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3997,11 +3997,11 @@
   },
   "sendLinkCopied": {
     "message": "Send шилтемеси көчүрүлдү",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "editedSend": {
     "message": "Send сакталды",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "popOut": {
     "message": "Бөлүп чыгаруу"
@@ -4259,10 +4259,10 @@
     "message": "Автотолтуруу маалыматтарын алууда ката"
   },
   "couldNotDecryptVaultItem": {
-    "message": "Bitwarden төмөндө көрсөтүлгөн сактоо элементин чечмелей алган жок. Bitwarden кардарларды колдоо кызматына кайрылып, калыбына келтирүү мүмкүнчүлүгүн текшерүү үчүн төмөндөгү элемент IDин бериңиз."
+    "message": "Edge IT Vault төмөндө көрсөтүлгөн сактоо элементин чечмелей алган жок. Edge IT Vault кардарларды колдоо кызматына кайрылып, калыбына келтирүү мүмкүнчүлүгүн текшерүү үчүн төмөндөгү элемент IDин бериңиз."
   },
   "couldNotDecryptVaultItems": {
-    "message": "Bitwarden төмөндө көрсөтүлгөн сактоо элементтерин чечмелей алган жок. Bitwarden кардарларды колдоо кызматына кайрылып, калыбына келтирүү мүмкүнчүлүгүн текшерүү үчүн төмөндөгү элемент IDлерин бериңиз."
+    "message": "Edge IT Vault төмөндө көрсөтүлгөн сактоо элементтерин чечмелей алган жок. Edge IT Vault кардарларды колдоо кызматына кайрылып, калыбына келтирүү мүмкүнчүлүгүн текшерүү үчүн төмөндөгү элемент IDлерин бериңиз."
   },
   "itemId": {
     "message": "Элемент ID",
@@ -4372,11 +4372,11 @@
     }
   },
   "forwarderGeneratedBy": {
-    "message": "Bitwarden'ден жаратылды.",
+    "message": "Edge IT Vault'ден жаратылды.",
     "description": "Displayed with the address on the forwarding service's configuration screen."
   },
   "forwarderGeneratedByWithWebsite": {
-    "message": "Веб сайт: $WEBSITE$. Bitwarden тарабынан түзүлгөн.",
+    "message": "Веб сайт: $WEBSITE$. Edge IT Vault тарабынан түзүлгөн.",
     "description": "Displayed with the address on the forwarding service's configuration screen.",
     "placeholders": {
       "WEBSITE": {
@@ -4598,7 +4598,7 @@
     "message": "Түзмөгүңүзгө эскертме жөнөтүлдү."
   },
   "notificationSentDevicePart1": {
-    "message": "Түзмөгүңүздө же мына жерде Bitwardenди ачыңыз"
+    "message": "Түзмөгүңүздө же мына жерде Edge IT Vaultди ачыңыз"
   },
   "notificationSentDeviceAnchor": {
     "message": "веб колдонмо"
@@ -4956,11 +4956,11 @@
   },
   "sendsTitleNoItems": {
     "message": "Купуя маалыматты коопсуз жөнөтүңүз",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendsBodyNoItems": {
     "message": "Файлдарды жана маалыматтарды каалаган платформада каалаган адам менен коопсуз бөлүшүңүз. Сиздин маалыматыңыз ачыкка чыгууну чектөө менен учтан-учка шифрленген бойдон калат.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "inputRequired": {
     "message": "Киргизүү талап кылынат."
@@ -5098,15 +5098,15 @@
     "message": "Мазмунга өтүү"
   },
   "bitwardenOverlayButton": {
-    "message": "Bitwarden автотолтуруу меню баскычы",
+    "message": "Edge IT Vault автотолтуруу меню баскычы",
     "description": "Page title for the iframe containing the overlay button"
   },
   "toggleBitwardenVaultOverlay": {
-    "message": "Bitwarden автотолтуруу менюсун которуу",
+    "message": "Edge IT Vault автотолтуруу менюсун которуу",
     "description": "Screen reader and tool tip label for the overlay button"
   },
   "bitwardenVault": {
-    "message": "Bitwarden автотолтуруу менюсу",
+    "message": "Edge IT Vault автотолтуруу менюсу",
     "description": "Page title in overlay"
   },
   "unlockYourAccountToViewMatchingLogins": {
@@ -5178,7 +5178,7 @@
     "description": "Screen reader text (aria-label) for new identity button within inline menu"
   },
   "bitwardenOverlayMenuAvailable": {
-    "message": "Bitwarden автотолтуруу менюсу жеткиликтүү. Тандоо үчүн ылдый багыттоо баскычын басыңыз.",
+    "message": "Edge IT Vault автотолтуруу менюсу жеткиликтүү. Тандоо үчүн ылдый багыттоо баскычын басыңыз.",
     "description": "Screen reader text for announcing when the overlay opens on the page"
   },
   "turnOn": {
@@ -5550,7 +5550,7 @@
     "message": "Secure by design"
   },
   "importDataSecureByDesignBody": {
-    "message": "End-to-end encrypted handoff. Bitwarden never sees your $VENDOR$ login details.",
+    "message": "End-to-end encrypted handoff. Edge IT Vault never sees your $VENDOR$ login details.",
     "placeholders": {
       "vendor": {
         "content": "$1",
@@ -5725,7 +5725,7 @@
     "description": "Followed by a literal filename (my_passwords.json) rendered as code."
   },
   "importGnomeInstructionsFileHere": {
-    "message": "файлды бул жерге Bitwardenге.",
+    "message": "файлды бул жерге Edge IT Vaultге.",
     "description": "Follows the my_passwords.json filename."
   },
   "importPasswordagentInstructions": {
@@ -6392,7 +6392,7 @@
     "message": "Активдүү аккаунт"
   },
   "bitwardenAccount": {
-    "message": "Bitwarden эсеби"
+    "message": "Edge IT Vault эсеби"
   },
   "availableAccounts": {
     "message": "Жеткиликтүү аккаунттар"
@@ -6438,8 +6438,8 @@
     "description": "Label indicating the most common import formats"
   },
   "uriMatchDefaultStrategyHint": {
-    "message": "URI дал келүү аныктоо - Bitwarden автотолтуруу сунуштарын кантип аныктайт.",
-    "description": "Explains to the user that URI match detection determines how Bitwarden suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
+    "message": "URI дал келүү аныктоо - Edge IT Vault автотолтуруу сунуштарын кантип аныктайт.",
+    "description": "Explains to the user that URI match detection determines how Edge IT Vault suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
   },
   "regExAdvancedOptionWarning": {
     "message": "\"Регулярдык туюнтма\" - бул маалыматтардын ачыкка чыгуу тобокелдиги жогорулаган кеңейтилген параметр.",
@@ -6482,24 +6482,24 @@
     "description": "Body content for dialog which asks if the user wants to proceed to the browser's keyboard shortcut settings page"
   },
   "overrideDefaultBrowserAutofillTitle": {
-    "message": "Bitwardenди демейки сырсөз менеджериңиз кылуу керекпи?",
+    "message": "Edge IT Vaultди демейки сырсөз менеджериңиз кылуу керекпи?",
     "description": "Dialog title facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutofillDescription": {
-    "message": "Бул параметрди этибарга албоо Bitwarden автотолтуруу сунуштары менен браузериңиздин ортосунда кагылышууларды жаратышы мүмкүн.",
+    "message": "Бул параметрди этибарга албоо Edge IT Vault автотолтуруу сунуштары менен браузериңиздин ортосунда кагылышууларды жаратышы мүмкүн.",
     "description": "Dialog message facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutoFillSettings": {
-    "message": "Bitwardenди демейки сырсөз менеджериңиз кылыңыз",
+    "message": "Edge IT Vaultди демейки сырсөз менеджериңиз кылыңыз",
     "description": "Label for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerCalloutTitle": {
     "message": "Автотолтуруу тажрыйбаңызды жакшыртыңыз",
-    "description": "Title for the callout that prompts users to set Bitwarden as their default password manager"
+    "description": "Title for the callout that prompts users to set Edge IT Vault as their default password manager"
   },
   "defaultPasswordManagerCalloutDesc": {
-    "message": "Bitwardenди демейки сырсөз менеджериңиз кылуу үчүн $BROWSER$ браузеринен уруксат берүү суралат.",
-    "description": "Description for the callout that prompts users to set Bitwarden as their default password manager",
+    "message": "Edge IT Vaultди демейки сырсөз менеджериңиз кылуу үчүн $BROWSER$ браузеринен уруксат берүү суралат.",
+    "description": "Description for the callout that prompts users to set Edge IT Vault as their default password manager",
     "placeholders": {
       "browser": {
         "content": "$1",
@@ -6508,11 +6508,11 @@
     }
   },
   "privacyPermissionAdditionNotGrantedTitle": {
-    "message": "Bitwardenди демейки сырсөз менеджери катары орнотуу мүмкүн эмес",
+    "message": "Edge IT Vaultди демейки сырсөз менеджери катары орнотуу мүмкүн эмес",
     "description": "Title for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "privacyPermissionAdditionNotGrantedDescription": {
-    "message": "Bitwardenди демейки сырсөз менеджери кылып орнотуу үчүн браузер купуялык уруксаттарын Bitwardenге берүүңүз керек.",
+    "message": "Edge IT Vaultди демейки сырсөз менеджери кылып орнотуу үчүн браузер купуялык уруксаттарын Edge IT Vaultге берүүңүз керек.",
     "description": "Description for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "makeDefault": {
@@ -6520,11 +6520,11 @@
     "description": "Button text for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerPromptTitle": {
-    "message": "Bitwardenди браузериңиздин демейки сырсөз менеджери кылыңыз"
+    "message": "Edge IT Vaultди браузериңиздин демейки сырсөз менеджери кылыңыз"
   },
   "defaultPasswordManagerPromptTitleV2": {
-    "message": "Bitwardenди демейки сырсөз менеджериңиз кылыңыз",
-    "description": "Label for the setting to make Bitwarden the default password manager"
+    "message": "Edge IT Vaultди демейки сырсөз менеджериңиз кылыңыз",
+    "description": "Label for the setting to make Edge IT Vault the default password manager"
   },
   "defaultPasswordManagerSettingHintV2": {
     "message": "Кагылышууларды болтурбоо үчүн браузердин автотолтуруу жөндөөлөрүн өчүрүңүз.",
@@ -6535,13 +6535,13 @@
     "description": "Link text to browser autofill settings in the default password manager setting hint."
   },
   "defaultPasswordManagerPromptStep2AfterAllow": {
-    "message": "браузер сурамынан Bitwardenге жөндөөлөрүңүздү өзгөртүү укугун берүү үчүн."
+    "message": "браузер сурамынан Edge IT Vaultге жөндөөлөрүңүздү өзгөртүү укугун берүү үчүн."
   },
   "defaultPasswordManagerPromptStep3": {
     "message": "Коопсуз кирүү тажрыйбасынан ырахат алууңуз үчүн браузериңиздин курулган сырсөз менеджерин өчүрөбүз."
   },
   "defaultPasswordManagerSuccessToast": {
-    "message": "Bitwardenди демейки браузер сырсөз менеджериңиз кылды"
+    "message": "Edge IT Vaultди демейки браузер сырсөз менеджериңиз кылды"
   },
   "allow": {
     "message": "Уруксат берүү",
@@ -6952,16 +6952,16 @@
     "message": "Тиркемени жүктөө"
   },
   "downloadBitwarden": {
-    "message": "Bitwarden жүктөө"
+    "message": "Edge IT Vault жүктөө"
   },
   "downloadBitwardenOnAllDevices": {
-    "message": "Bitwarden'ди бардык түзмөктөргө жүктөө"
+    "message": "Edge IT Vault'ди бардык түзмөктөргө жүктөө"
   },
   "getTheMobileApp": {
     "message": "Мобилдик колдонмону алыңыз"
   },
   "getTheMobileAppDesc": {
-    "message": "Bitwarden мобилдик колдонмосу менен сырсөздөрүңүзгө жолдо жетүү."
+    "message": "Edge IT Vault мобилдик колдонмосу менен сырсөздөрүңүзгө жолдо жетүү."
   },
   "getTheDesktopApp": {
     "message": "Иш такта колдонмосун алыңыз"
@@ -6970,7 +6970,7 @@
     "message": "Сактооңузга браузерсиз жетүү, анан иш такта колдонмосунда жана браузер кеңейтүүсүндө ачууну тездетүү үчүн биометрия менен ачууну орнотуңуз."
   },
   "downloadFromBitwardenNow": {
-    "message": "Азыр bitwarden.com дан жүктөп алыңыз"
+    "message": "Азыр edgeitky.com дан жүктөп алыңыз"
   },
   "getItOnGooglePlay": {
     "message": "Google Playден алыңыз"
@@ -7401,15 +7401,15 @@
   },
   "fileSends": {
     "message": "Файл Sendдер",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "textSends": {
     "message": "Текст Sendдер",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "itemSends": {
     "message": "Элемент Sendдер",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "accountActions": {
     "message": "Аккаунт аракеттери"
@@ -7514,10 +7514,10 @@
     "message": "Туура эмес конфигурацияланган системалык файлдардан улам биометриялык ачуу жеткиликсиз."
   },
   "biometricsStatusHelptextDesktopDisconnected": {
-    "message": "Bitwarden иш такта колдонмосу жабык болгондуктан биометриялык ачуу жеткиликсиз."
+    "message": "Edge IT Vault иш такта колдонмосу жабык болгондуктан биометриялык ачуу жеткиликсиз."
   },
   "biometricsStatusHelptextNotEnabledInDesktop": {
-    "message": "Bitwarden иш такта колдонмосунда $EMAIL$ үчүн күйгүзүлбөгөндүктөн биометриялык ачуу жеткиликсиз.",
+    "message": "Edge IT Vault иш такта колдонмосунда $EMAIL$ үчүн күйгүзүлбөгөндүктөн биометриялык ачуу жеткиликсиз.",
     "placeholders": {
       "email": {
         "content": "$1",
@@ -7549,8 +7549,8 @@
     "description": "Notification message for when a password has been regenerated"
   },
   "saveToBitwarden": {
-    "message": "Bitwardenге сактоо",
-    "description": "Confirmation message for saving a login to Bitwarden"
+    "message": "Edge IT Vaultге сактоо",
+    "description": "Confirmation message for saving a login to Edge IT Vault"
   },
   "spaceCharacterDescriptor": {
     "message": "Аралык",
@@ -7793,13 +7793,13 @@
     "message": "Use folders to organize vault items. They're just for you. No one else will see or use them."
   },
   "introCarouselLabel": {
-    "message": "Bitwardenге кош келиңиз"
+    "message": "Edge IT Vaultге кош келиңиз"
   },
   "securityPrioritized": {
     "message": "Коопсуздук, артыкчылыктуу"
   },
   "securityPrioritizedBody": {
-    "message": "Кирүүлөрдү, карталарды жана идентификацияларды коопсуз сактооңузга сактаңыз. Bitwarden сиз үчүн маанилүү нерселерди коргоо үчүн нөл-билим, учтан-учка шифрлөөнү колдонот."
+    "message": "Кирүүлөрдү, карталарды жана идентификацияларды коопсуз сактооңузга сактаңыз. Edge IT Vault сиз үчүн маанилүү нерселерди коргоо үчүн нөл-билим, учтан-учка шифрлөөнү колдонот."
   },
   "quickLogin": {
     "message": "Тез жана оңой кирүү"
@@ -7817,7 +7817,7 @@
     "message": "Сиздин маалыматтарыңыз, качан жана кайда керек болсо"
   },
   "secureDevicesBody": {
-    "message": "Bitwarden мобилдик, браузер жана иш такта колдонмолору менен чексиз түзмөктөрдө чексиз сырсөздөрдү сактаңыз."
+    "message": "Edge IT Vault мобилдик, браузер жана иш такта колдонмолору менен чексиз түзмөктөрдө чексиз сырсөздөрдү сактаңыз."
   },
   "nudgeBadgeAria": {
     "message": "1 кабарлама"
@@ -7826,7 +7826,7 @@
     "message": "Учурдагы сырсөздөрдү импорттоо"
   },
   "emptyVaultNudgeBody": {
-    "message": "Кирүүлөрдү кол менен кошпой эле Bitwardenге тез өткөрүү үчүн импорттоочуну колдонуңуз."
+    "message": "Кирүүлөрдү кол менен кошпой эле Edge IT Vaultге тез өткөрүү үчүн импорттоочуну колдонуңуз."
   },
   "emptyVaultNudgeButton": {
     "message": "Азыр импорттоо"
@@ -7945,7 +7945,7 @@
     "message": "Бул жөндөө тууралуу"
   },
   "permitCipherDetailsDescription": {
-    "message": "Bitwarden тажрыйбаңызды жакшыртуу үчүн кайсы сүрөтчө же сырсөздү өзгөртүү URLи колдонулушу керектигин аныктоо үчүн сакталган кирүү URIлерин колдонот. Бул кызматты колдонгондо эч кандай маалымат чогултулбайт же сакталбайт."
+    "message": "Edge IT Vault тажрыйбаңызды жакшыртуу үчүн кайсы сүрөтчө же сырсөздү өзгөртүү URLи колдонулушу керектигин аныктоо үчүн сакталган кирүү URIлерин колдонот. Бул кызматты колдонгондо эч кандай маалымат чогултулбайт же сакталбайт."
   },
   "showQuickCopyActionsDetailsDescription": {
     "message": "Колдонуучу атыңызды, сырсөзүңүздү же текшерүү кодун clipboardке көчүрүү үчүн элементтердин жанына 3 тез көчүрүү баскычын кошуңуз."
@@ -7954,7 +7954,7 @@
     "message": "Бул бетти көрүүгө укугуңуз жок. Башка аккаунт менен кирүүгө аракет кылыңыз."
   },
   "wasmNotSupported": {
-    "message": "WebAssembly браузериңизде колдоого алынбайт же күйгүзүлгөн эмес. Bitwarden колдонмосун колдонуу үчүн WebAssembly талап кылынат.",
+    "message": "WebAssembly браузериңизде колдоого алынбайт же күйгүзүлгөн эмес. Edge IT Vault колдонмосун колдонуу үчүн WebAssembly талап кылынат.",
     "description": "'WebAssembly' is a technical term and should not be translated."
   },
   "showMore": {
@@ -8042,7 +8042,7 @@
     "message": "Ката: Чечмелөө мүмкүн эмес"
   },
   "removeMasterPasswordForOrgUserKeyConnector": {
-    "message": "Уюмуңуз эми Bitwardenге кирүү үчүн башкы сырсөздөрдү колдонбойт. Улантуу үчүн уюмду жана доменди ырастаңыз."
+    "message": "Уюмуңуз эми Edge IT Vaultге кирүү үчүн башкы сырсөздөрдү колдонбойт. Улантуу үчүн уюмду жана доменди ырастаңыз."
   },
   "continueWithLogIn": {
     "message": "Кирүү менен улантуу"
@@ -8128,7 +8128,7 @@
     "message": "Убакыт аяктоо аракетиңизди өзгөртүү үчүн ачуу ыкмасын орнотуңуз"
   },
   "sessionTimeoutSuppressedByConnectedDevice": {
-    "message": "Bitwarden иш такта колдонмосу тарабынан башкарылат. Оңдоо үчүн иш такта колдонмосун ачыңыз."
+    "message": "Edge IT Vault иш такта колдонмосу тарабынан башкарылат. Оңдоо үчүн иш такта колдонмосун ачыңыз."
   },
   "percentageCompleted": {
     "message": "$PERCENT$% даяр",
@@ -8224,20 +8224,20 @@
     "message": "Бир нече электрондук почтаны үтүр менен бөлүп киргизиңиз."
   },
   "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
+    "message": "user@edgeitky.com , user@acme.com"
   },
   "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
+    "message": "user@edgeitky.com, user@acme.com"
   },
   "downloadBitwardenApps": {
-    "message": "Bitwarden колдонмолорун жүктөп алыңыз"
+    "message": "Edge IT Vault колдонмолорун жүктөп алыңыз"
   },
   "emailProtected": {
     "message": "Электрондук почта корголгон"
   },
   "sendPasswordHelperText": {
     "message": "Адамдар бул Sendди көрүү үчүн сырсөздү киргизиши керек",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "userVerificationFailed": {
     "message": "Колдонуучуну текшерүү ишке ашкан жок."
@@ -8249,7 +8249,7 @@
     "message": "Synchronize unlock with desktop"
   },
   "syncUnlockWithDesktopDescription1": {
-    "message": "The Bitwarden browser extension and desktop app lock and unlock together. Biometrics will be used if available."
+    "message": "The Edge IT Vault browser extension and desktop app lock and unlock together. Biometrics will be used if available."
   },
   "sharedUnlockUnavailableUntrustedDevice": {
     "message": "Бөлүшүлгөн ачуу жеткиликсиз, анткени сиз бул түзмөктү эстеп калууну тандаган жоксуз. Бул жөндөөнү күйгүзүү үчүн, кайра кирүүгө аракет кылыңыз."
@@ -8258,13 +8258,13 @@
     "message": "Жаңы уруксат керек"
   },
   "sharedUnlockDesktopPermissionDesc": {
-    "message": "Бөлүшүлгөн ачууну колдонуу үчүн, Bitwarden иш такта колдонмосу менен байланышуу уруксатын талап кылат. Улантканда, браузериңиз аны ырастоону сурайт."
+    "message": "Бөлүшүлгөн ачууну колдонуу үчүн, Edge IT Vault иш такта колдонмосу менен байланышуу уруксатын талап кылат. Улантканда, браузериңиз аны ырастоону сурайт."
   },
   "sharedUnlockDesktopPermissionWarning": {
-    "message": "Bitwarden кулпулап, кайра жүктөйт. Сиз ырастагандан кийин, кеңейтүү кайра жүктөлөт жана сактооңузду кулпулайт."
+    "message": "Edge IT Vault кулпулап, кайра жүктөйт. Сиз ырастагандан кийин, кеңейтүү кайра жүктөлөт жана сактооңузду кулпулайт."
   },
   "biometricPermissionDesc": {
-    "message": "Биометриялык ачууну колдонуу үчүн, Bitwarden иш такта колдонмосу менен байланышуу уруксатын талап кылат. Улантканда, браузериңиз аны ырастоону сурайт."
+    "message": "Биометриялык ачууну колдонуу үчүн, Edge IT Vault иш такта колдонмосу менен байланышуу уруксатын талап кылат. Улантканда, браузериңиз аны ырастоону сурайт."
   },
   "enterMonth": {
     "message": "Айды киргизиңиз."
@@ -8387,7 +8387,7 @@
   },
   "sendCreated": {
     "message": "Send түзүлдү",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "numericInputError": {
     "message": "Кириш сандык болушу керек"
@@ -8422,26 +8422,26 @@
   },
   "sendNotCompliantWithYourOrgsPolicy": {
     "message": "Уюмуңуздун Send саясатына шайкеш келбейт",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDisabledNonCompliantBannerMessage": {
     "message": "Бул Sendди оңдоо үчүн, көчүрмөсүн түзүңүз. Эгерде бул Send белгиленген жок кылуу күнүндө мөөнөтү бүтсө, эч кандай аракет керек эмес",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "makeACopy": {
     "message": "Көчүрмөсүн түзүү"
   },
   "orgDoesNotAllowTextSends": {
     "message": "Уюмуңуз үчүн Текст Sendдерге жол берилбейт",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "orgDoesNotAllowFileSends": {
     "message": "Уюмуңуз үчүн Файл Sendдерге жол берилбейт",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendWillAutomaticallyExpire": {
     "message": "Бул Send белгиленген жок кылуу күнүндө автоматтык түрдө мөөнөтү бүтөт",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "errorImportingMyItemsMultiCollection": {
     "message": "Бир нече коллекциялардын курамындагы элементтерди Менин Элементтериме импорттой албайсыз"
@@ -8767,15 +8767,15 @@
     "message": "Unable to determine item ID"
   },
   "newExperienceDialogTitle": {
-    "message": "Bitwarden has a new look",
+    "message": "Edge IT Vault has a new look",
     "description": "Title of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogDesc": {
-    "message": "Better experience, same trusted security. The Bitwarden vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
+    "message": "Better experience, same trusted security. The Edge IT Vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
     "description": "Body copy of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogImgAlt": {
-    "message": "A preview of the redesigned Bitwarden vault.",
+    "message": "A preview of the redesigned Edge IT Vault.",
     "description": "Alt text for the screenshot shown in the dialog that introduces the redesigned vault."
   },
   "exploreTheNewVault": {

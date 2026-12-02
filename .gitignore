@@ -67,3 +67,9 @@ apps/**/config/local.json
 .debug/**
 !.debug/**/
 !.debug/**/.gitkeep
+
+# Edge IT Vault build output
+/dist/
+/apps/browser/build/
+/apps/browser/dist/
+smoke-*.png

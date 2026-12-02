@@ -1,20 +1,20 @@
 {
   "appName": {
-    "message": "Bitwarden"
+    "message": "Edge IT Vault"
   },
   "appLogoLabel": {
-    "message": "شعار Bitwarden"
+    "message": "شعار Edge IT Vault"
   },
   "extName": {
-    "message": "Bitwarden مدير كلمات المرور",
+    "message": "Edge IT Vault مدير كلمات المرور",
     "description": "Extension name, MUST be less than 40 characters (Safari restriction)"
   },
   "extNameBeta": {
-    "message": "Bitwarden مدير كلمات المرور بيتا",
+    "message": "Edge IT Vault مدير كلمات المرور بيتا",
     "description": "Extension name for the beta channel, MUST be less than 40 characters (Safari restriction)"
   },
   "extDesc": {
-    "message": "في المنزل، في العمل، أو في أثناء التنقل، يقوم Bitwarden بتأمين جميع كلمات المرور والمعلومات الحساسة بسهولة",
+    "message": "في المنزل، في العمل، أو في أثناء التنقل، يقوم Edge IT Vault بتأمين جميع كلمات المرور والمعلومات الحساسة بسهولة",
     "description": "Extension description, MUST be less than 112 characters (Safari restriction)"
   },
   "loginOrCreateNewAccount": {
@@ -27,7 +27,7 @@
     "message": "إنشاء حساب"
   },
   "newToBitwarden": {
-    "message": "جديد على Bitwarden؟"
+    "message": "جديد على Edge IT Vault؟"
   },
   "logInWithPasskey": {
     "message": "تسجيل الدخول بمفتاح المرور"
@@ -324,22 +324,22 @@
     "message": "المتابعة إلى تطبيق الويب؟"
   },
   "continueToWebAppDesc": {
-    "message": "استكشف المزيد من ميزات حساب Bitwarden الخاص بك على تطبيق الويب."
+    "message": "استكشف المزيد من ميزات حساب Edge IT Vault الخاص بك على تطبيق الويب."
   },
   "continueToHelpCenter": {
     "message": "هل تريد المتابعة إلى مركز المساعدة؟"
   },
   "continueToHelpCenterDesc": {
-    "message": "معرفة المزيد حول كيفية استخدام Bitwarden في مركز المساعدة."
+    "message": "معرفة المزيد حول كيفية استخدام Edge IT Vault في مركز المساعدة."
   },
   "continueToBrowserExtensionStore": {
     "message": "هل تريد المتابعة إلى متجر إضافات المتصفح؟"
   },
   "continueToBrowserExtensionStoreDesc": {
-    "message": "ساعد الآخرين في معرفة ما إذا كان Bitwarden مناسبا لهم. تفضل بزيارة متجر إضافات متصفحك واترك تقييما الآن."
+    "message": "ساعد الآخرين في معرفة ما إذا كان Edge IT Vault مناسبا لهم. تفضل بزيارة متجر إضافات متصفحك واترك تقييما الآن."
   },
   "changeMasterPasswordOnWebConfirmation": {
-    "message": "يمكنك تغيير كلمة المرور الرئيسية على تطبيق ويب Bitwarden."
+    "message": "يمكنك تغيير كلمة المرور الرئيسية على تطبيق ويب Edge IT Vault."
   },
   "fingerprintPhrase": {
     "message": "عبارة بصمة الإصبع",
@@ -356,43 +356,43 @@
     "message": "تسجيل الخروج"
   },
   "aboutBitwarden": {
-    "message": "حول Bitwarden"
+    "message": "حول Edge IT Vault"
   },
   "about": {
     "message": "حول"
   },
   "moreFromBitwarden": {
-    "message": "المزيد من Bitwarden"
+    "message": "المزيد من Edge IT Vault"
   },
   "continueToBitwardenDotCom": {
-    "message": "المتابعة إلى bitwarden.com؟"
+    "message": "المتابعة إلى edgeitky.com؟"
   },
   "bitwardenForBusiness": {
-    "message": "Bitwarden للأعمال"
+    "message": "Edge IT Vault للأعمال"
   },
   "bitwardenAuthenticator": {
-    "message": "أداة مصادقة Bitwarden"
+    "message": "أداة مصادقة Edge IT Vault"
   },
   "continueToAuthenticatorPageDesc": {
-    "message": "يتيح لك Bitwarden Authenticator تخزين مفاتيح المصادقة وتوليد رموز TOTP لعمليات التحقق بخطوتين. اعرف المزيد على موقع bitwarden.com"
+    "message": "يتيح لك Edge IT Vault Authenticator تخزين مفاتيح المصادقة وتوليد رموز TOTP لعمليات التحقق بخطوتين. اعرف المزيد على موقع edgeitky.com"
   },
   "bitwardenSecretsManager": {
-    "message": "Bitwarden Secrets Manager"
+    "message": "Edge IT Vault Secrets Manager"
   },
   "continueToSecretsManagerPageDesc": {
-    "message": "خزن أسرار المطورين وأدرها وشاركها بأمان مع Bitwarden Secrets Manager. اعرف المزيد على موقع bitwarden.com."
+    "message": "خزن أسرار المطورين وأدرها وشاركها بأمان مع Edge IT Vault Secrets Manager. اعرف المزيد على موقع edgeitky.com."
   },
   "passwordlessDotDev": {
     "message": "Passwordless.dev"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "أنشئ تجارب تسجيل دخول سلسة وآمنة بدون كلمات المرور التقليدية مع Passwordless.dev. اعرف المزيد على موقع bitwarden.com."
+    "message": "أنشئ تجارب تسجيل دخول سلسة وآمنة بدون كلمات المرور التقليدية مع Passwordless.dev. اعرف المزيد على موقع edgeitky.com."
   },
   "freeBitwardenFamilies": {
-    "message": "باقة Bitwarden المجانية للعائلات"
+    "message": "باقة Edge IT Vault المجانية للعائلات"
   },
   "freeBitwardenFamiliesPageDesc": {
-    "message": "أنت مؤهل للحصول على باقة Bitwarden للعائلات المجانية. أحصل على هذا العرض اليوم في تطبيق الويب."
+    "message": "أنت مؤهل للحصول على باقة Edge IT Vault للعائلات المجانية. أحصل على هذا العرض اليوم في تطبيق الويب."
   },
   "version": {
     "message": "الإصدار"
@@ -458,13 +458,13 @@
     "message": "المساعدة والتعليقات"
   },
   "helpCenter": {
-    "message": "مركز المساعدة في Bitwarden"
+    "message": "مركز المساعدة في Edge IT Vault"
   },
   "communityForums": {
-    "message": "استكشف منتديات مجتمع Bitwarden"
+    "message": "استكشف منتديات مجتمع Edge IT Vault"
   },
   "contactSupport": {
-    "message": "اتصل بدعم عملاء Bitwarden"
+    "message": "اتصل بدعم عملاء Edge IT Vault"
   },
   "sync": {
     "message": "مزامنة"
@@ -486,7 +486,7 @@
     "message": "أنشاء كلمات مرور قوية, فريدة لتسجيلات الدخول الخاصة بك."
   },
   "bitWebVaultApp": {
-    "message": "تطبيق ويب Bitwarden"
+    "message": "تطبيق ويب Edge IT Vault"
   },
   "select": {
     "message": "تحديد"
@@ -864,8 +864,8 @@
     "message": "قم بتنزيل تقرير التشخيص ومشاركته مع"
   },
   "bitwardenSupport": {
-    "message": "دعم Bitwarden",
-    "description": "Link text following the troubleshooting description sentence. 'Bitwarden' should not be translated."
+    "message": "دعم Edge IT Vault",
+    "description": "Link text following the troubleshooting description sentence. 'Edge IT Vault' should not be translated."
   },
   "download": {
     "message": "تنزيل"
@@ -906,7 +906,7 @@
       },
       "hostname": {
         "content": "$2",
-        "example": "bitwarden.com"
+        "example": "vault.edgeitky.com"
       }
     }
   },
@@ -918,7 +918,7 @@
     "placeholders": {
       "host": {
         "content": "$1",
-        "example": "vault.bitwarden.com"
+        "example": "vault.edgeitky.com"
       }
     }
   },
@@ -1081,10 +1081,10 @@
     "message": "اجعل عملية التحقق بخطوتين سلسا"
   },
   "totpHelper": {
-    "message": " يمكن لـ Bitwarden تخزين رموز التحقق بخطوتين وملئها. انسخ المفتاح وألصقه في هذا الحقل."
+    "message": " يمكن لـ Edge IT Vault تخزين رموز التحقق بخطوتين وملئها. انسخ المفتاح وألصقه في هذا الحقل."
   },
   "totpHelperWithCapture": {
-    "message": "يمكن لـ Bitwarden تخزين رموز التحقق بخطوتين وملئها. حدد أيقونة الكاميرا لالتقاط صورة شاشة لرمز QR الخاص بمصادقة هذا الموقع، أو انسخ المفتاح والصقه في هذا الحقل."
+    "message": "يمكن لـ Edge IT Vault تخزين رموز التحقق بخطوتين وملئها. حدد أيقونة الكاميرا لالتقاط صورة شاشة لرمز QR الخاص بمصادقة هذا الموقع، أو انسخ المفتاح والصقه في هذا الحقل."
   },
   "learnMoreAboutAuthenticators": {
     "message": "تعرف على المزيد حول تطبيقات المصادقة"
@@ -1171,10 +1171,10 @@
     "message": "أدخل اسمًا."
   },
   "twoStepLoginConfirmation": {
-    "message": "تسجيل الدخول بخطوتين يجعل حسابك أكثر أمنا بواسطة مطالبتك بالتحقق من تسجيل الدخول باستخدام جهاز آخر مثل مفتاح الأمان، تطبيق المصادقة، الرسائل القصيرة، المكالمة الهاتفية، أو البريد الإلكتروني. يمكن تمكين تسجيل الدخول بخطوتين على خزنة الويب bitwarden.com. هل تريد زيارة الموقع الآن؟"
+    "message": "تسجيل الدخول بخطوتين يجعل حسابك أكثر أمنا بواسطة مطالبتك بالتحقق من تسجيل الدخول باستخدام جهاز آخر مثل مفتاح الأمان، تطبيق المصادقة، الرسائل القصيرة، المكالمة الهاتفية، أو البريد الإلكتروني. يمكن تمكين تسجيل الدخول بخطوتين على خزنة الويب edgeitky.com. هل تريد زيارة الموقع الآن؟"
   },
   "twoStepLoginConfirmationContent": {
-    "message": "اجعل حسابك أكثر أمنا بواسطة إعداد تسجيل الدخول بخطوتين في تطبيق Bitwarden على الويب."
+    "message": "اجعل حسابك أكثر أمنا بواسطة إعداد تسجيل الدخول بخطوتين في تطبيق Edge IT Vault على الويب."
   },
   "twoStepLoginConfirmationTitle": {
     "message": "المتابعة إلى تطبيق الويب؟"
@@ -1225,7 +1225,7 @@
   },
   "addDomain": {
     "message": "أضف نطاق",
-    "description": "'Domain' here refers to an internet domain name (e.g. 'bitwarden.com') and the message in whole described the act of putting a domain value into the context."
+    "description": "'Domain' here refers to an internet domain name (e.g. 'edgeitky.com') and the message in whole described the act of putting a domain value into the context."
   },
   "addedItem": {
     "message": "تمت إضافة العنصر"
@@ -1333,7 +1333,7 @@
     "message": "الانتقال إلى الإعداد"
   },
   "notificationAddDesc": {
-    "message": "هل تريد أن يتذكر Bitwarden كلمة المرور هذه؟\n"
+    "message": "هل تريد أن يتذكر Edge IT Vault كلمة المرور هذه؟\n"
   },
   "notificationAddSave": {
     "message": "حفظ"
@@ -1369,11 +1369,11 @@
     }
   },
   "notificationLoginSaveConfirmation": {
-    "message": "تم الحفظ في Bitwarden.",
+    "message": "تم الحفظ في Edge IT Vault.",
     "description": "Shown to user after item is saved."
   },
   "notificationLoginUpdatedConfirmation": {
-    "message": "تم التحديث في Bitwarden.",
+    "message": "تم التحديث في Edge IT Vault.",
     "description": "Shown to user after item is updated."
   },
   "selectItemAriaLabel": {
@@ -1471,13 +1471,13 @@
     "message": "اطلب حفظ مفاتيح المرور الجديدة أو تسجيل الدخول بمفاتيح المرور المخزنة في خزنتك. ينطبق هذا على جميع الحسابات المسجل دخولها."
   },
   "notificationChangeDesc": {
-    "message": "هل تريد تحديث كلمة المرور هذه في Bitwarden؟"
+    "message": "هل تريد تحديث كلمة المرور هذه في Edge IT Vault؟"
   },
   "notificationChangeSave": {
     "message": "تحديث"
   },
   "notificationUnlockDesc": {
-    "message": "افتح خزنة Bitwarden لإكمال طلب التعبئة التلقائية"
+    "message": "افتح خزنة Edge IT Vault لإكمال طلب التعبئة التلقائية"
   },
   "notificationUnlock": {
     "message": "إلغاء القفل"
@@ -1786,10 +1786,10 @@
     "message": "ستستخدم كلمة المرور هذه لتصدير هذا الملف واستيراده"
   },
   "accountRestrictedOptionDescription": {
-    "message": "استخدم مفتاح تشفير حسابك، مشتق من اسم المستخدم في حسابك وكلمة المرور الرئيسية، لتشفير التصدير وتقييد الاستيراد إلى حساب Bitwarden الحالي فقط."
+    "message": "استخدم مفتاح تشفير حسابك، مشتق من اسم المستخدم في حسابك وكلمة المرور الرئيسية، لتشفير التصدير وتقييد الاستيراد إلى حساب Edge IT Vault الحالي فقط."
   },
   "passwordProtectedOptionDescription": {
-    "message": "تعيين كلمة مرور للملف لتشفير التصدير واستيراده إلى أي حساب Bitwarden باستخدام كلمة المرور لفك التشفير."
+    "message": "تعيين كلمة مرور للملف لتشفير التصدير واستيراده إلى أي حساب Edge IT Vault باستخدام كلمة المرور لفك التشفير."
   },
   "exportTypeHeading": {
     "message": "نوع التصدير"
@@ -1818,7 +1818,7 @@
     "message": "يشفر هذا التصدير بياناتك باستخدام مفتاح تشفير حسابك. إذا قمت بتدوير مفتاح تشفير حسابك في أي وقت، فيجب عليك التصدير مجدداً لأنك لن تتمكن من فك تشفير ملف التصدير هذا."
   },
   "encExportAccountWarningDesc": {
-    "message": "مفاتيح تشفير الحساب فريدة لكل حساب مستخدم في Bitwarden، لذا لا يمكنك استيراد ملف مشفر إلى حساب آخر."
+    "message": "مفاتيح تشفير الحساب فريدة لكل حساب مستخدم في Edge IT Vault، لذا لا يمكنك استيراد ملف مشفر إلى حساب آخر."
   },
   "exportMasterPassword": {
     "message": "أدخل كلمة المرور الرئيسية لتصدير بيانات خزنتك."
@@ -1842,7 +1842,7 @@
     "message": "إضافة مجلد مشترك"
   },
   "bitwardenForBusinessPageDesc": {
-    "message": "يتيح لك Bitwarden for Business مشاركة عناصر خزنتك مع الآخرين بواسطة إنشاء منظمة. تعرف على المزيد على موقع bitwarden.com."
+    "message": "يتيح لك Edge IT Vault for Business مشاركة عناصر خزنتك مع الآخرين بواسطة إنشاء منظمة. تعرف على المزيد على موقع edgeitky.com."
   },
   "moveToOrganization": {
     "message": "الانتقال إلى المنظمة"
@@ -1996,7 +1996,7 @@
     "message": "إدارة العضوية"
   },
   "premiumManageAlert": {
-    "message": "يمكنك إدارة اشتراكك عبر خزنة الويب على bitwarden.com هل تريد زيارة الموقع الإلكتروني الآن؟"
+    "message": "يمكنك إدارة اشتراكك عبر خزنة الويب على edgeitky.com هل تريد زيارة الموقع الإلكتروني الآن؟"
   },
   "premiumRefresh": {
     "message": "تحديث حالة العضوية"
@@ -2044,7 +2044,7 @@
     "message": "شراء الباقة Premium"
   },
   "premiumPurchaseAlertV2": {
-    "message": "يمكنك شراء باقة Premium من إعدادات حسابك على تطبيق الويب لـ Bitwarden."
+    "message": "يمكنك شراء باقة Premium من إعدادات حسابك على تطبيق الويب لـ Edge IT Vault."
   },
   "premiumFeatures": {
     "message": "لترقية إلى الباقة Premium والحصول على:"
@@ -2150,8 +2150,8 @@
     "message": "تطبيق المصادقة"
   },
   "authenticatorAppDescV2": {
-    "message": "أدخل رمز تم إنشاؤه بواسطة تطبيق مصادقة مثل Bitwarden Authenticator.",
-    "description": "'Bitwarden Authenticator' is a product name and should not be translated."
+    "message": "أدخل رمز تم إنشاؤه بواسطة تطبيق مصادقة مثل Edge IT Vault Authenticator.",
+    "description": "'Edge IT Vault Authenticator' is a product name and should not be translated."
   },
   "yubiKeyTitleV2": {
     "message": "مفتاح أمان Yubico OTP"
@@ -2183,7 +2183,7 @@
     "message": "البيئة المستضافة ذاتيا"
   },
   "selfHostedBaseUrlHint": {
-    "message": "حدد عنوان URL الأساسي لتثبيت Bitwarden المستضاف محليا. مثال: https://bitwarden.company.com"
+    "message": "حدد عنوان URL الأساسي لتثبيت Edge IT Vault المستضاف محليا. مثال: https://vault.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "للإعدادات المتقدمة، يمكنك تحديد عنوان URL الأساسي لكل خدمة بشكل مستقل."
@@ -2236,7 +2236,7 @@
     "message": "اعثر بسهولة على اقتراحات الملء التلقائي"
   },
   "autofillSpotlightDesc": {
-    "message": "أوقف إعدادات الملء التلقائي في متصفحك حتى لا تتعارض مع Bitwarden."
+    "message": "أوقف إعدادات الملء التلقائي في متصفحك حتى لا تتعارض مع Edge IT Vault."
   },
   "turnOffBrowserAutofill": {
     "message": "أوقف الملء التلقائي لـ $BROWSER$",
@@ -2293,7 +2293,7 @@
     "message": "إظهار اقتراحات الملء التلقائي في حقول النموذج"
   },
   "howDoesBitwardenProtectFromPhishing": {
-    "message": "كيف يحمي Bitwarden بياناتك من التصيد الاحتيالي؟"
+    "message": "كيف يحمي Edge IT Vault بياناتك من التصيد الاحتيالي؟"
   },
   "currentWebsite": {
     "message": "الموقع الحالي"
@@ -3202,7 +3202,7 @@
     "message": "كلمة المرور الرئيسية ضعيفة"
   },
   "weakMasterPasswordDesc": {
-    "message": "كلمة المرور الرئيسية التي اخترتها ضعيفة. يجب عليك استخدام كلمة مرور قوية (أو عبارة مرور) لحماية حساب Bitwarden الخاص بك بشكل صحيح. هل أنت متأكد من أنك تريد استخدام كلمة المرور الرئيسية هذه؟"
+    "message": "كلمة المرور الرئيسية التي اخترتها ضعيفة. يجب عليك استخدام كلمة مرور قوية (أو عبارة مرور) لحماية حساب Edge IT Vault الخاص بك بشكل صحيح. هل أنت متأكد من أنك تريد استخدام كلمة المرور الرئيسية هذه؟"
   },
   "rotateAccountEncKey": {
     "message": "تدوير مفتاح تشفير حسابي أيضا"
@@ -3214,7 +3214,7 @@
     "message": "هل أنت متأكد من رغبتك في تدوير مفتاح تشفير حسابك؟"
   },
   "updateEncryptionKeyWarning": {
-    "message": "بعد تحديث مفتاح التشفير، يجب عليك تسجيل الخروج وإعادة تسجيل الدخول في جميع تطبيقات Bitwarden التي تستخدمها حاليا (مثل تطبيق الهاتف أو إضافات المتصفح). قد يؤدي عدم تسجيل الخروج وإعادة الدخول (الذي ينزل مفتاح التشفير الجديد) إلى تلف البيانات. سنحاول تسجيل خروجك تلقائيا، لكن قد يتأخر ذلك."
+    "message": "بعد تحديث مفتاح التشفير، يجب عليك تسجيل الخروج وإعادة تسجيل الدخول في جميع تطبيقات Edge IT Vault التي تستخدمها حاليا (مثل تطبيق الهاتف أو إضافات المتصفح). قد يؤدي عدم تسجيل الخروج وإعادة الدخول (الذي ينزل مفتاح التشفير الجديد) إلى تلف البيانات. سنحاول تسجيل خروجك تلقائيا، لكن قد يتأخر ذلك."
   },
   "updateEncryptionKeyAccountExportWarning": {
     "message": "ستصبح أي قيود على الصادرات قمت بحفظها غير صالحة."
@@ -3242,10 +3242,10 @@
     "message": "تعيين رمز PIN"
   },
   "setYourPinCode": {
-    "message": "يرجى تعيين رمز PIN الخاص بك لإلغاء قفل Bitwarden. ستعاد تهيئة إعدادات رمز PIN إذا قمت بتسجيل الخروج بالكامل من التطبيق."
+    "message": "يرجى تعيين رمز PIN الخاص بك لإلغاء قفل Edge IT Vault. ستعاد تهيئة إعدادات رمز PIN إذا قمت بتسجيل الخروج بالكامل من التطبيق."
   },
   "setPinCode": {
-    "message": "يمكنك استخدام هذا الـ PIN لإلغاء قفل Bitwarden. سيتم إعادة تعيين الـ PIN إذا قمت بتسجيل الخروج الكامل من التطبيق."
+    "message": "يمكنك استخدام هذا الـ PIN لإلغاء قفل Edge IT Vault. سيتم إعادة تعيين الـ PIN إذا قمت بتسجيل الخروج الكامل من التطبيق."
   },
   "pinRequired": {
     "message": "رمز PIN مطلوب."
@@ -3266,7 +3266,7 @@
     "message": "في انتظار التأكيد من تطبيق سطح المكتب"
   },
   "awaitDesktopDesc": {
-    "message": "يرجى التأكد من استخدام المصادقة البيومترية في تطبيق سطح المكتب Bitwarden لإعداد المصادقة البيومترية للمتصفح."
+    "message": "يرجى التأكد من استخدام المصادقة البيومترية في تطبيق سطح المكتب Edge IT Vault لإعداد المصادقة البيومترية للمتصفح."
   },
   "lockWithMasterPassOnRestart": {
     "message": "القفل بكلمة المرور الرئيسية عند إعادة تشغيل المتصفح"
@@ -3381,7 +3381,7 @@
     "message": "النموذج مستضاف على نطاق مختلف عن رابط URI لبيانات الدخول المحفوظة لديك. اختر موافق للملء التلقائي على أي حال، أو إلغاء الإجراء للإيقاف."
   },
   "autofillIframeWarningTip": {
-    "message": "لمنع هذا التحذير في المستقبل، احفظ رابط URI هذا، $HOSTNAME$، في عنصر تسجيل دخول Bitwarden الخاص بهذا الموقع.",
+    "message": "لمنع هذا التحذير في المستقبل، احفظ رابط URI هذا، $HOSTNAME$، في عنصر تسجيل دخول Edge IT Vault الخاص بهذا الموقع.",
     "placeholders": {
       "hostname": {
         "content": "$1",
@@ -3390,7 +3390,7 @@
     }
   },
   "topLayerHijackWarning": {
-    "message": "تتعارض هذه الصفحة مع تجربة استخدام Bitwarden. تم تعطيل القائمة المدمجة لـ Bitwarden مؤقتا كإجراء احترازي."
+    "message": "تتعارض هذه الصفحة مع تجربة استخدام Edge IT Vault. تم تعطيل القائمة المدمجة لـ Edge IT Vault مؤقتا كإجراء احترازي."
   },
   "setMasterPassword": {
     "message": "تعيين كلمة مرور رئيسية"
@@ -3447,7 +3447,7 @@
     "message": "كلمة المرور الرئيسية الجديدة لا تفي بمتطلبات السياسة."
   },
   "receiveMarketingEmails": {
-    "message": "استلام تحديثات Bitwarden في بريدك الإلكتروني."
+    "message": "استلام تحديثات Edge IT Vault في بريدك الإلكتروني."
   },
   "unsubscribe": {
     "message": "إلغاء الاشتراك"
@@ -3492,13 +3492,13 @@
     "message": "تكامل المتصفح غير مفعّل"
   },
   "desktopIntegrationDisabledDesc": {
-    "message": "تكامل المتصفح غير مفعل في تطبيق سطح المكتب لـ Bitwarden. يرجى تفعيله من الإعدادات داخل تطبيق سطح المكتب."
+    "message": "تكامل المتصفح غير مفعل في تطبيق سطح المكتب لـ Edge IT Vault. يرجى تفعيله من الإعدادات داخل تطبيق سطح المكتب."
   },
   "startDesktopTitle": {
-    "message": "تشغيل تطبيق سطح المكتب Bitwarden"
+    "message": "تشغيل تطبيق سطح المكتب Edge IT Vault"
   },
   "startDesktopDesc": {
-    "message": "يجب أن يبدأ تطبيق سطح المكتب Bitwarden قبل أن يمكن فتح القفل باستخدام المصادقة البيومترية."
+    "message": "يجب أن يبدأ تطبيق سطح المكتب Edge IT Vault قبل أن يمكن فتح القفل باستخدام المصادقة البيومترية."
   },
   "errorEnableBiometricTitle": {
     "message": "غير قادر على إعداد المصادقة البيومترية"
@@ -3552,13 +3552,13 @@
     "message": "فشل المصادقة البيومترية"
   },
   "biometricsFailedDesc": {
-    "message": "لا يمكن إكمال المصادقة البيومترية، فكر في استخدام كلمة مرور رئيسية أو تسجيل الخروج. إذا استمر ذلك، يرجى الاتصال بدعم Bitwarden."
+    "message": "لا يمكن إكمال المصادقة البيومترية، فكر في استخدام كلمة مرور رئيسية أو تسجيل الخروج. إذا استمر ذلك، يرجى الاتصال بدعم Edge IT Vault."
   },
   "nativeMessagingPermissionErrorTitle": {
     "message": "تعذر الحصول على الإذن"
   },
   "nativeMessagingPermissionErrorDesc": {
-    "message": "دون الحصول على إذن للتواصل مع تطبيق سطح المكتب لـ Bitwarden لا يمكن توفير البيانات البيومترية في إضافة المتصفح. يرجى المحاولة مرة أخرى."
+    "message": "دون الحصول على إذن للتواصل مع تطبيق سطح المكتب لـ Edge IT Vault لا يمكن توفير البيانات البيومترية في إضافة المتصفح. يرجى المحاولة مرة أخرى."
   },
   "nativeMessagingPermissionSidebarTitle": {
     "message": "خطأ في طلب الإذن"
@@ -3595,7 +3595,7 @@
     "message": "النطاقات المستبعدة"
   },
   "excludedDomainsDesc": {
-    "message": "لن يطلب Bitwarden حفظ تفاصيل الدخول لهذه النطاقات. يجب عليك تحديث الصفحة لتفعيل التغييرات."
+    "message": "لن يطلب Edge IT Vault حفظ تفاصيل الدخول لهذه النطاقات. يجب عليك تحديث الصفحة لتفعيل التغييرات."
   },
   "blockedDomainsDesc": {
     "message": "لن يتم توفير الملء التلقائي والمميزات الأخرى ذات الصلة لهذه المواقع. يجب عليك تحديث الصفحة لكي تصبح التغييرات نافذة المفعول."
@@ -3727,24 +3727,24 @@
     "message": "رسم توضيحي لقائمة تسجيلات الدخول المعرضة للخطر."
   },
   "welcomeDialogGraphicAlt": {
-    "message": "رسم توضيحي لتصميم صفحة خزنة Bitwarden."
+    "message": "رسم توضيحي لتصميم صفحة خزنة Edge IT Vault."
   },
   "generatePasswordSlideDesc": {
-    "message": "إنشاء كلمة مرور قوية وفريدة بسرعة باستخدام قائمة الملء التلقائي لـ Bitwarden على الموقع المعرض للخطر.",
+    "message": "إنشاء كلمة مرور قوية وفريدة بسرعة باستخدام قائمة الملء التلقائي لـ Edge IT Vault على الموقع المعرض للخطر.",
     "description": "Description of the generate password slide on the at-risk password page carousel"
   },
   "generatePasswordSlideImgAltPeriod": {
-    "message": "رسم توضيحي لقائمة الملء التلقائي لـ Bitwarden تعرض كلمة مرور تم توليدها."
+    "message": "رسم توضيحي لقائمة الملء التلقائي لـ Edge IT Vault تعرض كلمة مرور تم توليدها."
   },
   "updateInBitwarden": {
-    "message": "تحديث في Bitwarden"
+    "message": "تحديث في Edge IT Vault"
   },
   "updateInBitwardenSlideDesc": {
-    "message": "سيطلب منك Bitwarden بعد ذلك تحديث كلمة المرور في مدير كلمات المرور.",
-    "description": "Description of the update in Bitwarden slide on the at-risk password page carousel"
+    "message": "سيطلب منك Edge IT Vault بعد ذلك تحديث كلمة المرور في مدير كلمات المرور.",
+    "description": "Description of the update in Edge IT Vault slide on the at-risk password page carousel"
   },
   "updateInBitwardenSlideImgAltPeriod": {
-    "message": "رسم توضيحي لإشعار Bitwarden يطلب من المستخدم تحديث الحساب."
+    "message": "رسم توضيحي لإشعار Edge IT Vault يطلب من المستخدم تحديث الحساب."
   },
   "turnOnAutofill": {
     "message": "تفعيل الملء التلقائي"
@@ -3798,11 +3798,11 @@
   },
   "send": {
     "message": "Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDetails": {
     "message": "تفاصيل Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendTypeText": {
     "message": "نص"
@@ -3815,7 +3815,7 @@
   },
   "allSends": {
     "message": "كل الإرسالات",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "maxAccessCountReached": {
     "message": "تم بلوغ الحد الأقصى لعدد مرات الوصول",
@@ -3835,7 +3835,7 @@
   },
   "copySendLink": {
     "message": "نسخ رابط Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "removePassword": {
     "message": "إزالة كلمة المرور"
@@ -3848,11 +3848,11 @@
   },
   "deletedSend": {
     "message": "تم حذف Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendLink": {
     "message": "رابط Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "disabled": {
     "message": "معطل"
@@ -3862,26 +3862,26 @@
   },
   "deleteSend": {
     "message": "حذف Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deleteSendConfirmation": {
     "message": "هل أنت متأكد من رغبتك في حذف Send هذا؟",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deleteSendPermanentConfirmation": {
     "message": "هل أنت متأكد من رغبتك في حذف Send هذا نهائيا؟",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "editSend": {
     "message": "تعديل Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "deletionDate": {
     "message": "تاريخ الحذف"
   },
   "deletionDateDescV2": {
     "message": "سيتم حذف Send نهائيا في هذا التاريخ.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "expirationDate": {
     "message": "تاريخ انتهاء الصلاحية"
@@ -3903,38 +3903,38 @@
   },
   "createSend": {
     "message": "Send جديد",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createSendV2": {
     "message": "إنشاء Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "newPassword": {
     "message": "كلمة مرور جديدة"
   },
   "sendDisabled": {
     "message": "تم إزالة Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDisabledWarning": {
     "message": "بسبب سياسة المؤسسة، يمكنك فقط حذف Send موجود فعلا.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createdSend": {
     "message": "تم إنشاء Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "createdSendSuccessfully": {
     "message": "تم إنشاء Send بنجاح!",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInHoursSingle": {
     "message": "سيكون Send متاحا لأي شخص لديه الرابط لمدة ساعة 1 قادمة.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInHours": {
     "message": "سيكون Send متاحا لأي شخص لديه الرابط للساعات $HOURS$ القادمة.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "hours": {
         "content": "$1",
@@ -3944,11 +3944,11 @@
   },
   "sendExpiresInDaysSingle": {
     "message": "سيكون Send متاحا لأي شخص لديه الرابط لليوم التالي.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendExpiresInDays": {
     "message": "سيكون Send متاحا لأي شخص لديه الرابط خلال الأيام $DAYS$ القادمة.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "days": {
         "content": "$1",
@@ -3967,7 +3967,7 @@
   },
   "sendCreatedDescriptionV2": {
     "message": "انسخ رابط Send هذا وشاركه. سيظل الرابط متاحا لأي شخص لديه الرابط لمدة $TIME$ القادمة.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3977,7 +3977,7 @@
   },
   "sendCreatedDescriptionPassword": {
     "message": "انسخ رابط Send هذا وشاركه. سيكون الإرسال متاحا لأي شخص لديه الرابط وكلمة المرور التي حددتها لمدة $TIME$ القادمة.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3987,7 +3987,7 @@
   },
   "sendCreatedDescriptionEmail": {
     "message": "انسخ رابط Send هذا وشاركه. يمكن للأشخاص الذين حددتهم الاطلاع عليه لمدة $TIME$ القادمة.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated.",
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated.",
     "placeholders": {
       "time": {
         "content": "$1",
@@ -3997,11 +3997,11 @@
   },
   "sendLinkCopied": {
     "message": "تم نسخ رابط Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "editedSend": {
     "message": "Send محفوظ",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "popOut": {
     "message": "فتح في نافذة مستقلة"
@@ -4259,10 +4259,10 @@
     "message": "خطأ في الحصول على بيانات الملء التلقائي"
   },
   "couldNotDecryptVaultItem": {
-    "message": "تعذّر على Bitwarden فك تشفير عنصر الخزنة المدرج أدناه. اتصل بدعم عملاء Bitwarden وقدم معرّف العنصر أدناه لمعرفة ما إذا كان يمكن استرداده."
+    "message": "تعذّر على Edge IT Vault فك تشفير عنصر الخزنة المدرج أدناه. اتصل بدعم عملاء Edge IT Vault وقدم معرّف العنصر أدناه لمعرفة ما إذا كان يمكن استرداده."
   },
   "couldNotDecryptVaultItems": {
-    "message": "تعذّر على Bitwarden فك تشفير عناصر الخزنة المدرجة أدناه. اتصل بدعم عملاء Bitwarden وقدم معرّفات العناصر أدناه لمعرفة ما إذا كان يمكن استردادها."
+    "message": "تعذّر على Edge IT Vault فك تشفير عناصر الخزنة المدرجة أدناه. اتصل بدعم عملاء Edge IT Vault وقدم معرّفات العناصر أدناه لمعرفة ما إذا كان يمكن استردادها."
   },
   "itemId": {
     "message": "معرّف العنصر",
@@ -4372,11 +4372,11 @@
     }
   },
   "forwarderGeneratedBy": {
-    "message": "تم إنشاؤه بواسطة Bitwarden.",
+    "message": "تم إنشاؤه بواسطة Edge IT Vault.",
     "description": "Displayed with the address on the forwarding service's configuration screen."
   },
   "forwarderGeneratedByWithWebsite": {
-    "message": "الموقع: $WEBSITE$. تم توليده بواسطة Bitwarden.",
+    "message": "الموقع: $WEBSITE$. تم توليده بواسطة Edge IT Vault.",
     "description": "Displayed with the address on the forwarding service's configuration screen.",
     "placeholders": {
       "WEBSITE": {
@@ -4598,7 +4598,7 @@
     "message": "تم إرسال إشعار إلى جهازك."
   },
   "notificationSentDevicePart1": {
-    "message": "إلغاء قفل Bitwarden على جهازك أو على"
+    "message": "إلغاء قفل Edge IT Vault على جهازك أو على"
   },
   "notificationSentDeviceAnchor": {
     "message": "تطبيق الويب"
@@ -4956,11 +4956,11 @@
   },
   "sendsTitleNoItems": {
     "message": "أرسل المعلومات الحساسة بأمان",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendsBodyNoItems": {
     "message": "شارك الملفات والبيانات بأمان مع أي شخص على أي منصة. ستبقى معلوماتك مشفرة من طرف إلى طرف مع تقليل التعرض للخطر.",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "inputRequired": {
     "message": "يجب إدخال بيانات."
@@ -5098,15 +5098,15 @@
     "message": "تخطي إلى المحتوى"
   },
   "bitwardenOverlayButton": {
-    "message": "زر قائمة الملء التلقائي لـ Bitwarden",
+    "message": "زر قائمة الملء التلقائي لـ Edge IT Vault",
     "description": "Page title for the iframe containing the overlay button"
   },
   "toggleBitwardenVaultOverlay": {
-    "message": "مفتاح تبديل قائمة الملء التلقائي لـ Bitwarden",
+    "message": "مفتاح تبديل قائمة الملء التلقائي لـ Edge IT Vault",
     "description": "Screen reader and tool tip label for the overlay button"
   },
   "bitwardenVault": {
-    "message": "قائمة الملء التلقائي Bitwarden",
+    "message": "قائمة الملء التلقائي Edge IT Vault",
     "description": "Page title in overlay"
   },
   "unlockYourAccountToViewMatchingLogins": {
@@ -5178,7 +5178,7 @@
     "description": "Screen reader text (aria-label) for new identity button within inline menu"
   },
   "bitwardenOverlayMenuAvailable": {
-    "message": "قائمة الملء التلقائي لـ Bitwarden متاحة. اضغط على مفتاح السهم لأسفل للاختيار.",
+    "message": "قائمة الملء التلقائي لـ Edge IT Vault متاحة. اضغط على مفتاح السهم لأسفل للاختيار.",
     "description": "Screen reader text for announcing when the overlay opens on the page"
   },
   "turnOn": {
@@ -5550,7 +5550,7 @@
     "message": "Secure by design"
   },
   "importDataSecureByDesignBody": {
-    "message": "End-to-end encrypted handoff. Bitwarden never sees your $VENDOR$ login details.",
+    "message": "End-to-end encrypted handoff. Edge IT Vault never sees your $VENDOR$ login details.",
     "placeholders": {
       "vendor": {
         "content": "$1",
@@ -5725,7 +5725,7 @@
     "description": "Followed by a literal filename (my_passwords.json) rendered as code."
   },
   "importGnomeInstructionsFileHere": {
-    "message": "هنا إلى Bitwarden.",
+    "message": "هنا إلى Edge IT Vault.",
     "description": "Follows the my_passwords.json filename."
   },
   "importPasswordagentInstructions": {
@@ -6392,7 +6392,7 @@
     "message": "الحساب النشط"
   },
   "bitwardenAccount": {
-    "message": "حساب Bitwarden"
+    "message": "حساب Edge IT Vault"
   },
   "availableAccounts": {
     "message": "الحسابات المتاحة"
@@ -6438,8 +6438,8 @@
     "description": "Label indicating the most common import formats"
   },
   "uriMatchDefaultStrategyHint": {
-    "message": "كشف تطابق URI هي الطريقة التي يحدد بها Bitwarden اقتراحات التعبئة التلقائية.",
-    "description": "Explains to the user that URI match detection determines how Bitwarden suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
+    "message": "كشف تطابق URI هي الطريقة التي يحدد بها Edge IT Vault اقتراحات التعبئة التلقائية.",
+    "description": "Explains to the user that URI match detection determines how Edge IT Vault suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
   },
   "regExAdvancedOptionWarning": {
     "message": "\"التعبير النمطي\" خيار متقدم يزيد من خطر كشف بيانات الحساب.",
@@ -6482,24 +6482,24 @@
     "description": "Body content for dialog which asks if the user wants to proceed to the browser's keyboard shortcut settings page"
   },
   "overrideDefaultBrowserAutofillTitle": {
-    "message": "هل تريد تعيين Bitwarden كمدير كلمات المرور الافتراضي لديك؟",
+    "message": "هل تريد تعيين Edge IT Vault كمدير كلمات المرور الافتراضي لديك؟",
     "description": "Dialog title facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutofillDescription": {
-    "message": "قد يؤدي تجاهل هذا الخيار إلى حدوث تعارضات بين اقتراحات الملء التلقائي لـ Bitwarden واقتراحات متصفحك.",
+    "message": "قد يؤدي تجاهل هذا الخيار إلى حدوث تعارضات بين اقتراحات الملء التلقائي لـ Edge IT Vault واقتراحات متصفحك.",
     "description": "Dialog message facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutoFillSettings": {
-    "message": "تعيين Bitwarden كمدير كلمات المرور الافتراضي لديك",
+    "message": "تعيين Edge IT Vault كمدير كلمات المرور الافتراضي لديك",
     "description": "Label for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerCalloutTitle": {
     "message": "حسن تجربة الملء التلقائي لديك",
-    "description": "Title for the callout that prompts users to set Bitwarden as their default password manager"
+    "description": "Title for the callout that prompts users to set Edge IT Vault as their default password manager"
   },
   "defaultPasswordManagerCalloutDesc": {
-    "message": "سيطلب منك منح متصفح $BROWSER$ الإذن لجعل Bitwarden مدير كلمات المرور الافتراضي لديك.",
-    "description": "Description for the callout that prompts users to set Bitwarden as their default password manager",
+    "message": "سيطلب منك منح متصفح $BROWSER$ الإذن لجعل Edge IT Vault مدير كلمات المرور الافتراضي لديك.",
+    "description": "Description for the callout that prompts users to set Edge IT Vault as their default password manager",
     "placeholders": {
       "browser": {
         "content": "$1",
@@ -6508,11 +6508,11 @@
     }
   },
   "privacyPermissionAdditionNotGrantedTitle": {
-    "message": "تعذر تعيين Bitwarden كمدير كلمات المرور الافتراضي",
+    "message": "تعذر تعيين Edge IT Vault كمدير كلمات المرور الافتراضي",
     "description": "Title for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "privacyPermissionAdditionNotGrantedDescription": {
-    "message": "يجب منح صلاحيات الخصوصية في المتصفح لـ Bitwarden لتعيينه كمدير كلمات المرور الافتراضي.",
+    "message": "يجب منح صلاحيات الخصوصية في المتصفح لـ Edge IT Vault لتعيينه كمدير كلمات المرور الافتراضي.",
     "description": "Description for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "makeDefault": {
@@ -6520,11 +6520,11 @@
     "description": "Button text for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerPromptTitle": {
-    "message": "تعيين Bitwarden كمدير كلمات المرور الافتراضي لديك"
+    "message": "تعيين Edge IT Vault كمدير كلمات المرور الافتراضي لديك"
   },
   "defaultPasswordManagerPromptTitleV2": {
-    "message": "تعيين Bitwarden كمدير كلمات المرور الافتراضي لديك",
-    "description": "Label for the setting to make Bitwarden the default password manager"
+    "message": "تعيين Edge IT Vault كمدير كلمات المرور الافتراضي لديك",
+    "description": "Label for the setting to make Edge IT Vault the default password manager"
   },
   "defaultPasswordManagerSettingHintV2": {
     "message": "أوقف تفعيل إعدادات الملء التلقائي للمتصفح لتجنب التعارض.",
@@ -6535,13 +6535,13 @@
     "description": "Link text to browser autofill settings in the default password manager setting hint."
   },
   "defaultPasswordManagerPromptStep2AfterAllow": {
-    "message": "من نافذة المتصفح المنبثقة لمنح Bitwarden الإذن بتغيير إعداداتك."
+    "message": "من نافذة المتصفح المنبثقة لمنح Edge IT Vault الإذن بتغيير إعداداتك."
   },
   "defaultPasswordManagerPromptStep3": {
     "message": "سنقوم بإيقاف مدير كلمات المرور المدمج في متصفحك لتستمتع بتجربة تسجيل دخول آمنة."
   },
   "defaultPasswordManagerSuccessToast": {
-    "message": "تم تعيين Bitwarden مديرا افتراضيا لكلمات مرور المتصفح"
+    "message": "تم تعيين Edge IT Vault مديرا افتراضيا لكلمات مرور المتصفح"
   },
   "allow": {
     "message": "السماح",
@@ -6952,16 +6952,16 @@
     "message": "تنزيل المرفق"
   },
   "downloadBitwarden": {
-    "message": "تنزيل Bitwarden"
+    "message": "تنزيل Edge IT Vault"
   },
   "downloadBitwardenOnAllDevices": {
-    "message": "تنزيل Bitwarden على جميع الأجهزة"
+    "message": "تنزيل Edge IT Vault على جميع الأجهزة"
   },
   "getTheMobileApp": {
     "message": "احصل على تطبيق الجوال"
   },
   "getTheMobileAppDesc": {
-    "message": "الوصول إلى كلمات المرور الخاصة بك أينما كنت مع تطبيق Bitwarden للجوال."
+    "message": "الوصول إلى كلمات المرور الخاصة بك أينما كنت مع تطبيق Edge IT Vault للجوال."
   },
   "getTheDesktopApp": {
     "message": "احصل على تطبيق سطح المكتب"
@@ -6970,7 +6970,7 @@
     "message": "الوصول إلى خزنتك دون متصفح، ثم فعل المصادقة البيومترية لتسريع فتح القفل في كل من تطبيق سطح المكتب وإضافة المتصفح."
   },
   "downloadFromBitwardenNow": {
-    "message": "تنزيل من bitwarden.com الآن"
+    "message": "تنزيل من edgeitky.com الآن"
   },
   "getItOnGooglePlay": {
     "message": "احصل عليه من Google Play"
@@ -7401,15 +7401,15 @@
   },
   "fileSends": {
     "message": "ملف Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "textSends": {
     "message": "نص Sends",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "itemSends": {
     "message": "إرسالات العناصر",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "accountActions": {
     "message": "إجراءات الحساب"
@@ -7514,10 +7514,10 @@
     "message": "فتح القفل بالمصادقة البيومترية غير متاح بسبب خطأ في إعداد ملفات النظام."
   },
   "biometricsStatusHelptextDesktopDisconnected": {
-    "message": "فتح القفل بالمصادقة البيومترية غير متاح لأن تطبيق Bitwarden لسطح المكتب مغلق."
+    "message": "فتح القفل بالمصادقة البيومترية غير متاح لأن تطبيق Edge IT Vault لسطح المكتب مغلق."
   },
   "biometricsStatusHelptextNotEnabledInDesktop": {
-    "message": "فتح القفل بالمصادقة البيومترية غير متاح لأنه لم يتم تفعيله لـ $EMAIL$ في تطبيق Bitwarden لسطح المكتب.",
+    "message": "فتح القفل بالمصادقة البيومترية غير متاح لأنه لم يتم تفعيله لـ $EMAIL$ في تطبيق Edge IT Vault لسطح المكتب.",
     "placeholders": {
       "email": {
         "content": "$1",
@@ -7549,8 +7549,8 @@
     "description": "Notification message for when a password has been regenerated"
   },
   "saveToBitwarden": {
-    "message": "الحفظ في Bitwarden",
-    "description": "Confirmation message for saving a login to Bitwarden"
+    "message": "الحفظ في Edge IT Vault",
+    "description": "Confirmation message for saving a login to Edge IT Vault"
   },
   "spaceCharacterDescriptor": {
     "message": "مسافة",
@@ -7793,13 +7793,13 @@
     "message": "Use folders to organize vault items. They're just for you. No one else will see or use them."
   },
   "introCarouselLabel": {
-    "message": "مرحبا بكم في Bitwarden"
+    "message": "مرحبا بكم في Edge IT Vault"
   },
   "securityPrioritized": {
     "message": "الأمان، أولوية قصوى"
   },
   "securityPrioritizedBody": {
-    "message": "احفظ بيانات الحساب، البطاقات، والهويات في خزنتك الآمنة. يعتمد Bitwarden على تشفير شامل بمعرفة صفرية لحماية بياناتك المهمة."
+    "message": "احفظ بيانات الحساب، البطاقات، والهويات في خزنتك الآمنة. يعتمد Edge IT Vault على تشفير شامل بمعرفة صفرية لحماية بياناتك المهمة."
   },
   "quickLogin": {
     "message": "تسجيل دخول سريع وسهل"
@@ -7817,7 +7817,7 @@
     "message": "بياناتك، وقتما وأينما احتجتها"
   },
   "secureDevicesBody": {
-    "message": "احفظ عددا غير محدود من كلمات المرور على أجهزة غير محدودة مع تطبيقات Bitwarden للجوال والمتصفح وسطح المكتب."
+    "message": "احفظ عددا غير محدود من كلمات المرور على أجهزة غير محدودة مع تطبيقات Edge IT Vault للجوال والمتصفح وسطح المكتب."
   },
   "nudgeBadgeAria": {
     "message": "إشعار واحد"
@@ -7826,7 +7826,7 @@
     "message": "استيراد كلمات المرور الحالية"
   },
   "emptyVaultNudgeBody": {
-    "message": "استخدم أداة الاستيراد لنقل بيانات الحساب بسرعة إلى Bitwarden دون إضافتها يدوياً."
+    "message": "استخدم أداة الاستيراد لنقل بيانات الحساب بسرعة إلى Edge IT Vault دون إضافتها يدوياً."
   },
   "emptyVaultNudgeButton": {
     "message": "استيراد الآن"
@@ -7945,7 +7945,7 @@
     "message": "حول هذا الإعداد"
   },
   "permitCipherDetailsDescription": {
-    "message": "سيستخدم Bitwarden عناوين URI المحفوظة لتسجيل الدخول لتحديد الأيقونة المناسبة أو رابط تغيير كلمة المرور لتحسين تجربتك. لا يتم جمع أي معلومات أو حفظها عند استخدام هذه الخدمة."
+    "message": "سيستخدم Edge IT Vault عناوين URI المحفوظة لتسجيل الدخول لتحديد الأيقونة المناسبة أو رابط تغيير كلمة المرور لتحسين تجربتك. لا يتم جمع أي معلومات أو حفظها عند استخدام هذه الخدمة."
   },
   "showQuickCopyActionsDetailsDescription": {
     "message": "أضف 3 أزرار نسخ سريع بجانب العناصر لنسخ اسم المستخدم أو كلمة المرور أو رمز التحقق إلى الحافظة."
@@ -7954,7 +7954,7 @@
     "message": "ليس لديك صلاحيات لعرض هذه الصفحة. جرب تسجيل الدخول بحساب آخر."
   },
   "wasmNotSupported": {
-    "message": "تطبيق WebAssembly غير مدعوم في متصفحك أو غير مفعل، وهو مطلوب لاستخدام تطبيق Bitwarden.",
+    "message": "تطبيق WebAssembly غير مدعوم في متصفحك أو غير مفعل، وهو مطلوب لاستخدام تطبيق Edge IT Vault.",
     "description": "'WebAssembly' is a technical term and should not be translated."
   },
   "showMore": {
@@ -8042,7 +8042,7 @@
     "message": "خطأ: تعذر فك التشفير"
   },
   "removeMasterPasswordForOrgUserKeyConnector": {
-    "message": "لم تعد منظمتك تستخدم كلمات المرور الرئيسية لتسجيل الدخول إلى Bitwarden. للمتابعة، تحقق من المنظمة والنطاق."
+    "message": "لم تعد منظمتك تستخدم كلمات المرور الرئيسية لتسجيل الدخول إلى Edge IT Vault. للمتابعة، تحقق من المنظمة والنطاق."
   },
   "continueWithLogIn": {
     "message": "تابع تسجيل الدخول"
@@ -8128,7 +8128,7 @@
     "message": "حدد طريقة فتح القفل لتغيير إجراء انتهاء مهلة الجلسة"
   },
   "sessionTimeoutSuppressedByConnectedDevice": {
-    "message": "تتم إدارته بواسطة تطبيق Bitwarden لسطح المكتب. افتح تطبيق سطح المكتب للتعديل."
+    "message": "تتم إدارته بواسطة تطبيق Edge IT Vault لسطح المكتب. افتح تطبيق سطح المكتب للتعديل."
   },
   "percentageCompleted": {
     "message": "$PERCENT$ مكتمل",
@@ -8224,20 +8224,20 @@
     "message": "أدخل عدة عناوين بريد إلكتروني مع الفصل بينها بفاصلة."
   },
   "emailPlaceholder": {
-    "message": "user@bitwarden.com، user@acme.com"
+    "message": "user@edgeitky.com، user@acme.com"
   },
   "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com، user@acme.com"
+    "message": "user@edgeitky.com، user@acme.com"
   },
   "downloadBitwardenApps": {
-    "message": "تنزيل تطبيق Bitwarden"
+    "message": "تنزيل تطبيق Edge IT Vault"
   },
   "emailProtected": {
     "message": "بريد إلكتروني محمي"
   },
   "sendPasswordHelperText": {
     "message": "سيحتاج الأفراد إلى إدخال كلمة المرور لعرض هذا Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "userVerificationFailed": {
     "message": "فشل التحقق من هوية المستخدم."
@@ -8249,7 +8249,7 @@
     "message": "Synchronize unlock with desktop"
   },
   "syncUnlockWithDesktopDescription1": {
-    "message": "The Bitwarden browser extension and desktop app lock and unlock together. Biometrics will be used if available."
+    "message": "The Edge IT Vault browser extension and desktop app lock and unlock together. Biometrics will be used if available."
   },
   "sharedUnlockUnavailableUntrustedDevice": {
     "message": "الفتح المشترك غير متاح لأنك اخترت عدم تذكر هذا الجهاز. لتمكين هذا الإعداد، حاول تسجيل الدخول مرة أخرى."
@@ -8258,13 +8258,13 @@
     "message": "مطلوب إذن جديد"
   },
   "sharedUnlockDesktopPermissionDesc": {
-    "message": "لاستخدام فتح القفل المشترك، يحتاج Bitwarden إلى إذن للتواصل مع تطبيق سطح المكتب. عند المتابعة، سيطلب منك متصفحك الموافقة عليه."
+    "message": "لاستخدام فتح القفل المشترك، يحتاج Edge IT Vault إلى إذن للتواصل مع تطبيق سطح المكتب. عند المتابعة، سيطلب منك متصفحك الموافقة عليه."
   },
   "sharedUnlockDesktopPermissionWarning": {
-    "message": "سيتم قفل Bitwarden وإعادة تحميله. بعد الموافقة، ستعاد تهيئة إضافة المتصفح وسيتم قفل خزنتك."
+    "message": "سيتم قفل Edge IT Vault وإعادة تحميله. بعد الموافقة، ستعاد تهيئة إضافة المتصفح وسيتم قفل خزنتك."
   },
   "biometricPermissionDesc": {
-    "message": "لاستخدام فتح القفل بالمصادقة البيومترية، يحتاج Bitwarden إلى إذن للتواصل مع تطبيق سطح المكتب. عند المتابعة، سيطلب منك متصفحك الموافقة عليه."
+    "message": "لاستخدام فتح القفل بالمصادقة البيومترية، يحتاج Edge IT Vault إلى إذن للتواصل مع تطبيق سطح المكتب. عند المتابعة، سيطلب منك متصفحك الموافقة عليه."
   },
   "enterMonth": {
     "message": "أدخل الشهر."
@@ -8387,7 +8387,7 @@
   },
   "sendCreated": {
     "message": "تم إنشاء Send",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "numericInputError": {
     "message": "الإدخال يجب أن يكون رقميا"
@@ -8422,26 +8422,26 @@
   },
   "sendNotCompliantWithYourOrgsPolicy": {
     "message": "غير متوافق مع سياسة Send الخاصة بمنظمتك",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendDisabledNonCompliantBannerMessage": {
     "message": "لتعديل هذا الـ Send، أنشئ نسخة منه. إذا كان من الممكن أن ينتهي هذا الـ Send في تاريخ الحذف المحدد، فلا حاجة لأي إجراء",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "makeACopy": {
     "message": "إنشاء نسخة"
   },
   "orgDoesNotAllowTextSends": {
     "message": "نص Send غير مسموح به لمنظمتك",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "orgDoesNotAllowFileSends": {
     "message": "ملف Send غير مسموح به لمنظمتك",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "sendWillAutomaticallyExpire": {
     "message": "سينتهي Send هذا تلقائيا في تاريخ الحذف المحدد",
-    "description": "'Send' is a noun and the name of a feature called 'Bitwarden Send'. It should not be translated."
+    "description": "'Send' is a noun and the name of a feature called 'Send'. It should not be translated."
   },
   "errorImportingMyItemsMultiCollection": {
     "message": "لا يمكنك استيراد عناصر إلى \"عناصري\" إذا كانت ضمن مجموعات متعددة"
@@ -8767,15 +8767,15 @@
     "message": "Unable to determine item ID"
   },
   "newExperienceDialogTitle": {
-    "message": "Bitwarden has a new look",
+    "message": "Edge IT Vault has a new look",
     "description": "Title of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogDesc": {
-    "message": "Better experience, same trusted security. The Bitwarden vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
+    "message": "Better experience, same trusted security. The Edge IT Vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
     "description": "Body copy of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogImgAlt": {
-    "message": "A preview of the redesigned Bitwarden vault.",
+    "message": "A preview of the redesigned Edge IT Vault.",
     "description": "Alt text for the screenshot shown in the dialog that introduces the redesigned vault."
   },
   "exploreTheNewVault": {
