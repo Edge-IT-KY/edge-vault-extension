@@ -9,7 +9,7 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
-## 0.2.0 (2026-12-02)
+## 0.3.0 (2026-12-02)
 
 - New: client user guides in `docs/guides/` in the Edge IT letterhead style (navy header, white emblem, #436BE2 accent, Archivo + Instrument Sans, address and phone footer), as HTML pages plus printable US Letter PDFs in `docs/guides/pdf/`:
   1. Install Edge IT Vault in Chrome or Edge
@@ -17,8 +17,15 @@ Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/s
   3. Move your saved passwords into Edge IT Vault (CSV export from Chrome/Edge, import, secure delete of the CSV)
   4. Set up your emergency access backup (opt-in takeover access for vault-recovery@edgeitky.com)
 - New: `node scripts/edge/build-guides.mjs` regenerates the PDFs after a guide is edited.
-- `package-lock.json` now carries the extension workspace version too (it was left at 0.1.0).
 - No extension code changes.
+
+## 0.2.0 (2026-12-02)
+
+- New: `deploy/` PowerShell scripts for Windows (see `deploy/README.md`). Logs go to `C:\temp`.
+  - `Deploy-EdgeVault.ps1` sets the extension's managed server URL (`environment.base`) for Chrome and Edge, and optionally force-installs it and turns off the browser's own password saving. It saves a snapshot first and supports `-WhatIf`. Extension IDs and update URLs are parameters, because the extension is not in a store yet.
+  - `Rollback-EdgeVault.ps1` restores everything from that snapshot, or removes the Edge IT Vault entries for an extension ID.
+  - `Import-BrowserPasswords.ps1` guides a user through exporting browser passwords to CSV and importing them into the vault, then overwrites and deletes the CSV. It never reads the browser password store.
+- The extension code is unchanged; it already honors the `environment.base` managed policy.
 
 ## 0.1.1 (2026-12-02)
 
