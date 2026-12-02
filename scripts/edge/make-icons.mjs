@@ -13,23 +13,25 @@ import { fileURLToPath } from "node:url";
 import { join } from "node:path";
 
 const root = fileURLToPath(new URL("../../", import.meta.url));
-const emblem = readFileSync(join(root, "libs/assets/src/svg/svgs/shield.ts"), "utf8").match(/<g class="tw-fill-fg-nav">([\s\S]*?)<\/g>/)[1];
+const full = readFileSync(join(root, "libs/assets/src/svg/svgs/shield.ts"), "utf8").match(/<g class="tw-fill-fg-nav">([\s\S]*?)<\/g>/)[1];
+// Toolbar icons are tiny, so draw only the bold "E" letterform (drop the thin swoosh, which turns into noise at 16px).
+const emblem = full.split(/(?=<(?:path|polygon))/).filter((_, i) => i !== 1).join("");
 
 const NAVY = "#06004F";
+const BLUE = "#436BE2";
 const GRAY = "#8B8FA3";
 
 function svg(kind, size) {
-  const tile = kind === "gray" ? GRAY : NAVY;
-  // Emblem is 382x178 (viewBox 112 -6 382 178); center it in a 460x460 tile.
-  const art = `<rect width="460" height="460" rx="84" fill="${tile}"/><g transform="translate(39 120)" fill="#fff">${emblem}</g>`;
+  const tile = kind === "gray" ? GRAY : BLUE;
+  // Letter spans x 199-384, y 0-160 in emblem coordinates; scale it up to fill the tile.
+  const S = 1.55, tx = 230 - S * 291.5, ty = 230 - S * 80;
+  const shifted = `<rect width="460" height="460" rx="84" fill="${tile}"/><g transform="translate(${tx} ${ty}) scale(${S})" fill="#fff">${emblem}</g>`;
   let extra = "";
   if (kind === "locked") {
     extra = `<circle cx="352" cy="352" r="104" fill="#fff"/><g fill="${NAVY}"><rect x="304" y="338" width="96" height="70" rx="12"/><path d="M322 342v-22a30 30 0 0 1 60 0v22h-16v-22a14 14 0 0 0-28 0v22z"/></g>`;
   } else if (kind === "berry") {
     extra = `<circle cx="352" cy="352" r="96" fill="#E0166D" stroke="#fff" stroke-width="20"/>`;
   }
-  // emblem path coordinates start at x=112,y=-6, so shift them to the origin
-  const shifted = art.replace(`<g transform="translate(39 120)" fill="#fff">`, `<g transform="translate(${39 - 112} ${120 + 6})" fill="#fff">`);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 460 460">${shifted}${extra}</svg>`;
 }
 

@@ -9,6 +9,10 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.1.1 (2026-12-02)
+
+- Toolbar and store icons redrawn: bright blue (#436BE2) tile with a large white "E" letterform, instead of the small emblem on a dark navy tile that was unreadable at 16 px. Regenerate with `node scripts/edge/make-icons.mjs`.
+
 ## 0.1.0 (2026-12-02)
 
 First fork of the browser extension from upstream release `browser-v2026.11.0` (GPL-3.0 code only).

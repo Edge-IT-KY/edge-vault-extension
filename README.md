@@ -3,7 +3,7 @@
 Chrome and Microsoft Edge extension (Manifest V3) for **Edge IT Vault**. It connects by default to
 [https://vault.edgeitky.com](https://vault.edgeitky.com), Edge IT's Vaultwarden server (unmodified server image).
 
-Version **0.1.0**. Licensed under **GPL-3.0** ([LICENSE_GPL.txt](LICENSE_GPL.txt)). Not yet published to any browser store.
+Version **0.1.1**. Licensed under **GPL-3.0** ([LICENSE_GPL.txt](LICENSE_GPL.txt)). Not yet published to any browser store.
 
 ## Attribution
 
