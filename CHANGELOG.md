@@ -9,6 +9,14 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.2.0 (2026-12-02)
+
+- New: `deploy/` PowerShell scripts for Windows (see `deploy/README.md`). Logs go to `C:\temp`.
+  - `Deploy-EdgeVault.ps1` sets the extension's managed server URL (`environment.base`) for Chrome and Edge, and optionally force-installs it and turns off the browser's own password saving. It saves a snapshot first and supports `-WhatIf`. Extension IDs and update URLs are parameters, because the extension is not in a store yet.
+  - `Rollback-EdgeVault.ps1` restores everything from that snapshot, or removes the Edge IT Vault entries for an extension ID.
+  - `Import-BrowserPasswords.ps1` guides a user through exporting browser passwords to CSV and importing them into the vault, then overwrites and deletes the CSV. It never reads the browser password store.
+- The extension code is unchanged; it already honors the `environment.base` managed policy.
+
 ## 0.1.1 (2026-12-02)
 
 - Toolbar and store icons redrawn: bright blue (#436BE2) tile with a large white "E" letterform, instead of the small emblem on a dark navy tile that was unreadable at 16 px. Regenerate with `node scripts/edge/make-icons.mjs`.
