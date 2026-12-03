@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edge IT Vault admin runbook</title>
+<link rel="stylesheet" href="../guides/edge-letterhead.css">
+</head>
+<body>
+<div class="sheet">
+<header class="letterhead">
+  <img src="../guides/edge-it-emblem-white.svg" alt="">
+  <span class="brand">Edge IT</span>
+  <div class="doc-type">Edge IT Vault<br>Admin runbook (internal)</div>
+</header>
+<main>
+<h1>Edge IT Vault admin runbook</h1>
+<p class="lede">How Edge IT sets up a client company on https://vault.edgeitky.com: the company organization, the business passwords collection, inviting users, and the vault-recovery@edgeitky.com emergency contact. Start with the test plan in section 6 before the first real client.</p>
+
+<table>
+  <tr><th>Item</th><th>Value</th></tr>
+  <tr><td>Web vault</td><td>https://vault.edgeitky.com (Vaultwarden 1.37.5, official image)</td></tr>
+  <tr><td>Admin panel</td><td>https://vault.edgeitky.com/admin. The admin token is never written in this document, a ticket or chat. Reset it with <code>C:\Claude Code\EdgeIT-ResetVaultAdminToken.ps1</code> if it is lost.</td></tr>
+  <tr><td>Sign-in</td><td>Microsoft single sign-on (edgeitky.com tenant only) or email + master password. New accounts only by invitation (signups off, invitations on).</td></tr>
+  <tr><td>Email</td><td>Sent from noreply@edgeitky.com, so invitation and emergency access emails do go out.</td></tr>
+  <tr><td>Recovery account</td><td>vault-recovery@edgeitky.com. Two-step login on. Only Jeff signs in to it.</td></tr>
+</table>
+
+<div class="warn"><strong>Ground rules.</strong> Only Jeff signs in to the live vault and the admin panel. Never put the admin token, a master password or a recovery code in a document, ticket, email or repository. Store the vault-recovery master password and its two-step recovery code offline (sealed, in the office safe or equivalent), not inside the vault itself.</div>
+
+<h2>1. One-time setup: the recovery account</h2>
+<p>Do this once, before any client turns on emergency access. A client can only add vault-recovery@edgeitky.com as a contact if the address is allowed to receive invitations, and Edge IT needs a working account to accept.</p>
+<ol class="steps">
+  <li>Make sure vault-recovery@edgeitky.com exists as a mailbox (shared mailbox is fine) and that Jeff can read it.</li>
+  <li>In the admin panel, go to <span class="ui">Users</span>, type vault-recovery@edgeitky.com under <span class="ui">Invite User</span>, and click <span class="ui">Invite</span>.</li>
+  <li>Open the invitation email in the vault-recovery mailbox and create the account with a long, unique master password. (This address has no Entra sign-in, so it uses email + master password.)</li>
+  <li>Sign in at https://vault.edgeitky.com as vault-recovery, go to <span class="ui">Settings</span> &gt; <span class="ui">Security</span> &gt; <span class="ui">Two-step login</span>, and turn on an authenticator app. Save the recovery code offline.</li>
+  <li>Still in Settings, note the account's <span class="ui">fingerprint phrase</span> (<span class="ui">Settings</span> &gt; <span class="ui">My account</span>). Clients can ask to hear it when they confirm (Guide 4).</li>
+</ol>
+
+<h2>2. Create the client's organization</h2>
+<p>Each client company gets its own organization, owned by Edge IT, so Edge IT keeps the business passwords if a client user leaves or forgets their master password.</p>
+<ol class="steps">
+  <li>Sign in to the web vault with Jeff's Edge IT account.</li>
+  <li>Click <span class="ui">New organization</span> (in the left menu, or under <span class="ui">Organizations</span>).</li>
+  <li>For <span class="ui">Organization name</span>, use the client's company name. For <span class="ui">Billing email</span>, use support@edgeitky.com. Billing has no effect on this server.</li>
+  <li>When asked for the first collection name, type <b>Business passwords</b>. If the screen doesn't ask, create it in step 3 below.</li>
+  <li>Click <span class="ui">Submit</span>. Jeff is now the organization's <span class="ui">Owner</span>.</li>
+</ol>
+<div class="note"><strong>Why Edge IT stays Owner.</strong> A recovery takeover removes the locked-out user from every organization where they are not an Owner (checked in the Vaultwarden 1.37.5 source). Keeping client users as User or Manager means a takeover never touches the organization itself; you add the user back afterwards.</div>
+
+<h2>3. The Business passwords collection</h2>
+<ol class="steps">
+  <li>Open the organization (product switcher &gt; <span class="ui">Admin Console</span>, then pick the organization).</li>
+  <li>Go to <span class="ui">Collections</span>. If Business passwords doesn't exist, click <span class="ui">New</span> &gt; <span class="ui">Collection</span>, name it <b>Business passwords</b>, and save.</li>
+  <li>Edit the collection's <span class="ui">Access</span>: Jeff (Owner) has access to everything already. Add client users as you invite them (section 4) with <span class="ui">Can edit</span>, or <span class="ui">Can view</span> for staff who only use the passwords.</li>
+  <li>Personal passwords stay in each user's own vault. Only shared company logins go in Business passwords.</li>
+</ol>
+
+<h2>4. Invite users</h2>
+<p>Invite people from the organization, not the admin panel. One organization invite creates the vault account and adds the person to the company in one step.</p>
+<ol class="steps">
+  <li>In the organization, go to <span class="ui">Members</span> and click <span class="ui">Invite member</span>.</li>
+  <li>Enter the person's work email. Role: <span class="ui">User</span> for most staff; <span class="ui">Manager</span> only for a client contact who should manage the collection. Don't make client users Owner or Admin.</li>
+  <li>Under <span class="ui">Collections</span>, give access to <b>Business passwords</b> (Can edit or Can view), then click <span class="ui">Save</span>.</li>
+  <li>The person gets an email from noreply@edgeitky.com, clicks the link, and creates their account (Guide 2). Edge IT staff can use Microsoft sign-in; client staff whose email isn't in the edgeitky.com tenant use email + master password.</li>
+  <li>When their status shows <span class="ui">Needs confirmation</span>, open the <span class="ui">&middot;&middot;&middot;</span> menu next to them and click <span class="ui">Confirm</span>. Until you confirm, they can't see Business passwords.</li>
+</ol>
+<div class="note"><strong>Admin panel invite.</strong> Admin panel &gt; <span class="ui">Users</span> &gt; <span class="ui">Invite User</span> also works, but it only creates the account. You would still have to invite the person to the organization. Use it only for accounts that belong to no company, like vault-recovery.</div>
+<div class="note"><strong>Two-step login.</strong> Email + master password sign-in skips Entra MFA. Ask users to turn on two-step login (Settings &gt; Security &gt; Two-step login). Before turning on the organization policy <span class="ui">Require two-step login</span>, check that everyone already has it: the policy removes members who don't.</div>
+
+<h2>5. Accept and confirm emergency access</h2>
+<p>Emergency access is opt-in: the client user starts it (Guide 4, Takeover, 2 days wait time). Edge IT's part has two steps, and the client user does the confirm.</p>
+<ol class="steps">
+  <li>An email titled as an emergency access invitation arrives in the vault-recovery mailbox. Check that the sender is a real user of a client company you set up.</li>
+  <li>Sign in to the web vault as vault-recovery (two-step login), then click the link in the email to accept. Accepting works only while signed in as vault-recovery.</li>
+  <li>The user gets an email that Edge IT accepted. They go to <span class="ui">Settings</span> &gt; <span class="ui">Emergency access</span> and click <span class="ui">Confirm</span> (Guide 4, step 8). If they call to check the fingerprint phrase, read them the one from section 1.</li>
+  <li>As vault-recovery, check <span class="ui">Settings</span> &gt; <span class="ui">Emergency access</span> &gt; <span class="ui">Designated as emergency contact</span>: the user should show as <span class="ui">Confirmed</span> with <span class="ui">Takeover</span>.</li>
+  <li>Log it for the client (Hudu): user, date confirmed, access type, wait time.</li>
+</ol>
+
+<h3>Running a recovery</h3>
+<ol class="steps">
+  <li>Verify who is calling (call back on a number you already have) and get the company owner's OK if the user has left. Record both in the NetLock ticket.</li>
+  <li>As vault-recovery, go to <span class="ui">Settings</span> &gt; <span class="ui">Emergency access</span>, open the <span class="ui">&middot;&middot;&middot;</span> menu next to the user, and click <span class="ui">Request access</span>. The user gets an email and can reject it.</li>
+  <li>After the wait time, the server approves the request on its own (its timer checks about once an hour), and the menu offers <span class="ui">Takeover</span>. The user can also approve sooner from their own Emergency access page.</li>
+  <li>Click <span class="ui">Takeover</span> and set a temporary master password. This also turns off the user's two-step login and removes them from their company organization.</li>
+  <li>Help the user sign in and change the master password at once. Re-invite them to the organization (section 4) and confirm them. Ask them to turn two-step login back on.</li>
+</ol>
+
+<h2>6. Test plan (throwaway account)</h2>
+<p>Run this once before the first client, and again after any Vaultwarden upgrade. Use a plus address on Jeff's mailbox so the emails land somewhere you can read, for example <b>jeff+vaulttest1@edgeitky.com</b> (Exchange Online plus addressing; if the email doesn't arrive, use a spare mailbox instead).</p>
+<table>
+  <tr><th>#</th><th>Step</th><th>Pass if</th></tr>
+  <tr><td>1</td><td>Create a test organization "Edge IT Test" with collection Business passwords (sections 2 and 3).</td><td>Org and collection exist; Jeff is Owner.</td></tr>
+  <tr><td>2</td><td>Invite the throwaway address as User with Can edit on Business passwords.</td><td>Invitation email arrives from noreply@edgeitky.com.</td></tr>
+  <tr><td>3</td><td>Open the link in a private window and create the account with email + master password.</td><td>Account created even though signups are off.</td></tr>
+  <tr><td>4</td><td>As Jeff, confirm the member. As the test user, add one fake login to Business passwords.</td><td>Jeff sees the fake login in the org vault.</td></tr>
+  <tr><td>5</td><td>As the test user, turn on two-step login, then add vault-recovery@edgeitky.com as emergency contact: Takeover, 1 day.</td><td>The Emergency access page loads with no premium prompt; the invite email reaches vault-recovery.</td></tr>
+  <tr><td>6</td><td>Accept as vault-recovery (section 5), then confirm as the test user.</td><td>Both sides show Confirmed.</td></tr>
+  <tr><td>7</td><td>As vault-recovery, request access. As the test user, click <span class="ui">Reject</span>.</td><td>Request email arrives; rejection works.</td></tr>
+  <tr><td>8</td><td>Request again. As the test user, click <span class="ui">Approve</span> (skips the wait).</td><td>Takeover appears for vault-recovery.</td></tr>
+  <tr><td>9</td><td>Take over and set a new temporary master password.</td><td>Test user signs in with it, without two-step login, and is no longer in Edge IT Test. Personal items are still there.</td></tr>
+  <tr><td>10</td><td>Re-invite and confirm the test user.</td><td>Business passwords is visible again.</td></tr>
+  <tr><td>11</td><td>Clean up: delete the test user in the admin panel, then the test organization.</td><td>Done by Jeff (deletions are his call).</td></tr>
+</table>
+
+<h2>7. Points still to verify</h2>
+<table>
+  <tr><th>Point</th><th>What we know</th><th>Checked by</th></tr>
+  <tr><td>Does emergency access need a premium flag?</td><td>Likely not. Vaultwarden 1.37.5 reports every user as premium and the emergency access code has no premium check (read in the source). Still not seen in the live web vault.</td><td>Test step 5</td></tr>
+  <tr><td>Invitation emails vs admin panel link</td><td>SMTP is set up, so organization invites send an email with the join link; the admin panel's Invite User sends an account invite only. Not yet seen end to end.</td><td>Test steps 2 and 3</td></tr>
+  <tr><td>Microsoft sign-in for client staff</td><td>The Entra app is single-tenant (edgeitky.com), so client users in their own Microsoft 365 tenants use email + master password for now.</td><td>Open decision</td></tr>
+  <tr><td>Wait time</td><td>Guide 4 tells clients 2 days. Not yet confirmed by Jeff.</td><td>Jeff</td></tr>
+  <tr><td>Exact button names</td><td>Labels come from the web vault bundled with 1.37.5 and may differ slightly from this runbook.</td><td>First real run</td></tr>
+</table>
+</main>
+<footer class="letterfoot">
+  <span><b>Edge IT, LLC</b> &middot; 108 Daventry Lane, Suite 101, Louisville, KY 40223</span>
+  <span>(502) 473-5500 &middot; support@edgeitky.com &middot; edgeitky.com</span>
+</footer>
+</div>
+</body>
+</html>
