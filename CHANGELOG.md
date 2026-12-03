@@ -9,6 +9,11 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.3.1 (2026-12-03)
+
+- `docs/STORE-LISTING.md` now holds the final listing text that was submitted to the Chrome Web Store (description, single purpose, permission justifications, data-use disclosures, graphics), the submission status and extension ID, and the steps for an Edge Add-ons listing. The description notes that email and master password sign-in works alongside single sign-on.
+- No extension code changes.
+
 ## 0.3.0 (2026-12-02)
 
 - New: client user guides in `docs/guides/` in the Edge IT letterhead style (navy header, white emblem, #436BE2 accent, Archivo + Instrument Sans, address and phone footer), as HTML pages plus printable US Letter PDFs in `docs/guides/pdf/`:
