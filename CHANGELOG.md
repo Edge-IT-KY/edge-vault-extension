@@ -9,6 +9,14 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.5.0 (2026-12-03)
+
+- New: opt-in emergency access prompt. The first time a signed-in user opens the vault on vault.edgeitky.com, Edge IT Vault explains lockout recovery and asks whether to add `vault-recovery@edgeitky.com` as a **Takeover** emergency contact with a **2-day** wait (matching user guide 4).
+  - Nothing is sent unless the user clicks **Turn on emergency access** and then confirms. The extension then sends the invitation; the user still confirms Edge IT in the web vault (Settings > Emergency access) after Edge IT accepts, as in guide 4.
+  - **Not now** asks again in 7 days. **Don't ask again** stops it for good. Users who already have the recovery contact, the recovery account itself, and accounts on any other server never see it.
+  - Never blocks the vault: if the server can't be reached or emergency access is off, the user goes straight in.
+  - Code in `apps/browser/src/edge/popup/emergency-access/`. The address, wait time and snooze are constants in `edge-emergency-access.constants.ts`.
+
 ## 0.3.0 (2026-12-02)
 
 - New: client user guides in `docs/guides/` in the Edge IT letterhead style (navy header, white emblem, #436BE2 accent, Archivo + Instrument Sans, address and phone footer), as HTML pages plus printable US Letter PDFs in `docs/guides/pdf/`:

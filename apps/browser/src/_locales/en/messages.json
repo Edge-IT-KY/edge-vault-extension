@@ -8201,7 +8201,7 @@
   "transferItemsToOrganizationAction": {
     "message": "Click accept to transfer ownership of your items."
   },
-   "openTransferItemsHelpArticle": {
+  "openTransferItemsHelpArticle": {
     "message": "Open help article on transferring items"
   },
   "acceptTransfer": {
@@ -8882,5 +8882,74 @@
   },
   "httpAuthenticationTurnedOffNotice": {
     "message": "This item has master password re-prompt turned on, so autofill for browser login prompts was turned off. Save the item to keep this change."
+  },
+  "edgeEmergencyTitle": {
+    "message": "Emergency access backup"
+  },
+  "edgeEmergencyHeading": {
+    "message": "Set up a backup in case you forget your master password?"
+  },
+  "edgeEmergencyIntro": {
+    "message": "Your master password can't be reset. If you forget it, your vault is locked for good. Emergency access lets Edge IT get you back in, but only after a waiting period you control."
+  },
+  "edgeEmergencyPointContact": {
+    "message": "Your backup contact is the Edge IT recovery account $EMAIL$. It is protected with two-step sign-in.",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "vault-recovery@edgeitky.com"
+      }
+    }
+  },
+  "edgeEmergencyPointRequest": {
+    "message": "Edge IT can't see your passwords day to day. It can only ask for access, and you get an email when it does."
+  },
+  "edgeEmergencyPointWait": {
+    "message": "If you don't reject a request within 2 days, Edge IT can set a new master password for your account, which also opens your vault."
+  },
+  "edgeEmergencyPointOff": {
+    "message": "It's your choice. You can turn it off at any time in the web vault under Settings > Emergency access."
+  },
+  "edgeEmergencyTurnOn": {
+    "message": "Turn on emergency access"
+  },
+  "edgeEmergencyNotNow": {
+    "message": "Not now"
+  },
+  "edgeEmergencyDontAsk": {
+    "message": "Don't ask again"
+  },
+  "edgeEmergencyConfirmTitle": {
+    "message": "Add Edge IT as your emergency contact?"
+  },
+  "edgeEmergencyConfirmBody": {
+    "message": "$EMAIL$ will be invited with Takeover access and a 2-day wait time. Edge IT can only use it if you don't reject a request in time.",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "vault-recovery@edgeitky.com"
+      }
+    }
+  },
+  "edgeEmergencyConfirmButton": {
+    "message": "Yes, invite Edge IT"
+  },
+  "edgeEmergencyInvitedHeading": {
+    "message": "Invitation sent"
+  },
+  "edgeEmergencyInvitedBody": {
+    "message": "Edge IT will accept it, usually within one business day. When it does, you get an email. Then sign in to the web vault, go to Settings > Emergency access, and click Confirm next to $EMAIL$. Emergency access isn't active until you confirm.",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "vault-recovery@edgeitky.com"
+      }
+    }
+  },
+  "edgeEmergencyOpenWebVault": {
+    "message": "Open emergency access in the web vault"
+  },
+  "edgeEmergencyInviteFailed": {
+    "message": "Couldn't send the invitation. You can set it up in the web vault under Settings > Emergency access instead."
   }
 }
