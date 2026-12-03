@@ -15,52 +15,52 @@
 </header>
 <main>
 <h1>Sign in to Edge IT Vault</h1>
-<p class="lede">You sign in with your work account (the same email address and password you use for your work email), then unlock your vault with a master password that only you know.</p>
+<p class="lede">There are two ways to sign in, and Edge IT tells you which one your company uses: <b>email and master password</b>, or <b>your work account</b> (single sign-on). Either way, you unlock your vault with a master password that only you know. Not sure? Use email and master password.</p>
 
-<h2>Two passwords, two jobs</h2>
-<table>
-  <tr><th>Password</th><th>What it does</th><th>Who can reset it</th></tr>
-  <tr><td><b>Work account password</b></td><td>Proves who you are when you sign in.</td><td>Your IT administrator, as usual.</td></tr>
-  <tr><td><b>Master password</b></td><td>Unlocks and decrypts your vault. Your passwords are scrambled with it before they leave your computer.</td><td>Nobody. Not Edge IT, not anyone. See Guide 4 for the optional recovery backup.</td></tr>
-</table>
+<h2>Your master password</h2>
+<p>It unlocks and decrypts your vault; your passwords are scrambled with it before they leave your computer. <b>Nobody can reset it</b>, not Edge IT, not anyone. See Guide 4 for the optional recovery backup.</p>
+<ul>
+  <li>Make it long: four or more random words, for example <code>maple-tractor-violin-harbor</code> (don't use this one).</li>
+  <li>Don't reuse a password you use anywhere else, including your work email. Don't keep it on a sticky note at your desk.</li>
+  <li>The hint can be emailed to anyone who asks for it, so never put the password itself in the hint.</li>
+</ul>
 
-<h2>First time: accept your invitation and create a master password</h2>
+<h2>Email and master password</h2>
+<h3>First time</h3>
 <ol class="steps">
-  <li>Open the invitation email from <b>Edge IT Vault &lt;noreply@edgeitky.com&gt;</b> and click the button to join.</li>
-  <li>The page opens at <b>https://vault.edgeitky.com</b>. Check the address bar shows exactly that before you go on.</li>
-  <li>Enter your work email address and click <span class="ui">Continue</span>, then click <span class="ui">Use single sign-on</span>.</li>
-  <li>If a box asks for an <span class="ui">SSO identifier</span>, it should already be filled in. Leave it as it is and continue. If it is empty, call Edge IT.</li>
-  <li>Sign in with your work account on your company's usual sign-in page.</li>
-  <li>Back in Edge IT Vault, choose your <span class="ui">master password</span>, type it again to confirm, and add a hint if you like. Click <span class="ui">Set master password</span>.</li>
+  <li>Open the invitation email from <b>Edge IT Vault &lt;noreply@edgeitky.com&gt;</b> and click <span class="ui">Join organization</span>. Check the page is <b>https://vault.edgeitky.com</b>.</li>
+  <li>Click <span class="ui">Create account</span>. Enter your name, choose your master password, confirm it, add a hint if you like, and click <span class="ui">Create account</span>.</li>
+  <li>Sign in with your email and master password. Edge IT confirms your account, usually within one business day; your company's shared passwords appear after that.</li>
+</ol>
+<h3>In the extension</h3>
+<ol class="steps">
+  <li>Click the Edge IT Vault icon. Check it shows <b>vault.edgeitky.com</b>, enter your work email and click <span class="ui">Continue</span>.</li>
+  <li>Enter your master password and click <span class="ui">Log in with master password</span>.</li>
 </ol>
 
-<h3>Choosing a good master password</h3>
-<ul>
-  <li>Make it long: four or more random words is easy to remember and hard to guess, for example <code>maple-tractor-violin-harbor</code> (don't use this one).</li>
-  <li>Don't reuse a password you use anywhere else, including your work account.</li>
-  <li>Don't write it on a sticky note at your desk. If you must write it down, keep it somewhere locked at home.</li>
-  <li>The hint is visible to anyone who asks for it by email, so never put the password itself in the hint.</li>
-</ul>
+<h2>Your work account (single sign-on)</h2>
+<h3>First time</h3>
+<ol class="steps">
+  <li>Open the invitation email and click <span class="ui">Join organization</span>. Check the page is <b>https://vault.edgeitky.com</b>.</li>
+  <li>Enter your work email, click <span class="ui">Continue</span>, then <span class="ui">Use single sign-on</span>. If a box asks for an <span class="ui">SSO identifier</span>, leave what's filled in (if it is empty, call Edge IT).</li>
+  <li>Sign in with your work account on your company's usual sign-in page.</li>
+  <li>Back in Edge IT Vault, choose your master password, confirm it, and click <span class="ui">Set master password</span>.</li>
+</ol>
+<h3>In the extension</h3>
+<ol class="steps">
+  <li>Click the Edge IT Vault icon. Check it shows <b>vault.edgeitky.com</b>, enter your work email and click <span class="ui">Continue</span>.</li>
+  <li>Click <span class="ui">Use single sign-on</span> and sign in with your work account. Close the tab when it says so.</li>
+  <li>Back in the extension, enter your master password and click <span class="ui">Unlock</span>.</li>
+</ol>
 
 <div class="warn"><strong>Important:</strong> if you forget your master password, your vault cannot be opened, even by Edge IT. Turning on the emergency access backup in Guide 4 is the only way Edge IT can help you get back in.</div>
 
-<h2>Sign in to the browser extension</h2>
-<ol class="steps">
-  <li>Click the Edge IT Vault icon next to the address bar.</li>
-  <li>Check the screen shows <b>vault.edgeitky.com</b>, enter your work email address and click <span class="ui">Continue</span>.</li>
-  <li>Click <span class="ui">Use single sign-on</span>. A browser tab opens at vault.edgeitky.com and passes you to your work sign-in page.</li>
-  <li>Sign in with your work account. The tab tells you when you can close it.</li>
-  <li>Back in the extension, enter your <span class="ui">master password</span> and click <span class="ui">Unlock</span>.</li>
-</ol>
-
 <h2>Every day after that</h2>
 <ul>
-  <li>The extension locks itself after a period without use, and when you restart the browser. Click the icon and enter your master password to <span class="ui">Unlock</span>.</li>
-  <li>You only need to sign in with single sign-on again if you log out or Edge IT asks you to.</li>
+  <li>The extension locks itself after a while without use and when you restart the browser. Click the icon and enter your master password to <span class="ui">Unlock</span>.</li>
   <li>You can also open your full vault in any browser at <b>https://vault.edgeitky.com</b>.</li>
+  <li><b>Sign-in problems?</b> Your invitation may not be finished yet. Call Edge IT at (502) 473-5500 and we'll check your account.</li>
 </ul>
-
-<div class="note"><strong>Sign-in problems?</strong> If single sign-on says you are not allowed in, your invitation may not be finished yet. Call Edge IT at (502) 473-5500 and we'll check your account.</div>
 
 <h2>Next step</h2>
 <p>Go to <b>Guide 3: Move your saved passwords into Edge IT Vault</b>.</p>
