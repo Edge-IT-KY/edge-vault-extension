@@ -1,0 +1,94 @@
+<popup-page>
+  <popup-header slot="header" [pageTitle]="'edgeEmergencyTitle' | i18n">
+    <ng-container slot="end">
+      <app-pop-out></app-pop-out>
+    </ng-container>
+  </popup-header>
+
+  @if (!invited()) {
+    <div class="tw-flex tw-flex-col tw-gap-4">
+      <h2 bitTypography="h4" noMargin id="edge-emergency-heading">
+        {{ "edgeEmergencyHeading" | i18n }}
+      </h2>
+      <p bitTypography="body1" class="tw-mb-0">{{ "edgeEmergencyIntro" | i18n }}</p>
+
+      <bit-base-card>
+        <ul
+          class="tw-m-0 tw-flex tw-flex-col tw-gap-2 tw-pl-5"
+          aria-labelledby="edge-emergency-heading"
+        >
+          <li bitTypography="body2">
+            {{ "edgeEmergencyPointContact" | i18n: recoveryEmail }}
+          </li>
+          <li bitTypography="body2">{{ "edgeEmergencyPointRequest" | i18n }}</li>
+          <li bitTypography="body2">{{ "edgeEmergencyPointWait" | i18n }}</li>
+          <li bitTypography="body2">{{ "edgeEmergencyPointOff" | i18n }}</li>
+        </ul>
+      </bit-base-card>
+
+      <div class="tw-flex tw-flex-col tw-gap-3">
+        <button
+          id="edge-emergency_button_turn-on"
+          type="button"
+          bitButton
+          buttonType="primary"
+          [block]="true"
+          [loading]="busy()"
+          (click)="turnOn()"
+        >
+          {{ "edgeEmergencyTurnOn" | i18n }}
+        </button>
+        <button
+          id="edge-emergency_button_not-now"
+          type="button"
+          bitButton
+          buttonType="secondary"
+          [block]="true"
+          [disabled]="busy()"
+          (click)="notNow()"
+        >
+          {{ "edgeEmergencyNotNow" | i18n }}
+        </button>
+        <button
+          id="edge-emergency_button_dont-ask"
+          type="button"
+          bitLink
+          class="tw-self-center"
+          [disabled]="busy()"
+          (click)="dontAskAgain()"
+        >
+          {{ "edgeEmergencyDontAsk" | i18n }}
+        </button>
+      </div>
+    </div>
+  } @else {
+    <div class="tw-flex tw-flex-col tw-gap-4" role="status">
+      <h2 bitTypography="h4" noMargin>{{ "edgeEmergencyInvitedHeading" | i18n }}</h2>
+      <p bitTypography="body1" class="tw-mb-0">
+        {{ "edgeEmergencyInvitedBody" | i18n: recoveryEmail }}
+      </p>
+      <div class="tw-flex tw-flex-col tw-gap-3">
+        <button
+          id="edge-emergency_button_open-web-vault"
+          type="button"
+          bitButton
+          buttonType="secondary"
+          [block]="true"
+          (click)="openWebVault()"
+        >
+          {{ "edgeEmergencyOpenWebVault" | i18n }}
+        </button>
+        <button
+          id="edge-emergency_button_done"
+          type="button"
+          bitButton
+          buttonType="primary"
+          [block]="true"
+          (click)="goToVault()"
+        >
+          {{ "done" | i18n }}
+        </button>
+      </div>
+    </div>
+  }
+</popup-page>
