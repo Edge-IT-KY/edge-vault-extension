@@ -29,6 +29,13 @@ jobs:
           if grep -rIi --include=messages.json -E '"(message|description)": ".*bitwarden' apps/browser/src/_locales; then
             echo "Found the upstream name in a locale string"; exit 1
           fi
+      - name: Build client portal pages
+        run: node scripts/edge/build-portal.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: edge-it-vault-portal
+          path: dist/portal/
+          if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
           name: edge-it-vault-zips

@@ -9,6 +9,13 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.4.0 (2026-12-03)
+
+- New: client portal pages in `docs/portal/` (Overview, Install, Sign in, Import passwords, Emergency access, Help), web versions of the user guides in the same Edge IT colors and fonts. They work at phone width and link the printable PDFs.
+- New: `node scripts/edge/build-portal.mjs` assembles a ready-to-upload static site in `dist/portal/` (pages plus the PDFs under `pdf/`) and fails on any broken local link. The Build workflow runs it and uploads the site as the `edge-it-vault-portal` artifact.
+- Changed: Guide 2 (and its PDF) and the portal Sign in page now cover both ways to sign in: email and master password, or your work account (single sign-on). The portal and guides use "work account" wording only, with no third-party logos.
+- No extension code changes.
+
 ## 0.3.0 (2026-12-02)
 
 - New: client user guides in `docs/guides/` in the Edge IT letterhead style (navy header, white emblem, #436BE2 accent, Archivo + Instrument Sans, address and phone footer), as HTML pages plus printable US Letter PDFs in `docs/guides/pdf/`:

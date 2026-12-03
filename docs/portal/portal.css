@@ -1,0 +1,253 @@
+/* Edge IT Vault client portal pages. Same palette and fonts as the letterhead guides
+   (docs/guides/edge-letterhead.css), laid out for the screen instead of US Letter. */
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Instrument+Sans:wght@400;500;600&display=swap");
+
+:root {
+  --navy: #06004f;
+  --accent: #436be2;
+  --ink: #1b1d2a;
+  --muted: #5b5f73;
+  --line: #dfe3f0;
+  --tint: #eef2fc;
+  --page: #f3f4f8;
+  --card: #fff;
+  --warn: #fff6e5;
+  --warn-line: #f0c36a;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 400 16px/1.6 "Instrument Sans", "Segoe UI", Arial, sans-serif;
+}
+
+a { color: var(--accent); }
+
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 12px; top: 12px; background: #fff; padding: 6px 10px; z-index: 10; }
+
+/* Header and navigation */
+.top {
+  background: var(--navy);
+  color: #fff;
+  border-bottom: 5px solid var(--accent);
+}
+.top-inner {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  text-decoration: none;
+  font: 800 22px/1 Archivo, Arial, sans-serif;
+}
+.brand img { height: 34px; width: auto; }
+.brand small {
+  display: block;
+  font: 600 11px/1.3 Archivo, Arial, sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #c9d3f6;
+  margin-top: 4px;
+}
+nav.main { margin-left: auto; }
+nav.main ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+nav.main a {
+  display: block;
+  padding: 7px 12px;
+  border-radius: 6px;
+  color: #dfe5fb;
+  text-decoration: none;
+  font: 600 14px/1.2 Archivo, Arial, sans-serif;
+}
+nav.main a:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+nav.main a[aria-current="page"] { background: var(--accent); color: #fff; }
+
+/* Hero (landing page only) */
+.hero { background: var(--navy); color: #fff; }
+.hero-inner { max-width: 1040px; margin: 0 auto; padding: 36px 24px 44px; }
+.hero h1 { color: #fff; font-size: 40px; margin: 0 0 10px; }
+.hero p { color: #d6ddf7; font-size: 19px; max-width: 640px; margin: 0 0 22px; }
+
+/* Content */
+main { max-width: 1040px; margin: 0 auto; padding: 32px 24px 48px; }
+.panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 28px 32px;
+  margin-bottom: 24px;
+}
+.crumb { font-size: 14px; color: var(--muted); margin: 0 0 6px; }
+.crumb a { color: var(--muted); }
+
+h1, h2, h3 { font-family: Archivo, Arial, sans-serif; color: var(--navy); }
+h1 { font-weight: 700; font-size: 32px; line-height: 1.15; margin: 0 0 8px; }
+h2 {
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 1.25;
+  margin: 30px 0 10px;
+  padding-bottom: 5px;
+  border-bottom: 2px solid var(--accent);
+}
+h2:first-child { margin-top: 0; }
+h3 { font-weight: 600; font-size: 18px; margin: 20px 0 6px; }
+.lede { font-size: 18px; color: var(--muted); margin: 0 0 18px; max-width: 720px; }
+p { margin: 0 0 12px; }
+
+.btn {
+  display: inline-block;
+  padding: 11px 20px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font: 700 15px/1.2 Archivo, Arial, sans-serif;
+  border: 2px solid var(--accent);
+}
+.btn:hover { background: #2f56cc; border-color: #2f56cc; }
+.btn.ghost { background: transparent; color: var(--accent); }
+.hero .btn.ghost { color: #fff; border-color: #8ea6ef; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 6px 0 4px; }
+
+/* Step cards on the landing page */
+.cards {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  counter-reset: card;
+}
+.cards li {
+  counter-increment: card;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.cards li::before {
+  content: "Step " counter(card);
+  font: 700 12px/1 Archivo, Arial, sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+.cards li.optional::before { content: "Step " counter(card) " \00b7  optional"; }
+.cards h3 { margin: 0 0 6px; }
+.cards p { color: var(--muted); font-size: 15px; flex: 1; }
+.cards a.more { font-weight: 600; text-decoration: none; }
+
+/* Numbered steps */
+ol.steps { counter-reset: step; list-style: none; padding: 0; margin: 0 0 14px; }
+ol.steps > li { counter-increment: step; position: relative; padding: 2px 0 12px 42px; }
+ol.steps > li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font: 700 14px/28px Archivo, Arial, sans-serif;
+  text-align: center;
+}
+ul { padding-left: 22px; margin: 0 0 12px; }
+li { margin-bottom: 4px; }
+
+.ui { font-weight: 600; color: var(--navy); }
+kbd, code {
+  font: 500 14px/1 Consolas, "Courier New", monospace;
+  background: var(--tint);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 2px 5px;
+  word-break: break-all;
+}
+
+.note, .warn {
+  border-left: 4px solid var(--accent);
+  background: var(--tint);
+  padding: 12px 16px;
+  border-radius: 0 8px 8px 0;
+  margin: 14px 0;
+}
+.warn { border-left-color: var(--warn-line); background: var(--warn); }
+.note strong:first-child, .warn strong:first-child { color: var(--navy); }
+
+/* Two ways to sign in, side by side */
+.choice { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin: 8px 0 16px; }
+.choice > div { border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; background: #fbfcff; }
+.choice h3 { margin-top: 0; }
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+th { font: 600 14px Archivo, Arial, sans-serif; color: var(--navy); background: var(--tint); }
+
+details { border: 1px solid var(--line); border-radius: 8px; padding: 0 16px; margin-bottom: 10px; background: #fff; }
+details[open] { padding-bottom: 6px; }
+summary { cursor: pointer; padding: 12px 0; font: 600 16px/1.4 Archivo, Arial, sans-serif; color: var(--navy); }
+
+.next {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+.next a { font-weight: 600; text-decoration: none; }
+
+.download { font-size: 14px; color: var(--muted); margin-top: 6px; }
+
+/* Footer */
+footer.site { border-top: 3px solid var(--navy); background: #fff; }
+footer.site .inner {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 18px 24px 28px;
+  font-size: 14px;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 18px;
+}
+footer.site b { color: var(--navy); font-family: Archivo, Arial, sans-serif; }
+
+@media (max-width: 720px) {
+  .top-inner, main, .hero-inner, footer.site .inner { padding-left: 16px; padding-right: 16px; }
+  nav.main { margin-left: 0; width: 100%; }
+  .panel { padding: 20px 18px; }
+  h1 { font-size: 26px; }
+  .hero h1 { font-size: 30px; }
+  .hero p { font-size: 17px; }
+}
+
+@media print {
+  body { background: #fff; }
+  nav.main, .btn-row, .next, .skip { display: none; }
+  .panel { border: 0; padding: 0; }
+  .top, .hero, ol.steps > li::before, th, .note, .warn { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
