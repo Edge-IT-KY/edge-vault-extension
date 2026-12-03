@@ -259,6 +259,11 @@ export const SETUP_EXTENSION_DISMISSED_DISK = new StateDefinition(
 export const VAULT_WELCOME_DIALOG_DISK = new StateDefinition("vaultWelcomeDialog", "disk", {
   web: "disk-local",
 });
+// Edge IT Vault: opt-in emergency access prompt after first sign-in.
+export const EDGE_EMERGENCY_ACCESS_PROMPT_DISK = new StateDefinition(
+  "edgeEmergencyAccessPrompt",
+  "disk",
+);
 export const VAULT_BROWSER_INTRO_CAROUSEL = new StateDefinition(
   "vaultBrowserIntroCarousel",
   "disk",

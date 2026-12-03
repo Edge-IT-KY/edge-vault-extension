@@ -78,6 +78,9 @@ import {
 } from "../dirt/health/popup/services/health-access.service";
 import { PhishingWarningComponent } from "../dirt/phishing-detection/popup/phishing-warning.component";
 import { ProtectedByComponent } from "../dirt/phishing-detection/popup/protected-by-component";
+import { EdgeEmergencyAccessPromptComponent } from "../edge/popup/emergency-access/edge-emergency-access-prompt.component";
+import { edgeEmergencyAccessPromptGuard } from "../edge/popup/emergency-access/edge-emergency-access-prompt.guard";
+import { EDGE_IT_EMERGENCY_PROMPT_ROUTE } from "../edge/popup/emergency-access/edge-emergency-access.constants";
 import BrowserPopupUtils from "../platform/browser/browser-popup-utils";
 import { popupRouterCacheGuard } from "../platform/popup/view-cache/popup-router-cache.service";
 import { RouteCacheOptions } from "../platform/services/popup-view-cache-background.service";
@@ -796,6 +799,13 @@ const routes: Routes = [
     ],
   },
   {
+    // Edge IT Vault: opt-in emergency access prompt shown after sign-in.
+    path: EDGE_IT_EMERGENCY_PROMPT_ROUTE,
+    component: EdgeEmergencyAccessPromptComponent,
+    canActivate: [authGuard],
+    data: { elevation: 1, doNotSaveUrl: true } satisfies RouteDataProperties,
+  },
+  {
     path: "tabs",
     component: TabsV2Component,
     data: { elevation: 0 } satisfies RouteDataProperties,
@@ -812,7 +822,7 @@ const routes: Routes = [
       {
         path: "vault",
         component: VaultComponent,
-        canActivate: [authGuard, restoreVaultScopeGuard],
+        canActivate: [authGuard, edgeEmergencyAccessPromptGuard, restoreVaultScopeGuard],
         canDeactivate: [clearVaultStateGuard],
         data: { elevation: 0 } satisfies RouteDataProperties,
       },

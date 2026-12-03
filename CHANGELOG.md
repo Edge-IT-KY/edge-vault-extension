@@ -9,12 +9,20 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
-## 0.4.0 (2026-12-03)
+## 0.6.0 (2026-12-03)
 
 - New: client portal pages in `docs/portal/` (Overview, Install, Sign in, Import passwords, Emergency access, Help), web versions of the user guides in the same Edge IT colors and fonts. They work at phone width and link the printable PDFs.
 - New: `node scripts/edge/build-portal.mjs` assembles a ready-to-upload static site in `dist/portal/` (pages plus the PDFs under `pdf/`) and fails on any broken local link. The Build workflow runs it and uploads the site as the `edge-it-vault-portal` artifact.
 - Changed: Guide 2 (and its PDF) and the portal Sign in page now cover both ways to sign in: email and master password, or your work account (single sign-on). The portal and guides use "work account" wording only, with no third-party logos.
 - No extension code changes.
+
+## 0.5.0 (2026-12-03)
+
+- New: opt-in emergency access prompt. The first time a signed-in user opens the vault on vault.edgeitky.com, Edge IT Vault explains lockout recovery and asks whether to add `vault-recovery@edgeitky.com` as a **Takeover** emergency contact with a **2-day** wait (matching user guide 4).
+  - Nothing is sent unless the user clicks **Turn on emergency access** and then confirms. The extension then sends the invitation; the user still confirms Edge IT in the web vault (Settings > Emergency access) after Edge IT accepts, as in guide 4.
+  - **Not now** asks again in 7 days. **Don't ask again** stops it for good. Users who already have the recovery contact, the recovery account itself, and accounts on any other server never see it.
+  - Never blocks the vault: if the server can't be reached or emergency access is off, the user goes straight in.
+  - Code in `apps/browser/src/edge/popup/emergency-access/`. The address, wait time and snooze are constants in `edge-emergency-access.constants.ts`.
 
 ## 0.3.1 (2026-12-03)
 
