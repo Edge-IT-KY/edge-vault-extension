@@ -17,3 +17,5 @@ be served from any folder (for example `edgeitky.com/vault/`) on Cloudflare Page
 
 When a step changes, update both the guide in `docs/guides/` (then `node scripts/edge/build-guides.mjs` for the PDF) and the matching
 page here. Keep third-party logos and product names off these pages; say "work account".
+
+**Update (2026-12-04):** the published pages at https://edgeitky.com/vault/ now use the website's own header, footer and styles and live in the edgeitky-site repo (`site/vault/`). Edit them there. The pages in this folder keep the original standalone look and are no longer what gets published; `docs/guides/` stays the source for the printable PDFs.
