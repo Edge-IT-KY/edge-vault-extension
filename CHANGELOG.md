@@ -9,9 +9,11 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
-## 0.7.1 (2026-12-04)
+## 0.8.0 (2026-12-04)
 
-- Emergency access wait time is now 1 day (24 hours) instead of 2 days, as Jeff decided: the extension invite, its text, the guide (Guide 4 and PDF) and the admin runbook all match. Needs a new store build to reach clients.
+- New: the small icon that appears inside password fields (the autofill menu button, locked and unlocked) and the shield in the "save password" bar now use the Edge IT tile (blue square, white E) instead of the old Bitwarden shield.
+- Emergency access wait time is now 1 day (24 hours) instead of 2 days, as Jeff decided: the extension invite, its text, the guide (Guide 4 and PDF) and the admin runbook all match.
+- Needs a new Chrome Web Store upload to reach clients.
 
 ## 0.7.0 (2026-12-04)
 

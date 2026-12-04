@@ -1,23 +1,26 @@
-import { css } from "@emotion/css";
 import { html } from "lit";
 
 import { IconProps } from "../common-types";
-import { buildIconColorRule, ruleNames, themes } from "../constants/styles";
 
-export function Shield({ ariaHidden = true, color, theme }: IconProps) {
-  const shapeColor = color || themes[theme].brandLogo;
-
+// Edge IT Vault fork: the Edge IT tile (blue square, white "E") replaces the upstream shield.
+// Fixed colors, so it looks the same in light and dark themes.
+export function Shield({ ariaHidden = true }: IconProps) {
   return html`
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 14 16"
+      viewBox="0 0 460 460"
       fill="none"
       aria-hidden="${ariaHidden}"
     >
-      <path
-        class=${css(buildIconColorRule(shapeColor, ruleNames.fill))}
-        d="M13.469.2A.647.647 0 0 0 13 0H1a.639.639 0 0 0-.468.2.641.641 0 0 0-.2.468v8a4.81 4.81 0 0 0 .348 1.777c.216.557.507 1.083.865 1.563.367.48.779.925 1.229 1.329.417.383.857.741 1.317 1.073.4.284.82.553 1.26.807.44.254.75.425.932.515.183.09.33.16.44.208.087.041.181.062.277.06a.58.58 0 0 0 .27-.063c.113-.05.259-.118.444-.208s.5-.262.932-.515c.432-.253.857-.523 1.26-.807.46-.332.9-.69 1.319-1.073.45-.404.861-.849 1.228-1.33.357-.48.648-1.005.865-1.562a4.79 4.79 0 0 0 .348-1.777v-8A.63.63 0 0 0 13.47.2Zm-1.547 8.54c0 2.9-4.921 5.392-4.921 5.392V1.714h4.92v7.027Z"
-      />
+      <rect width="460" height="460" rx="84" fill="#436BE2" />
+      <g transform="translate(-221.82 106.00) scale(1.55)" fill="#fff">
+        <path d="M341.67,92.33l-.25.55h-.95c.4-.17.8-.36,1.2-.55Z" />
+        <path d="M245.54,159.06c25.19-6.65,52.12-16.1,79.28-27.94l-12.61,27.94h-66.67Z" />
+        <path
+          d="M356.16,59.43l-14.49,32.9-.25.55h-86.62l-11.84,32.7c-16.18,3.41-31.24,5.37-44.43,5.71l31.29-71.86h126.34Z"
+        />
+        <polygon points="384.07 0 369.1 33.93 237.76 33.93 250.35 0 384.07 0" />
+      </g>
     </svg>
   `;
 }
