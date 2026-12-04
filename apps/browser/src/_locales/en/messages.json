@@ -8951,5 +8951,8 @@
   },
   "edgeEmergencyInviteFailed": {
     "message": "Couldn't send the invitation. You can set it up in the web vault under Settings > Emergency access instead."
+  },
+  "edgeSetupGuides": {
+    "message": "Set-up guides and help"
   }
 }

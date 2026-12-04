@@ -9,6 +9,11 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.7.0 (2026-12-04)
+
+- New: the extension sign-in screen shows a "Set-up guides and help" link (opens https://edgeitky.com/vault/ in a new tab), so clients can reach the install, sign-in, import and emergency access guides from the extension.
+- The restyled guides themselves live on edgeitky.com (edgeitky-site `site/vault/`); `docs/portal/` here is no longer the copy that is published, so edit the guides on the website and keep `docs/guides/` for the PDFs.
+
 ## 0.6.1 (2026-12-03)
 
 - New: `PRIVACY-ANDROID.md`, the privacy policy for the Edge IT Vault Android app. It lives in this public repo so Google Play can link to it while the Android repo is private.
