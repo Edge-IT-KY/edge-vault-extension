@@ -70,7 +70,7 @@
 <div class="note"><strong>Two-step login.</strong> Email + master password sign-in skips Entra MFA. Ask users to turn on two-step login (Settings &gt; Security &gt; Two-step login). Before turning on the organization policy <span class="ui">Require two-step login</span>, check that everyone already has it: the policy removes members who don't.</div>
 
 <h2>5. Accept and confirm emergency access</h2>
-<p>Emergency access is opt-in: the client user starts it (Guide 4, Takeover, 2 days wait time). Edge IT's part has two steps, and the client user does the confirm.</p>
+<p>Emergency access is opt-in: the client user starts it (Guide 4, Takeover, 1 day wait time). Edge IT's part has two steps, and the client user does the confirm.</p>
 <ol class="steps">
   <li>An email titled as an emergency access invitation arrives in the vault-recovery mailbox. Check that the sender is a real user of a client company you set up.</li>
   <li>Sign in to the web vault as vault-recovery (two-step login), then click the link in the email to accept. Accepting works only while signed in as vault-recovery.</li>
@@ -111,7 +111,7 @@
   <tr><td>Does emergency access need a premium flag?</td><td>Likely not. Vaultwarden 1.37.5 reports every user as premium and the emergency access code has no premium check (read in the source). Still not seen in the live web vault.</td><td>Test step 5</td></tr>
   <tr><td>Invitation emails vs admin panel link</td><td>SMTP is set up, so organization invites send an email with the join link; the admin panel's Invite User sends an account invite only. Not yet seen end to end.</td><td>Test steps 2 and 3</td></tr>
   <tr><td>Microsoft sign-in for client staff</td><td>The Entra app is single-tenant (edgeitky.com), so client users in their own Microsoft 365 tenants use email + master password for now.</td><td>Open decision</td></tr>
-  <tr><td>Wait time</td><td>Guide 4 tells clients 2 days. Not yet confirmed by Jeff.</td><td>Jeff</td></tr>
+  <tr><td>Wait time</td><td>Guide 4 tells clients 1 day (24 hours). Confirmed by Jeff 2026-12-04.</td><td>Jeff</td></tr>
   <tr><td>Exact button names</td><td>Labels come from the web vault bundled with 1.37.5 and may differ slightly from this runbook.</td><td>First real run</td></tr>
 </table>
 </main>

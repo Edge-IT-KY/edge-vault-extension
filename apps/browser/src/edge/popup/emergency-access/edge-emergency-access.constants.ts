@@ -15,7 +15,7 @@ export const EDGE_IT_VAULT_HOSTNAME = "vault.edgeitky.com";
 export const EDGE_IT_EMERGENCY_ACCESS_TYPE_TAKEOVER = 1;
 
 /** Days the user has to reject a recovery request (matches user guide 4). */
-export const EDGE_IT_EMERGENCY_WAIT_TIME_DAYS = 2;
+export const EDGE_IT_EMERGENCY_WAIT_TIME_DAYS = 1;
 
 /** "Not now" asks again after this many days. */
 export const EDGE_IT_EMERGENCY_SNOOZE_DAYS = 7;

@@ -95,13 +95,13 @@ describe("EdgeEmergencyAccessPromptService", () => {
     expect(apiService.send).not.toHaveBeenCalled();
   });
 
-  it("invites the recovery account as Takeover with a 2-day wait", async () => {
+  it("invites the recovery account as Takeover with a 1-day wait", async () => {
     await service.inviteRecoveryContact(userId);
 
     expect(apiService.send).toHaveBeenCalledWith(
       "POST",
       "/emergency-access/invite",
-      { email: "vault-recovery@edgeitky.com", type: 1, waitTimeDays: 2 },
+      { email: "vault-recovery@edgeitky.com", type: 1, waitTimeDays: 1 },
       userId,
       false,
     );

@@ -8905,7 +8905,7 @@
     "message": "Edge IT can't see your passwords day to day. It can only ask for access, and you get an email when it does."
   },
   "edgeEmergencyPointWait": {
-    "message": "If you don't reject a request within 2 days, Edge IT can set a new master password for your account, which also opens your vault."
+    "message": "If you don't reject a request within 24 hours, Edge IT can set a new master password for your account, which also opens your vault."
   },
   "edgeEmergencyPointOff": {
     "message": "It's your choice. You can turn it off at any time in the web vault under Settings > Emergency access."
@@ -8923,7 +8923,7 @@
     "message": "Add Edge IT as your emergency contact?"
   },
   "edgeEmergencyConfirmBody": {
-    "message": "$EMAIL$ will be invited with Takeover access and a 2-day wait time. Edge IT can only use it if you don't reject a request in time.",
+    "message": "$EMAIL$ will be invited with Takeover access and a 24-hour wait time. Edge IT can only use it if you don't reject a request in time.",
     "placeholders": {
       "email": {
         "content": "$1",
