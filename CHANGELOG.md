@@ -9,6 +9,10 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.9.0 (2026-12-05)
+
+- New logo: the Edge IT Vault padlock (navy tile, light-blue shackle, blue padlock with the white Edge IT "E"), picked by Jeff. It replaces the plain E tile on the browser toolbar icon (all states: unlocked, locked, logged out, notification dot), the store icons, the small icon inside password fields (autofill menu button) and the "save password" bar.
+
 ## 0.8.0 (2026-12-04)
 
 - New: the small icon that appears inside password fields (the autofill menu button, locked and unlocked) and the shield in the "save password" bar now use the Edge IT tile (blue square, white E) instead of the old Bitwarden shield.

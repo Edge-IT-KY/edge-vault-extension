@@ -2,8 +2,9 @@ import { html } from "lit";
 
 import { IconProps } from "../common-types";
 
-// Edge IT Vault fork: the Edge IT tile (blue square, white "E") replaces the upstream shield.
-// Fixed colors, so it looks the same in light and dark themes.
+// Edge IT Vault fork: the Edge IT Vault padlock (navy tile, light-blue shackle, blue body with the
+// white Edge IT "E") replaces the upstream shield. Fixed colors, so it looks the same in light and
+// dark themes. Same art as scripts/edge/make-icons.mjs and utils/svg-icons.ts.
 export function Shield({ ariaHidden = true }: IconProps) {
   return html`
     <svg
@@ -12,8 +13,16 @@ export function Shield({ ariaHidden = true }: IconProps) {
       fill="none"
       aria-hidden="${ariaHidden}"
     >
-      <rect width="460" height="460" rx="84" fill="#436BE2" />
-      <g transform="translate(-221.82 106.00) scale(1.55)" fill="#fff">
+      <rect width="460" height="460" rx="84" fill="#06004F" />
+      <path
+        d="M138 205V147.6a92 92 0 0 1 184 0V205"
+        fill="none"
+        stroke="#A9BCF5"
+        stroke-width="38"
+        stroke-linecap="round"
+      />
+      <rect x="76.7" y="195.5" width="306.7" height="226.2" rx="42.2" fill="#436BE2" />
+      <g transform="translate(-31.89 236.71) scale(0.8984)" fill="#fff">
         <path d="M341.67,92.33l-.25.55h-.95c.4-.17.8-.36,1.2-.55Z" />
         <path d="M245.54,159.06c25.19-6.65,52.12-16.1,79.28-27.94l-12.61,27.94h-66.67Z" />
         <path
