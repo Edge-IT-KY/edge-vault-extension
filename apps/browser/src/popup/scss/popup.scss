@@ -12,3 +12,51 @@ body {
 .cdk-virtual-scroll-content-wrapper {
   width: 100%;
 }
+
+/*
+ * Edge IT Vault: branded sign-in and unlock pages (extension-anon-layout-wrapper, card pages only).
+ * Same look as the vault.edgeitky.com sign-in page: a navy-to-royal gradient with soft glows,
+ * white headings, and the form on a rounded white card. Fixed brand colors in light and dark mode.
+ */
+.edge-brand-page {
+  background:
+    radial-gradient(circle at 90% -5%, rgba(67, 107, 226, 0.55), transparent 55%),
+    radial-gradient(circle at 0% 100%, rgba(169, 188, 245, 0.18), transparent 45%),
+    linear-gradient(180deg, #06004f 0%, #0707a8 55%, #0b0a2e 100%);
+  color: #fff;
+
+  > main,
+  popup-header header,
+  popup-header header > div {
+    background: transparent !important;
+    border-color: transparent !important;
+  }
+
+  popup-header .tw-fill-marketing-logo {
+    fill: #fff;
+  }
+
+  /* Text outside the white card (header, page title, links under the card, footer) is white. */
+  popup-header button,
+  popup-header a,
+  bit-landing-footer,
+  bit-landing-footer *,
+  bit-landing-content :is(h1, div, span, p, a, button):not(bit-landing-card *) {
+    color: #fff !important;
+  }
+
+  bit-landing-content bit-landing-hero div:not(h1) > div {
+    color: #d6dffb !important;
+  }
+
+  bit-landing-card > bit-base-card {
+    background: rgb(var(--color-background)) !important;
+    color: rgb(var(--color-text-main, 27 32 41));
+    border: 1px solid rgba(255, 255, 255, 0.35) !important;
+    border-radius: 24px !important;
+    box-shadow:
+      0 18px 40px rgba(6, 0, 79, 0.45),
+      0 2px 6px rgba(6, 0, 79, 0.25) !important;
+    padding: 1.25rem !important;
+  }
+}

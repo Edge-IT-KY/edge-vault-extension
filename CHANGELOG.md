@@ -9,6 +9,14 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.10.0 (2026-12-05)
+
+- New Edge IT look, matching the vault.edgeitky.com sign-in page and the Android app (0.3.0):
+  - Sign-in, unlock and other start pages in the popup now have the navy-to-royal-blue gradient with soft glows, white headings, and the form on a rounded white card with a soft shadow.
+  - Buttons, links and highlights use Edge IT royal blue (#0707A8, the web vault's button color) with navy on hover; illustrations use Edge IT blues instead of teal; greys and dark mode lean toward Edge IT navy.
+  - The logo in the popup header is now the padlock with an "Edge IT Vault" wordmark; every other in-extension logo (side nav, import, tiles) is the padlock too. `node scripts/edge/make-logo-svgs.mjs` regenerates them; `make-icons.mjs` now takes the "E" from the padlock art.
+- Needs a new Chrome Web Store upload to reach clients (Jeff's go).
+
 ## 0.9.0 (2026-12-05)
 
 - New logo: the Edge IT Vault padlock (navy tile, light-blue shackle, blue padlock with the white Edge IT "E"), picked by Jeff. It replaces the plain E tile on the browser toolbar icon (all states: unlocked, locked, logged out, notification dot), the store icons, the small icon inside password fields (autofill menu button) and the "save password" bar.

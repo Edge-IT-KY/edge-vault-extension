@@ -1,4 +1,5 @@
-<popup-page [disablePadding]="true">
+<!-- Edge IT Vault: card pages get the branded gradient (popup.scss, .edge-brand-page). -->
+<popup-page [disablePadding]="true" [class.edge-brand-page]="!hideCardWrapper">
   <!-- The hero titles these pages, so the title bar would be empty. -->
   <popup-header
     slot="header"
