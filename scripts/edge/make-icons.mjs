@@ -14,9 +14,9 @@ import { fileURLToPath } from "node:url";
 import { join } from "node:path";
 
 const root = fileURLToPath(new URL("../../", import.meta.url));
-const full = readFileSync(join(root, "libs/assets/src/svg/svgs/shield.ts"), "utf8").match(/<g class="tw-fill-fg-nav">([\s\S]*?)<\/g>/)[1];
-// Toolbar icons are tiny, so draw only the bold "E" letterform (drop the thin swoosh, which turns into noise at 16px).
-const emblem = full.split(/(?=<(?:path|polygon))/).filter((_, i) => i !== 1).join("");
+// The white Edge IT "E" on the padlock body, taken from the padlock art in bitwarden-icon.ts
+// (written by scripts/edge/make-logo-svgs.mjs).
+const emblem = readFileSync(join(root, "libs/assets/src/svg/svgs/bitwarden-icon.ts"), "utf8").match(/fill="#fff">([\s\S]*?)<\/g>/)[1];
 
 const NAVY = "#06004F";
 const BLUE = "#436BE2";

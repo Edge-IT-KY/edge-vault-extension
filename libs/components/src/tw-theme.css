@@ -25,14 +25,15 @@
   --color-shadow: 168 179 200;
 
   --color-background: 255 255 255;
-  --color-background-alt: 243 246 249;
-  --color-background-alt2: 23 92 219;
-  --color-background-alt3: 22 55 146;
-  --color-background-alt4: 2 15 102;
+  --color-background-alt: 242 244 252;
+  --color-background-alt2: 7 7 168;
+  --color-background-alt3: 30 42 140;
+  --color-background-alt4: 6 0 79;
 
+  /* Edge IT Vault: royal blue #0707A8 (web vault buttons), navy #06004F on hover. */
   --color-primary-100: 224 231 251;
   --color-primary-300: 140 163 238;
-  --color-primary-600: 67 107 226;
+  --color-primary-600: 7 7 168;
   --color-primary-700: 6 0 79;
 
   --color-secondary-100: 230 233 239;
@@ -80,8 +81,8 @@
   --color-illustration-fill-primary: var(--color-white);
   --color-illustration-fill-secondary: var(--color-brand-200);
   --color-illustration-fill-tertiary: var(--color-brand-050);
-  --color-illustration-fill-accent: var(--color-teal-400);
-  --color-illustration-logo: 23 93 220;
+  --color-illustration-fill-accent: var(--color-brand-600);
+  --color-illustration-logo: 7 7 168;
 
   /* ========================================
    * NEW COLOR PALETTE (Hex format)
@@ -97,9 +98,9 @@
   --color-brand-300: #98aff0;
   --color-brand-400: #6e8aea;
   --color-brand-500: #5578e5;
-  --color-brand-600: #4a72e4;
-  --color-brand-700: #436be2;
-  --color-brand-700-rgb: 67, 107, 226;
+  --color-brand-600: #436be2;
+  --color-brand-700: #0707a8;
+  --color-brand-700-rgb: 7, 7, 168;
   --color-brand-800: #1e2a8c;
   --color-brand-900: #0f0f6b;
   --color-brand-950: #06004f;
@@ -107,7 +108,7 @@
   --color-brand-950-rgb: 6, 0, 79;
 
   /* Gray Colors */
-  --color-gray-050: #f7f9fa;
+  --color-gray-050: #f5f7fd;
   --color-gray-100: #e6ecf2;
   --color-gray-200: #d5dde8;
   --color-gray-300: #b4c2d4;
@@ -115,13 +116,13 @@
   --color-gray-400-rgb: 132, 150, 176;
   --color-gray-500: #62748e;
   --color-gray-600: #45556c;
-  --color-gray-700: #314158;
-  --color-gray-700-rgb: 49, 65, 88;
-  --color-gray-800: #1d293d;
-  --color-gray-800-rgb: 29, 41, 61;
-  --color-gray-900: #0f172b;
-  --color-gray-950: #020618;
-  --color-gray-950-rgb: 2, 6, 24;
+  --color-gray-700: #2f3566;
+  --color-gray-700-rgb: 47, 53, 102;
+  --color-gray-800: #1b1a52;
+  --color-gray-800-rgb: 27, 26, 82;
+  --color-gray-900: #100f38;
+  --color-gray-950: #070624;
+  --color-gray-950-rgb: 7, 6, 36;
 
   /* Red Colors */
   --color-red-050: #fef2f2;
@@ -494,11 +495,11 @@
   --color-transparent-hover: rgb(255 255 255 / 0.02);
   --color-shadow: 0 0 0;
 
-  --color-background: 32 39 51;
-  --color-background-alt: 18 26 39;
-  --color-background-alt2: 47 52 61;
-  --color-background-alt3: 48 57 70;
-  --color-background-alt4: 18 26 39;
+  --color-background: 23 22 74;
+  --color-background-alt: 11 10 46;
+  --color-background-alt2: 39 38 95;
+  --color-background-alt3: 39 38 95;
+  --color-background-alt4: 11 10 46;
 
   --color-primary-100: 22 20 90;
   --color-primary-300: 67 107 226;
@@ -548,7 +549,7 @@
   --color-illustration-fill-primary: var(--color-brand-100);
   --color-illustration-fill-secondary: var(--color-brand-400);
   --color-illustration-fill-tertiary: var(--color-brand-200);
-  --color-illustration-fill-accent: var(--color-teal-400);
+  --color-illustration-fill-accent: var(--color-brand-600);
   --color-illustration-logo: 255 255 255;
 
   /* ========================================
