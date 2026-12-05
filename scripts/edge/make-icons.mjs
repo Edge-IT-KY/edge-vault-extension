@@ -1,9 +1,10 @@
-// Edge IT Vault fork: regenerates every extension icon PNG from the Edge IT emblem.
+// Edge IT Vault fork: regenerates every extension icon PNG as the Edge IT Vault padlock
+// (navy tile, light-blue shackle, blue padlock body with the white Edge IT "E"; picked by Jeff 2026-12-05).
 //   node scripts/edge/make-icons.mjs
 // Needs Playwright (already a dev dependency) and an installed Edge or Chrome.
 // Variants (same file names as upstream so no code changes are needed):
-//   iconNN.png        navy tile, white emblem (unlocked)
-//   iconNN_gray.png   gray tile (logged out)
+//   iconNN.png        navy tile, padlock (unlocked)
+//   iconNN_gray.png   gray padlock (logged out)
 //   iconNN_locked.png navy tile + padlock badge
 //   berryNN.png       navy tile + notification dot
 //   *_beta.png        same art as the regular icon
@@ -20,12 +21,20 @@ const emblem = full.split(/(?=<(?:path|polygon))/).filter((_, i) => i !== 1).joi
 const NAVY = "#06004F";
 const BLUE = "#436BE2";
 const GRAY = "#8B8FA3";
+const LIGHT = "#A9BCF5";
+
+// Padlock art in the 460 x 460 tile; the E sits on the padlock body.
+function padlock(tile, shackle, body) {
+  return (
+    `<rect width="460" height="460" rx="84" fill="${tile}"/>` +
+    `<path d="M138 205V147.6a92 92 0 0 1 184 0V205" fill="none" stroke="${shackle}" stroke-width="38" stroke-linecap="round"/>` +
+    `<rect x="76.7" y="195.5" width="306.7" height="226.2" rx="42.2" fill="${body}"/>` +
+    `<g transform="translate(-31.89 236.71) scale(0.8984)" fill="#fff">${emblem}</g>`
+  );
+}
 
 function svg(kind, size) {
-  const tile = kind === "gray" ? GRAY : BLUE;
-  // Letter spans x 199-384, y 0-160 in emblem coordinates; scale it up to fill the tile.
-  const S = 1.55, tx = 230 - S * 291.5, ty = 230 - S * 80;
-  const shifted = `<rect width="460" height="460" rx="84" fill="${tile}"/><g transform="translate(${tx} ${ty}) scale(${S})" fill="#fff">${emblem}</g>`;
+  const shifted = kind === "gray" ? padlock("#5F6378", "#D0D3DE", GRAY) : padlock(NAVY, LIGHT, BLUE);
   let extra = "";
   if (kind === "locked") {
     extra = `<circle cx="352" cy="352" r="104" fill="#fff"/><g fill="${NAVY}"><rect x="304" y="338" width="96" height="70" rx="12"/><path d="M322 342v-22a30 30 0 0 1 60 0v22h-16v-22a14 14 0 0 0-28 0v22z"/></g>`;
