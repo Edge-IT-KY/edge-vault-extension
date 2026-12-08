@@ -8890,7 +8890,7 @@
     "message": "Set up a backup in case you forget your master password?"
   },
   "edgeEmergencyIntro": {
-    "message": "Your master password can't be reset. If you forget it, your vault is locked for good. Emergency access lets Edge IT get you back in, but only after a waiting period you control."
+    "message": "If you forget your master password, Edge IT can usually reset it for you. Emergency access is an extra backup: it lets Edge IT get you back in after a waiting period you control, even if your account was never set up for resets."
   },
   "edgeEmergencyPointContact": {
     "message": "Your backup contact is the Edge IT recovery account $EMAIL$. It is protected with two-step sign-in.",

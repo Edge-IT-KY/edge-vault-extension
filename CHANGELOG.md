@@ -9,6 +9,13 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.10.1 (2026-12-08)
+
+- Forgotten master passwords: Edge IT can now reset a client's master password from the Commander (Admin › Vault resets, gateway 1.46.0) using Vaultwarden's account recovery, and the client keeps their whole vault. Emergency access stays as an extra, opt-in backup.
+- Wording updated to match: the emergency access prompt in the popup no longer says the master password can't be reset; Guide 2, Guide 4 and the portal Sign in and Emergency access pages now say to call Edge IT first.
+- Admin runbook: new section 6 (turn on account recovery per organization, add the reset account as Admin, reset from the Commander, the web vault's Recover account as fallback) and test steps 11 to 12. Sections renumbered.
+- Needs a new Chrome Web Store upload for the popup wording (Jeff's go).
+
 ## 0.10.0 (2026-12-05)
 
 - New Edge IT look, matching the vault.edgeitky.com sign-in page and the Android app (0.3.0):
