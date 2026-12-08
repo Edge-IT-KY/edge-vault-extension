@@ -1,0 +1,100 @@
+# Uploads every new version to the Chrome Web Store and submits it for review (Jeff, 2026-12-08: "every time we build
+# one, we always upload it"). Runs after every successful Build on main, or by hand: Actions > Publish to Chrome Web
+# Store > Run workflow (tick "dry run" to only check). Google reviews each version; it goes live by itself once approved.
+#
+# Signs in as the Edge IT service account play-publisher@direct-album-514414-j6.iam.gserviceaccount.com (the same one
+# that publishes the Android app). Its JSON key is read from R2 edge-app-keys/android/play-service-account.json with the
+# CLOUDFLARE_API_TOKEN secret; it is never in the repo. One-time setup (Jeff): Chrome Web Store API enabled in Google
+# Cloud project direct-album-514414-j6, and that service account added in the Chrome Web Store dashboard > Account.
+# Logic and tests: tools/cws-publish.mjs, tools/cws-publish.test.mjs.
+name: Publish to Chrome Web Store
+
+on:
+  workflow_run:
+    workflows: [Build]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only check what would happen; upload nothing"
+        type: boolean
+        default: false
+
+concurrency:
+  group: chrome-web-store
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  actions: read
+
+env:
+  # Not secrets: the store item and the publisher (from the Chrome Web Store dashboard URL).
+  CWS_ITEM_ID: mjkfmlojnmdjlciehjfplbbmalfamhgm
+  CWS_PUBLISHER_ID: ""
+  CLOUDFLARE_ACCOUNT_ID: 46437450e493a939a5a899d2e086cba4
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Test the publish script
+        run: node --test tools/cws-publish.test.mjs
+      - name: Download the zips from the Build run
+        if: github.event_name == 'workflow_run'
+        uses: actions/download-artifact@v4
+        with:
+          name: edge-it-vault-zips
+          path: dist
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+      - name: Build the zips (manual run)
+        if: github.event_name != 'workflow_run'
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          node scripts/edge/package.mjs
+      - name: Find the Chrome zip and its version
+        id: zip
+        run: |
+          VERSION=$(node -p "require('./apps/browser/src/manifest.v3.json').version")
+          ZIP="dist/edge-it-vault-${VERSION}-chrome.zip"
+          if [ ! -f "$ZIP" ]; then echo "::error::$ZIP not found"; ls dist; exit 1; fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "zip=$ZIP" >> "$GITHUB_OUTPUT"
+      - name: Get the service-account key
+        id: key
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -z "$CWS_PUBLISHER_ID" ]; then
+            echo "::warning::CWS_PUBLISHER_ID is not set in this workflow yet: skipping the Chrome Web Store upload."; exit 0
+          fi
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::warning::No CLOUDFLARE_API_TOKEN secret: skipping the Chrome Web Store upload."; exit 0
+          fi
+          KEY="$RUNNER_TEMP/cws-key.json"
+          if ! npx --yes wrangler@4 r2 object get edge-app-keys/android/play-service-account.json --remote --file "$KEY" > "$RUNNER_TEMP/r2.log" 2>&1; then
+            grep -v -i "token" "$RUNNER_TEMP/r2.log" | tail -15
+            echo "::error::Could not read the service-account key from R2 (does this repo's CLOUDFLARE_API_TOKEN have read access to the edge-app-keys bucket?)"; exit 1
+          fi
+          echo "file=$KEY" >> "$GITHUB_OUTPUT"
+      - name: Upload and submit for review
+        if: steps.key.outputs.file != ''
+        env:
+          CWS_SA_KEY_FILE: ${{ steps.key.outputs.file }}
+          CWS_ZIP: ${{ steps.zip.outputs.zip }}
+          CWS_VERSION: ${{ steps.zip.outputs.version }}
+          CWS_DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: node tools/cws-publish.mjs
+      - name: Remove the key
+        if: always()
+        run: rm -f "$RUNNER_TEMP/cws-key.json"

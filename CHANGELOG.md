@@ -9,6 +9,12 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.11.1 (2026-12-08)
+
+- Every new version is now uploaded to the Chrome Web Store and submitted for review automatically (Jeff asked for this). New workflow `.github/workflows/publish-chrome.yml` runs after every successful Build on main; `tools/cws-publish.mjs` uses the Chrome Web Store API v2 as the Edge IT service account (key read from R2, never in the repo). It skips a version the store already has, never goes backwards, and replaces an older version that is still waiting for review. Google still reviews each version; it goes live by itself once approved.
+- One-time setup Jeff does: enable the Chrome Web Store API in the Google Cloud project, add the service account in the store dashboard's Account page, and give Claude the publisher ID.
+- No change to the extension itself (same code as 0.11.0).
+
 ## 0.11.0 (2026-12-08)
 
 - Automatic account recovery enrollment: right after someone signs in or unlocks with their master password, the extension enrolls them in account recovery in every organization whose "Account recovery administration" policy has automatic enrollment on and where they aren't enrolled yet. This covers people who joined before the policy was turned on (Vaultwarden itself only enrolls people when they accept an invite). Nothing is shown; failures are logged and never block sign-in or unlock. It sends the same request as the web vault's "Enroll in account recovery" (the user key encrypted with the organization's public key, plus the master password hash the server requires).
