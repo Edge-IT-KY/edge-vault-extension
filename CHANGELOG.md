@@ -9,6 +9,13 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.11.0 (2026-12-08)
+
+- Automatic account recovery enrollment: right after someone signs in or unlocks with their master password, the extension enrolls them in account recovery in every organization whose "Account recovery administration" policy has automatic enrollment on and where they aren't enrolled yet. This covers people who joined before the policy was turned on (Vaultwarden itself only enrolls people when they accept an invite). Nothing is shown; failures are logged and never block sign-in or unlock. It sends the same request as the web vault's "Enroll in account recovery" (the user key encrypted with the organization's public key, plus the master password hash the server requires).
+- Code: `libs/common/src/auth/edge-recovery-auto-enroll/` (`EdgeRecoveryAutoEnrollService`), called from the login success handler and the lock screen's master password unlock.
+- Tested: unit tests, and the built extension against a real Vaultwarden 1.37.5: a member who joined before the policy signed in, came out enrolled, and an account recovery reset of that member worked.
+- Runbook section 6: setup per organization is now just adding the reset account as Admin (gateway 1.47.0 turns the policy on by itself).
+
 ## 0.10.1 (2026-12-08)
 
 - Forgotten master passwords: Edge IT can now reset a client's master password from the Commander (Admin › Vault resets, gateway 1.46.0) using Vaultwarden's account recovery, and the client keeps their whole vault. Emergency access stays as an extra, opt-in backup.

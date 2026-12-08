@@ -1,6 +1,7 @@
 import { MockProxy, mock } from "jest-mock-extended";
 
 import { SsoLoginServiceAbstraction } from "@bitwarden/common/auth/abstractions/sso-login.service.abstraction";
+import { EdgeRecoveryAutoEnrollService } from "@bitwarden/common/auth/edge-recovery-auto-enroll";
 import { EncryptedMigrator } from "@bitwarden/common/key-management/encrypted-migrator/encrypted-migrator.abstraction";
 import { SyncService } from "@bitwarden/common/platform/sync";
 import { UserId } from "@bitwarden/common/types/guid";
@@ -45,6 +46,23 @@ describe("DefaultLoginSuccessHandlerService", () => {
   });
 
   describe("run", () => {
+    it("starts Edge IT recovery auto-enrollment with the typed master password", async () => {
+      const autoEnroll = mock<EdgeRecoveryAutoEnrollService>();
+      autoEnroll.enrollAfterPasswordEntry.mockResolvedValue([]);
+      const withEnroll = new DefaultLoginSuccessHandlerService(
+        loginEmailService,
+        ssoLoginService,
+        syncService,
+        userAsymmetricKeysRegenerationService,
+        encryptedMigrator,
+        autoEnroll,
+      );
+
+      await withEnroll.run(userId, "master-password");
+
+      expect(autoEnroll.enrollAfterPasswordEntry).toHaveBeenCalledWith(userId, "master-password");
+    });
+
     it("should call required services on successful login", async () => {
       await service.run(userId, null);
 

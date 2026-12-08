@@ -46,7 +46,7 @@
   <li>For <span class="ui">Organization name</span>, use the client's company name. For <span class="ui">Billing email</span>, use support@edgeitky.com. Billing has no effect on this server.</li>
   <li>When asked for the first collection name, type <b>Business passwords</b>. If the screen doesn't ask, create it in step 3 below.</li>
   <li>Click <span class="ui">Submit</span>. Jeff is now the organization's <span class="ui">Owner</span>.</li>
-  <li>Before inviting anyone, turn on account recovery for the organization (section 6, "One-time setup per organization"). Members only get enrolled when they join, so do this first.</li>
+  <li>Before inviting anyone, add the reset account as Admin so account recovery turns on (section 6, "One-time setup per organization"). People who join before that are still enrolled later by the extension, but doing it first covers web-only users too.</li>
 </ol>
 <div class="note"><strong>Why Edge IT stays Owner.</strong> A recovery takeover removes the locked-out user from every organization where they are not an Owner (checked in the Vaultwarden 1.37.5 source). Keeping client users as User or Manager means a takeover never touches the organization itself; you add the user back afterwards.</div>
 
@@ -93,12 +93,11 @@
 <p>This is the everyday fix when a client user forgets their master password. Edge IT sets a new master password for them and <b>everything stays</b>: their personal items, folders, attachments and their place in the company organization. It is separate from emergency access (section 5), which a user opts in to and which has a 1-day wait.</p>
 <p>It works because each enrolled member's vault key is also locked with the organization's key. An Owner or Admin can unlock it in their own browser and lock it again with the new master password. The server never sees either password. Vaultwarden 1.37.5 supports this (checked in its source: policy "Account recovery administration", needs working email, which we have).</p>
 
-<h3>One-time setup per organization</h3>
+<h3>One-time setup per organization (mostly automatic)</h3>
 <ol class="steps">
-  <li>In the Admin Console, open the client's organization and go to <span class="ui">Settings</span> &gt; <span class="ui">Policies</span>.</li>
-  <li>Click <span class="ui">Account recovery administration</span>, tick <span class="ui">Turn on</span>, and tick <span class="ui">Automatic enrollment</span> (new members are enrolled when they accept the invite and can't withdraw). Click <span class="ui">Save</span>.</li>
-  <li>Members who joined <i>before</i> the policy was on are not enrolled. Ask each one to sign in to the web vault, go to <span class="ui">Vaults</span>, open the <span class="ui">&middot;&middot;&middot;</span> menu next to the organization's name in the filter list and click <span class="ui">Enroll in account recovery</span>. In <span class="ui">Members</span>, enrolled people show a recovery badge (or the <span class="ui">Recover account</span> option in their menu).</li>
-  <li>Edge IT must stay <span class="ui">Owner</span> of the organization, and the reset account must be a confirmed <span class="ui">Admin</span> in it (invite it under <span class="ui">Members</span> as Admin, then confirm it). An Admin can't reset an Owner, so never make client users Owner.</li>
+  <li>Edge IT must stay <span class="ui">Owner</span> of the organization. Invite the reset account (Claude's vault account) under <span class="ui">Members</span> as <span class="ui">Admin</span>, then confirm it. An Admin can't reset an Owner, so never make client users Owner.</li>
+  <li>That's all you do. Within 30 minutes the vault turns on <span class="ui">Account recovery administration</span> with <span class="ui">Automatic enrollment</span> in every organization where the reset account is Admin (gateway 1.47.0). To do it at once, press <span class="ui">Turn on everywhere</span> on Commander &gt; <span class="ui">Admin</span> &gt; <span class="ui">Vault resets</span>. It only ever turns the policy on, never off. You can still do it by hand: <span class="ui">Settings</span> &gt; <span class="ui">Policies</span> &gt; <span class="ui">Account recovery administration</span>, tick <span class="ui">Turn on</span> and <span class="ui">Automatic enrollment</span>, <span class="ui">Save</span>.</li>
+  <li>People invited after that are enrolled by the vault when they accept the invite. People who joined <i>before</i> are enrolled by the Edge IT Vault extension (0.11.0 and later) the next time they sign in or unlock it with their master password; nothing is shown to them. Someone who only uses the web vault or the phone app can enroll by hand: <span class="ui">Vaults</span>, the <span class="ui">&middot;&middot;&middot;</span> menu next to the organization's name, <span class="ui">Enroll in account recovery</span>. Commander &gt; <span class="ui">Vault resets</span> shows who is <span class="ui">Enrolled</span>.</li>
 </ol>
 
 <h3>Resetting a client's master password (Commander)</h3>

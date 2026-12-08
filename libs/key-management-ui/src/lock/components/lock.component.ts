@@ -1,5 +1,5 @@
 import { CommonModule } from "@angular/common";
-import { Component, NgZone, OnDestroy, OnInit } from "@angular/core";
+import { Component, inject, NgZone, OnDestroy, OnInit } from "@angular/core";
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from "@angular/forms";
 import { Router, ActivatedRoute } from "@angular/router";
 import {
@@ -19,6 +19,7 @@ import { JslibModule } from "@bitwarden/angular/jslib.module";
 import { InternalPolicyService } from "@bitwarden/common/admin-console/abstractions/policy/policy.service.abstraction";
 import { MasterPasswordPolicyOptions } from "@bitwarden/common/admin-console/models/domain/master-password-policy-options";
 import { Account, AccountService } from "@bitwarden/common/auth/abstractions/account.service";
+import { EdgeRecoveryAutoEnrollService } from "@bitwarden/common/auth/edge-recovery-auto-enroll";
 import { LogoutService } from "@bitwarden/common/auth/logout";
 import { ForceSetPasswordReason } from "@bitwarden/common/auth/models/domain/force-set-password-reason";
 import { getUserId } from "@bitwarden/common/auth/services/account.service";
@@ -156,6 +157,11 @@ export class LockComponent implements OnInit, OnDestroy {
   defaultUnlockOptionSetForUser = false;
 
   unlockingViaBiometrics = false;
+
+  /** Edge IT: account recovery auto-enrollment (absent in tests). */
+  private readonly edgeRecoveryAutoEnroll = inject(EdgeRecoveryAutoEnrollService, {
+    optional: true,
+  });
 
   constructor(
     private accountService: AccountService,
@@ -532,6 +538,13 @@ export class LockComponent implements OnInit, OnDestroy {
       );
       return;
     }
+
+    // Edge IT: enroll in account recovery where the org turned on automatic enrollment.
+    // Runs in the background and never blocks or fails the unlock.
+    void this.edgeRecoveryAutoEnroll?.enrollAfterPasswordEntry(
+      this.activeAccount?.id,
+      event.masterPassword,
+    );
 
     await this.continueAfterSettingUserKey({
       passwordEvaluation: {
