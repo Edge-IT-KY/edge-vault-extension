@@ -15,7 +15,7 @@
 </header>
 <main>
 <h1>Edge IT Vault admin runbook</h1>
-<p class="lede">How Edge IT sets up a client company on https://vault.edgeitky.com: the company organization, the business passwords collection, inviting users, and the vault-recovery@edgeitky.com emergency contact. Start with the test plan in section 6 before the first real client.</p>
+<p class="lede">How Edge IT sets up a client company on https://vault.edgeitky.com: the company organization, the business passwords collection, inviting users, resetting a forgotten master password, and the vault-recovery@edgeitky.com emergency contact. Start with the test plan in section 7 before the first real client.</p>
 
 <table>
   <tr><th>Item</th><th>Value</th></tr>
@@ -46,6 +46,7 @@
   <li>For <span class="ui">Organization name</span>, use the client's company name. For <span class="ui">Billing email</span>, use support@edgeitky.com. Billing has no effect on this server.</li>
   <li>When asked for the first collection name, type <b>Business passwords</b>. If the screen doesn't ask, create it in step 3 below.</li>
   <li>Click <span class="ui">Submit</span>. Jeff is now the organization's <span class="ui">Owner</span>.</li>
+  <li>Before inviting anyone, turn on account recovery for the organization (section 6, "One-time setup per organization"). Members only get enrolled when they join, so do this first.</li>
 </ol>
 <div class="note"><strong>Why Edge IT stays Owner.</strong> A recovery takeover removes the locked-out user from every organization where they are not an Owner (checked in the Vaultwarden 1.37.5 source). Keeping client users as User or Manager means a takeover never touches the organization itself; you add the user back afterwards.</div>
 
@@ -88,7 +89,32 @@
   <li>Help the user sign in and change the master password at once. Re-invite them to the organization (section 4) and confirm them. Ask them to turn two-step login back on.</li>
 </ol>
 
-<h2>6. Test plan (throwaway account)</h2>
+<h2>6. Reset a forgotten master password (account recovery)</h2>
+<p>This is the everyday fix when a client user forgets their master password. Edge IT sets a new master password for them and <b>everything stays</b>: their personal items, folders, attachments and their place in the company organization. It is separate from emergency access (section 5), which a user opts in to and which has a 1-day wait.</p>
+<p>It works because each enrolled member's vault key is also locked with the organization's key. An Owner or Admin can unlock it in their own browser and lock it again with the new master password. The server never sees either password. Vaultwarden 1.37.5 supports this (checked in its source: policy "Account recovery administration", needs working email, which we have).</p>
+
+<h3>One-time setup per organization</h3>
+<ol class="steps">
+  <li>In the Admin Console, open the client's organization and go to <span class="ui">Settings</span> &gt; <span class="ui">Policies</span>.</li>
+  <li>Click <span class="ui">Account recovery administration</span>, tick <span class="ui">Turn on</span>, and tick <span class="ui">Automatic enrollment</span> (new members are enrolled when they accept the invite and can't withdraw). Click <span class="ui">Save</span>.</li>
+  <li>Members who joined <i>before</i> the policy was on are not enrolled. Ask each one to sign in to the web vault, go to <span class="ui">Vaults</span>, open the <span class="ui">&middot;&middot;&middot;</span> menu next to the organization's name in the filter list and click <span class="ui">Enroll in account recovery</span>. In <span class="ui">Members</span>, enrolled people show a recovery badge (or the <span class="ui">Recover account</span> option in their menu).</li>
+  <li>Edge IT must stay <span class="ui">Owner</span> of the organization, and the reset account must be a confirmed <span class="ui">Admin</span> in it (invite it under <span class="ui">Members</span> as Admin, then confirm it). An Admin can't reset an Owner, so never make client users Owner.</li>
+</ol>
+
+<h3>Resetting a client's master password (Commander)</h3>
+<ol class="steps">
+  <li>Verify who is calling: call back on a number you already have for them (Hudu or the client record), never the number they called from.</li>
+  <li>Open the Commander (dashboard.edgeitky.com/crm) &gt; <span class="ui">Admin</span> &gt; <span class="ui">Vault resets</span>. If you signed in more than 15 minutes ago, it asks you to sign in again first.</li>
+  <li>Find the client's organization and the person. Only people marked <span class="ui">Enrolled</span> and <span class="ui">Confirmed</span> have a <span class="ui">Reset password</span> button.</li>
+  <li>Click <span class="ui">Reset password</span>. Write how you checked it was them, type their email address, and tick <span class="ui">Also reset their two-step login</span> only if they lost their phone. Click <span class="ui">Reset master password</span>.</li>
+  <li>The Commander shows a one-time password (four groups of five characters) once. Read it to them by phone, never by email, text or ticket. It is not saved anywhere; closing the box clears it.</li>
+  <li>The vault emails them that their master password was changed and signs them out on every device. They sign in at vault.edgeitky.com with the one-time password and change it at once (<span class="ui">Settings</span> &gt; <span class="ui">Security</span> &gt; <span class="ui">Master password</span>). If two-step login was reset, they set it up again.</li>
+  <li>The Commander logs every reset (organization, person, how you checked). Add a line to the NetLock ticket too.</li>
+</ol>
+<div class="note"><strong>Behind the button.</strong> The Commander asks the Edge IT AI gateway, which asks the vault relay on the vault server to do the reset as the <b>reset account</b>. That account must be <span class="ui">Admin</span> (or Owner) in every client organization; add it under <span class="ui">Members</span> when you create the organization. Its sign-in key lives on the vault server and its master password only in Commander &gt; Admin &gt; AI gateway &gt; Vault. No AI can start a reset or see the new password. The web vault's own <span class="ui">Members</span> &gt; <span class="ui">&middot;&middot;&middot;</span> &gt; <span class="ui">Recover account</span> does the same thing if the Commander is down.</div>
+<div class="note"><strong>What it can't do.</strong> It only works for members who are enrolled and confirmed in a client organization with the policy on. A user who was never enrolled can only be helped by emergency access (if they set it up), or by deleting and re-inviting the account, which loses their personal items (the company's Business passwords stay, since the organization owns them).</div>
+
+<h2>7. Test plan (throwaway account)</h2>
 <p>Run this once before the first client, and again after any Vaultwarden upgrade. Use a plus address on Jeff's mailbox so the emails land somewhere you can read, for example <b>jeff+vaulttest1@edgeitky.com</b> (Exchange Online plus addressing; if the email doesn't arrive, use a spare mailbox instead).</p>
 <table>
   <tr><th>#</th><th>Step</th><th>Pass if</th></tr>
@@ -102,16 +128,19 @@
   <tr><td>8</td><td>Request again. As the test user, click <span class="ui">Approve</span> (skips the wait).</td><td>Takeover appears for vault-recovery.</td></tr>
   <tr><td>9</td><td>Take over and set a new temporary master password.</td><td>Test user signs in with it, without two-step login, and is no longer in Edge IT Test. Personal items are still there.</td></tr>
   <tr><td>10</td><td>Re-invite and confirm the test user.</td><td>Business passwords is visible again.</td></tr>
-  <tr><td>11</td><td>Clean up: delete the test user in the admin panel, then the test organization.</td><td>Done by Jeff (deletions are his call).</td></tr>
+  <tr><td>11</td><td>Turn on <span class="ui">Account recovery administration</span> with automatic enrollment (section 6). Invite a second throwaway address, accept and confirm it, and add one personal item as that user.</td><td>The new member shows as enrolled.</td></tr>
+  <tr><td>12</td><td>In the Commander, <span class="ui">Admin</span> &gt; <span class="ui">Vault resets</span>, reset the second user's master password.</td><td>User gets the "master password changed" email, is signed out, signs in with the new password, and still sees their personal item and Business passwords.</td></tr>
+  <tr><td>13</td><td>Clean up: delete the test user in the admin panel, then the test organization.</td><td>Done by Jeff (deletions are his call).</td></tr>
 </table>
 
-<h2>7. Points still to verify</h2>
+<h2>8. Points still to verify</h2>
 <table>
   <tr><th>Point</th><th>What we know</th><th>Checked by</th></tr>
   <tr><td>Does emergency access need a premium flag?</td><td>Likely not. Vaultwarden 1.37.5 reports every user as premium and the emergency access code has no premium check (read in the source). Still not seen in the live web vault.</td><td>Test step 5</td></tr>
   <tr><td>Invitation emails vs admin panel link</td><td>SMTP is set up, so organization invites send an email with the join link; the admin panel's Invite User sends an account invite only. Not yet seen end to end.</td><td>Test steps 2 and 3</td></tr>
   <tr><td>Microsoft sign-in for client staff</td><td>The Entra app is single-tenant (edgeitky.com), so client users in their own Microsoft 365 tenants use email + master password for now.</td><td>Open decision</td></tr>
   <tr><td>Wait time</td><td>Guide 4 tells clients 1 day (24 hours). Confirmed by Jeff 2026-12-04.</td><td>Jeff</td></tr>
+  <tr><td>Account recovery in the bundled web vault</td><td>The server side is in 1.37.5 (policy, enrollment, recover-account, email). The menu labels and whether the dialog offers a two-step reset depend on the bundled web vault version.</td><td>Test steps 11 and 12</td></tr>
   <tr><td>Exact button names</td><td>Labels come from the web vault bundled with 1.37.5 and may differ slightly from this runbook.</td><td>First real run</td></tr>
 </table>
 </main>
