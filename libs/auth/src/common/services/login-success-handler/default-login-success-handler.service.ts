@@ -1,4 +1,5 @@
 import { SsoLoginServiceAbstraction } from "@bitwarden/common/auth/abstractions/sso-login.service.abstraction";
+import { EdgeRecoveryAutoEnrollService } from "@bitwarden/common/auth/edge-recovery-auto-enroll";
 import { EncryptedMigrator } from "@bitwarden/common/key-management/encrypted-migrator/encrypted-migrator.abstraction";
 import { SyncService } from "@bitwarden/common/platform/sync";
 import { UserId } from "@bitwarden/common/types/guid";
@@ -14,6 +15,7 @@ export class DefaultLoginSuccessHandlerService implements LoginSuccessHandlerSer
     private syncService: SyncService,
     private userAsymmetricKeysRegenerationService: UserAsymmetricKeysRegenerationService,
     private encryptedMigrator: EncryptedMigrator,
+    private edgeRecoveryAutoEnroll?: EdgeRecoveryAutoEnrollService,
   ) {}
 
   async run(userId: UserId, masterPassword: string | null): Promise<void> {
@@ -25,6 +27,10 @@ export class DefaultLoginSuccessHandlerService implements LoginSuccessHandlerSer
     } catch {
       // Don't block login success on migration failure
     }
+
+    // Edge IT: enroll in account recovery where the org turned on automatic enrollment.
+    // Runs in the background and never blocks or fails the sign-in.
+    void this.edgeRecoveryAutoEnroll?.enrollAfterPasswordEntry(userId, masterPassword);
 
     const ssoLoginEmail = await this.ssoLoginService.getSsoEmail();
     if (ssoLoginEmail) {

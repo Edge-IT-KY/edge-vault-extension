@@ -122,6 +122,7 @@ import {
   DeepLinkRedirectService,
   NoopDeepLinkRedirectService,
 } from "@bitwarden/common/auth/deep-link-redirect";
+import { EdgeRecoveryAutoEnrollService } from "@bitwarden/common/auth/edge-recovery-auto-enroll";
 import { DefaultLogoutService, LogoutReason, LogoutService } from "@bitwarden/common/auth/logout";
 import {
   NoopOrganizationInviteService,
@@ -1461,6 +1462,21 @@ const safeProviders: SafeProvider[] = [
     ],
   }),
   safeProvider({
+    provide: EdgeRecoveryAutoEnrollService,
+    useClass: EdgeRecoveryAutoEnrollService,
+    deps: [
+      OrganizationServiceAbstraction,
+      PolicyServiceAbstraction,
+      OrganizationApiServiceAbstraction,
+      OrganizationUserApiService,
+      KeyService,
+      EncryptService,
+      KdfConfigService,
+      MasterPasswordServiceAbstraction,
+      LogService,
+    ],
+  }),
+  safeProvider({
     provide: ProviderServiceAbstraction,
     useClass: ProviderService,
     deps: [StateProvider],
@@ -2048,6 +2064,7 @@ const safeProviders: SafeProvider[] = [
       SyncService,
       UserAsymmetricKeysRegenerationService,
       EncryptedMigrator,
+      EdgeRecoveryAutoEnrollService,
     ],
   }),
   safeProvider({
