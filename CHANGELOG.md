@@ -9,10 +9,16 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.11.2 (2026-12-09)
+
+- Automatic Chrome Web Store upload switched on: the store publisher ID (3c58abd9-80e2-4b54-9820-aa4d6dcb6360, from the dashboard address Jeff sent) is now set in `publish-chrome.yml`. This release is the first one the workflow uploads and submits by itself.
+- The service account box lives under the dashboard's **Settings** page, not Account.
+- No change to the extension itself (same code as 0.11.0).
+
 ## 0.11.1 (2026-12-08)
 
 - Every new version is now uploaded to the Chrome Web Store and submitted for review automatically (Jeff asked for this). New workflow `.github/workflows/publish-chrome.yml` runs after every successful Build on main; `tools/cws-publish.mjs` uses the Chrome Web Store API v2 as the Edge IT service account (key read from R2, never in the repo). It skips a version the store already has, never goes backwards, and replaces an older version that is still waiting for review. Google still reviews each version; it goes live by itself once approved.
-- One-time setup Jeff does: enable the Chrome Web Store API in the Google Cloud project, add the service account in the store dashboard's Account page, and give Claude the publisher ID.
+- One-time setup Jeff does: enable the Chrome Web Store API in the Google Cloud project, add the service account in the store dashboard (Settings page), and give Claude the publisher ID.
 - No change to the extension itself (same code as 0.11.0).
 
 ## 0.11.0 (2026-12-08)
