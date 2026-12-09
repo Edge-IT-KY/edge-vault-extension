@@ -32,7 +32,7 @@ permissions:
 env:
   # Not secrets: the store item and the publisher (from the Chrome Web Store dashboard URL).
   CWS_ITEM_ID: mjkfmlojnmdjlciehjfplbbmalfamhgm
-  CWS_PUBLISHER_ID: ""
+  CWS_PUBLISHER_ID: "3c58abd9-80e2-4b54-9820-aa4d6dcb6360"
   CLOUDFLARE_ACCOUNT_ID: 46437450e493a939a5a899d2e086cba4
 
 jobs:
