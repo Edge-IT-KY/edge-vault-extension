@@ -270,10 +270,10 @@
     "message": "Add identity"
   },
   "unlockVaultMenu": {
-    "message": "Unlock your vault"
+    "message": "Edge IT Vault is locked: unlock to fill"
   },
   "loginToVaultMenu": {
-    "message": "Log in to your vault"
+    "message": "Signed out of Edge IT Vault: log in to fill"
   },
   "autoFillInfo": {
     "message": "There are no logins available to auto-fill for the current browser tab."
@@ -5110,19 +5110,19 @@
     "description": "Page title in overlay"
   },
   "unlockYourAccountToViewMatchingLogins": {
-    "message": "Unlock your account to view matching logins",
+    "message": "Edge IT Vault is locked. Enter your master password to see your saved logins.",
     "description": "Text to display in overlay when the account is locked."
   },
   "unlockYourAccountToViewAutofillSuggestions": {
-    "message": "Unlock your account to view autofill suggestions",
+    "message": "Edge IT Vault is locked. Enter your master password to see your saved logins.",
     "description": "Text to display in overlay when the account is locked."
   },
   "unlockAccount": {
-    "message": "Unlock account",
+    "message": "Unlock Edge IT Vault",
     "description": "Button text to display in overlay when the account is locked."
   },
   "unlockAccountAria": {
-    "message": "Unlock your account, opens in a new window",
+    "message": "Unlock Edge IT Vault with your master password, opens in a new window",
     "description": "Screen reader text (aria-label) for unlock account button in overlay"
   },
   "totpCodeAria": {
@@ -5142,7 +5142,7 @@
     "description": "Screen reader text for when a login item is focused where a partial username is displayed. SR will announce this phrase before reading the text of the partial username"
   },
   "noItemsToShow": {
-    "message": "No items to show",
+    "message": "No saved logins for this site",
     "description": "Text to show in overlay if there are no matching items"
   },
   "newItem": {

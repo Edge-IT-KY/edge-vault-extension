@@ -9,6 +9,14 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.11.3 (2026-12-12)
+
+- Clearer message when the vault is locked (Jeff asked for this). The autofill menu that drops down from a login field now says "Edge IT Vault is locked. Enter your master password to see your saved logins." with an **Unlock Edge IT Vault** button, instead of "Unlock your account to view autofill suggestions" / "Unlock account". The button opens the extension so people can enter their master password.
+- Right-click menu: when locked, the Autofill entry says "Edge IT Vault is locked: unlock to fill"; when signed out, "Signed out of Edge IT Vault: log in to fill".
+- When the vault is unlocked and nothing matches the site, the menu says "No saved logins for this site" (was "No items to show"), so the two cases can't be confused. The locked state never lists items or shows the no-logins message (it never did: the locked menu is a separate screen).
+- Signed out completely: the extension does not run on web pages at all (upstream design), so the drop-down menu does not appear; the toolbar icon shows the signed-out state and the right-click menu says to log in.
+- English (en, en_GB, en_IN) text only; no code change.
+
 ## 0.11.2 (2026-12-09)
 
 - Automatic Chrome Web Store upload switched on: the store publisher ID (3c58abd9-80e2-4b54-9820-aa4d6dcb6360, from the dashboard address Jeff sent) is now set in `publish-chrome.yml`. This release is the first one the workflow uploads and submits by itself.
