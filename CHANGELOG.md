@@ -9,6 +9,11 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.11.4 (2026-12-13)
+
+- Locked message in the autofill menu reformatted (Jeff asked for this): a bold heading "Edge IT Vault is locked" with a smaller grey line under it, "Enter your master password to see your logins.", then the **Unlock Edge IT Vault** button. Before, it was one long 16px sentence that wrapped across three or four lines in narrow login fields.
+- Code: optional `title` on `InlineMenuPrompt` (`content/components/inline-menu/prompt.ts`), new string `edgeVaultLockedTitle`, same layout in the non-Lit fallback (`list.scss`).
+
 ## 0.11.3 (2026-12-12)
 
 - Clearer message when the vault is locked (Jeff asked for this). The autofill menu that drops down from a login field now says "Edge IT Vault is locked. Enter your master password to see your saved logins." with an **Unlock Edge IT Vault** button, instead of "Unlock your account to view autofill suggestions" / "Unlock account". The button opens the extension so people can enter their master password.

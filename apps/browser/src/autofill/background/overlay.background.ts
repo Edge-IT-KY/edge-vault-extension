@@ -2697,6 +2697,7 @@ export class OverlayBackground implements OverlayBackgroundInterface {
         "authenticating",
         "cardNumberEndsWith",
         "fillCredentialsFor",
+        "edgeVaultLockedTitle",
         "fillGeneratedPassword",
         "fillVerificationCode",
         "fillVerificationCodeAria",

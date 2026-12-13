@@ -162,6 +162,7 @@ const overlayPagesTranslations = {
   locale: "en",
   opensInANewWindow: "opensInANewWindow",
   toggleBitwardenVaultOverlay: "toggleBitwardenVaultOverlay",
+  edgeVaultLockedTitle: "edgeVaultLockedTitle",
   unlockYourAccountToViewAutofillSuggestions: "unlockYourAccountToViewAutofillSuggestions",
   unlockAccount: "unlockAccount",
   fillCredentialsFor: "fillCredentialsFor",
