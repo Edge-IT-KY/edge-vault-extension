@@ -620,3 +620,17 @@ body * {
     transition: none !important;
   }
 }
+
+// Edge IT: locked state shows a bold heading above the explanation.
+.locked-inline-menu {
+  .locked-inline-menu-title {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+  }
+
+  .locked-inline-menu-text {
+    display: block;
+    font-size: 1.3rem;
+  }
+}

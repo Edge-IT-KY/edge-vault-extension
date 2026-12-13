@@ -2315,7 +2315,16 @@ exports[`AutofillInlineMenuList initAutofillInlineMenuList the locked inline men
     class="locked-inline-menu inline-menu-list-message"
     id="locked-inline-menu-description"
   >
-    unlockYourAccountToViewAutofillSuggestions
+    <strong
+      class="locked-inline-menu-title"
+    >
+      edgeVaultLockedTitle
+    </strong>
+    <span
+      class="locked-inline-menu-text"
+    >
+      unlockYourAccountToViewAutofillSuggestions
+    </span>
   </div>
   <div
     class="inline-menu-list-button-container"

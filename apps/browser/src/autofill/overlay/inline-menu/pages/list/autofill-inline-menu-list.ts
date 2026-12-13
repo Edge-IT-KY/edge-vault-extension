@@ -177,6 +177,7 @@ export class AutofillInlineMenuList extends AutofillInlineMenuPageElement {
     if (this.useLitComponents) {
       this.renderLit(
         InlineMenuPrompt({
+          title: this.getTranslation("edgeVaultLockedTitle"),
           message: this.getTranslation("unlockYourAccountToViewAutofillSuggestions"),
           actionText: this.getTranslation("unlockAccount"),
           i18n: { actionAria: this.getTranslation("unlockAccountAria") },
@@ -193,9 +194,13 @@ export class AutofillInlineMenuList extends AutofillInlineMenuPageElement {
     const lockedInlineMenu = globalThis.document.createElement("div");
     lockedInlineMenu.id = "locked-inline-menu-description";
     lockedInlineMenu.classList.add("locked-inline-menu", "inline-menu-list-message");
-    lockedInlineMenu.textContent = this.getTranslation(
-      "unlockYourAccountToViewAutofillSuggestions",
-    );
+    const lockedTitle = globalThis.document.createElement("strong");
+    lockedTitle.classList.add("locked-inline-menu-title");
+    lockedTitle.textContent = this.getTranslation("edgeVaultLockedTitle");
+    const lockedText = globalThis.document.createElement("span");
+    lockedText.classList.add("locked-inline-menu-text");
+    lockedText.textContent = this.getTranslation("unlockYourAccountToViewAutofillSuggestions");
+    lockedInlineMenu.append(lockedTitle, lockedText);
 
     const unlockButtonElement = globalThis.document.createElement("button");
     unlockButtonElement.id = "unlock-button";

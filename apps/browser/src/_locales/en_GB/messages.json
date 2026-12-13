@@ -5113,8 +5113,12 @@
     "message": "Edge IT Vault is locked. Enter your master password to see your saved logins.",
     "description": "Text to display in overlay when the account is locked."
   },
+  "edgeVaultLockedTitle": {
+    "message": "Edge IT Vault is locked",
+    "description": "Edge IT: heading in the autofill menu when the vault is locked."
+  },
   "unlockYourAccountToViewAutofillSuggestions": {
-    "message": "Edge IT Vault is locked. Enter your master password to see your saved logins.",
+    "message": "Enter your master password to see your logins.",
     "description": "Text to display in overlay when the account is locked."
   },
   "unlockAccount": {
