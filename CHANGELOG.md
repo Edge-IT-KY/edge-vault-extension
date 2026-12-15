@@ -9,6 +9,11 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.11.5 (2026-12-15)
+
+- New `PRIVACY-IOS.md`: privacy policy for the Edge IT Vault iPhone and iPad app, linked from its App Store listing (https://github.com/Edge-IT-KY/edge-vault-extension/blob/main/PRIVACY-IOS.md). Same practices as Android; iOS AutoFill, Face ID/Touch ID, camera (QR codes and payment cards) and Apple push notifications described.
+- No change to the extension itself (same code as 0.11.4).
+
 ## 0.11.4 (2026-12-13)
 
 - Locked message in the autofill menu reformatted (Jeff asked for this): a bold heading "Edge IT Vault is locked" with a smaller grey line under it, "Enter your master password to see your logins.", then the **Unlock Edge IT Vault** button. Before, it was one long 16px sentence that wrapped across three or four lines in narrow login fields.
