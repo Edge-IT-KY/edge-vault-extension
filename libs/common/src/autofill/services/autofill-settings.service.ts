@@ -71,7 +71,8 @@ const SHOW_INLINE_MENU_IDENTITIES = new UserKeyDefinition(
   AUTOFILL_SETTINGS_DISK,
   "showInlineMenuIdentities",
   {
-    deserializer: (value: boolean) => value ?? true,
+    // Edge IT: off unless the user turns it on, so the vault menu stays on sign-in boxes.
+    deserializer: (value: boolean) => value ?? false,
     clearOn: [],
   },
 );
@@ -80,7 +81,8 @@ const SHOW_INLINE_MENU_CARDS = new UserKeyDefinition(
   AUTOFILL_SETTINGS_DISK,
   "showInlineMenuCards",
   {
-    deserializer: (value: boolean) => value ?? true,
+    // Edge IT: off unless the user turns it on, so the vault menu stays on sign-in boxes.
+    deserializer: (value: boolean) => value ?? false,
     clearOn: [],
   },
 );
@@ -299,12 +301,12 @@ export class AutofillSettingsService implements AutofillSettingsServiceAbstracti
 
     this.showInlineMenuIdentitiesState = this.stateProvider.getActive(SHOW_INLINE_MENU_IDENTITIES);
     this.showInlineMenuIdentities$ = this.showInlineMenuIdentitiesState.state$.pipe(
-      map((x) => x ?? true),
+      map((x) => x ?? false),
     );
 
     this.showInlineMenuCardsState = this.stateProvider.getActive(SHOW_INLINE_MENU_CARDS);
     this.showInlineMenuCards$ = combineLatest([
-      this.showInlineMenuCardsState.state$.pipe(map((x) => x ?? true)),
+      this.showInlineMenuCardsState.state$.pipe(map((x) => x ?? false)),
       this.restrictedItemTypesService.restricted$,
     ]).pipe(
       map(

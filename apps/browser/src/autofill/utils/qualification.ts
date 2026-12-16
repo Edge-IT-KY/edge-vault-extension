@@ -295,3 +295,70 @@ export function isAmbiguousFieldNonLogin(
 
   return anyFieldInFormMatches(field, pageDetails, keywords);
 }
+
+const oneTimeCodeFieldTypes = new Set(["text", "tel", "number"]);
+
+/**
+ * Edge IT: true when the field's wording says it is a postal, promo or card code rather than a
+ * one-time sign-in code (e.g. a checkout's "Card security code" box).
+ *
+ * @param field - The field to check.
+ */
+export function isNotOneTimeCodeField(field: AutofillField): boolean {
+  return (
+    fieldContainsKeyword(field, AutoFillConstants.NotOneTimeCodeKeywords) ||
+    fieldContainsKeyword(
+      field,
+      AutoFillConstants.NotOneTimeCodeTokens,
+      KeywordMatchMode.MatchesToken,
+    )
+  );
+}
+
+/**
+ * Edge IT: catches one-time code boxes that the stock TOTP keyword list misses. A field counts
+ * when it is a text, tel or number box, is not a recovery/postal/promo/card code, and either
+ * - names itself with a whole-word abbreviation (`otc`, `otp`, `2fa`, `mfa`), as Microsoft's
+ *   sign-in code box does (`name="otc"`), or
+ * - says "code", "pin" or "passcode" as a whole word and is code-sized: a phone/number keypad
+ *   box or a max length of 4 to 10 characters.
+ *
+ * @param field - The field to check.
+ */
+export function isLikelyOneTimeCodeField(field: AutofillField): boolean {
+  if (field.type && !oneTimeCodeFieldTypes.has(field.type)) {
+    return false;
+  }
+
+  if (
+    fieldContainsKeyword(field, AutoFillConstants.RecoveryCodeFieldNames) ||
+    isNotOneTimeCodeField(field)
+  ) {
+    return false;
+  }
+
+  if (
+    fieldContainsKeyword(
+      field,
+      AutoFillConstants.AbbreviatedTotpFieldNames,
+      KeywordMatchMode.MatchesToken,
+    )
+  ) {
+    return true;
+  }
+
+  if (
+    !fieldContainsKeyword(
+      field,
+      AutoFillConstants.OneTimeCodeShapeTokens,
+      KeywordMatchMode.MatchesToken,
+    )
+  ) {
+    return false;
+  }
+
+  const maxLength = field.maxLength;
+  const isCodeSized = maxLength != null && maxLength >= 4 && maxLength <= 10;
+
+  return field.type === "tel" || field.type === "number" || isCodeSized;
+}

@@ -141,6 +141,58 @@ export class AutoFillConstants {
     ...AutoFillConstants.AbbreviatedTotpFieldNames,
   ];
 
+  /**
+   * Edge IT: words that, together with a code-sized box, mark a one-time code field that the
+   * stock keyword list misses (e.g. a plain "Code" box on Microsoft's sign-in code page).
+   * Matched as whole words.
+   */
+  static readonly OneTimeCodeShapeTokens: string[] = ["code", "pin", "passcode"];
+
+  /**
+   * Edge IT: wording that rules a field out as a one-time code (postal, promo and card codes).
+   * Matched anywhere in the field's words.
+   */
+  static readonly NotOneTimeCodeKeywords: string[] = [
+    "postal",
+    "postcode",
+    "zipcode",
+    "promo",
+    "coupon",
+    "discount",
+    "voucher",
+    "referral",
+    "invitation",
+    "giftcard",
+    "creditcard",
+    "cardnumber",
+    "cardsecurity",
+    "cardverification",
+    "cvv",
+    "cvc",
+    "captcha",
+  ];
+
+  /**
+   * Edge IT: short words that rule a field out as a one-time code. Matched as whole words only,
+   * so "zip" does not knock out "zipper" and "card" does not knock out "discard".
+   */
+  static readonly NotOneTimeCodeTokens: string[] = [
+    "zip",
+    "gift",
+    "card",
+    "csc",
+    "cc",
+    "invite",
+    "country",
+    "area",
+    "dial",
+    "tax",
+    "sort",
+    "swift",
+    "routing",
+    "search",
+  ];
+
   static readonly SearchFieldNames: string[] = ["search", "query", "find", "go"];
 
   static readonly NewEmailFieldKeywords: string[] = [

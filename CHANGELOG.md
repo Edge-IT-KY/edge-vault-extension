@@ -9,6 +9,15 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.12.0 (2026-12-16)
+
+Autofill fixes after Jeff reported glitches in Chrome (codes not filling, the menu popping up on boxes that are not sign-in boxes).
+
+- **Sign-in codes:** the Edge IT Vault menu now offers "Fill verification code" on code boxes it used to skip, such as Microsoft's sign-in code page (`name="otc"`, placeholder "Code") and plain "Code"/"PIN" boxes sized for a code (4 to 10 characters or a number keypad). Filling from the menu, right-click or the popup uses the same rules. Card security codes, zip/postal, promo, coupon and recovery codes are excluded.
+- **Fewer popups:** identity and card suggestions are now off by default, so the menu no longer opens on newsletter email boxes, address, name, phone or card boxes. Anyone who wants them can switch them back on under Settings > Autofill ("Display identities as suggestions", "Display cards as suggestions"). Sign-up forms still get the password generator on the new-password box.
+- A card security code box is no longer mistaken for a sign-in code box.
+- Code: `isLikelyOneTimeCodeField` / `isNotOneTimeCodeField` in `autofill/utils/qualification.ts`; defaults in `autofill-settings.service.ts` and `autofill-overlay-content.service.ts`. Internal fill-assist sentinel URL restored to the upstream value (never fetched; fixes three unit tests).
+
 ## 0.11.5 (2026-12-15)
 
 - New `PRIVACY-IOS.md`: privacy policy for the Edge IT Vault iPhone and iPad app, linked from its App Store listing (https://github.com/Edge-IT-KY/edge-vault-extension/blob/main/PRIVACY-IOS.md). Same practices as Android; iOS AutoFill, Face ID/Touch ID, camera (QR codes and payment cards) and Apple push notifications described.

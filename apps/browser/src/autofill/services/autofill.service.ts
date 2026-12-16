@@ -60,6 +60,7 @@ import AutofillScript from "../models/autofill-script";
 import { AUTOFILL_DENIED, FillOccurred, FillResult } from "../types/fill-result";
 import {
   fieldContainsKeyword,
+  isLikelyOneTimeCodeField,
   isNonLoginUsernameField,
   KeywordMatchMode,
 } from "../utils/qualification";
@@ -1210,6 +1211,9 @@ export default class AutofillService implements AutofillServiceInterface {
             KeywordMatchMode.MatchesToken,
           );
 
+        // Edge IT: code-sized "code"/"pin"/"digit" boxes, matching what the inline menu offers.
+        const isShapedTotpField = isTotpCandidate && isLikelyOneTimeCodeField(field);
+
         const maybeTotpField =
           isTotpCandidate && fieldContainsKeyword(field, AutoFillConstants.AmbiguousTotpFieldNames);
 
@@ -1234,6 +1238,7 @@ export default class AutofillService implements AutofillServiceInterface {
             usernames.set(field.opid, field);
             return;
           case isAbbreviatedTotpField:
+          case isShapedTotpField:
             totps.push(field);
             return;
           case maybeUsernameField:

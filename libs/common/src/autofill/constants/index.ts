@@ -191,7 +191,9 @@ export const SHADOW_ROOT_CANDIDATE_NODE_NAMES = Object.freeze(
  * value to LEGACY_DEFAULT_FILL_ASSIST_RULES_URLS below — otherwise existing
  * "Default" policies silently flip to "Custom" pointing at the retired URL.
  */
-export const DEFAULT_FILL_ASSIST_RULES_URL = "https://edgeitky.com/contact";
+// Edge IT: internal sentinel only (never shown or fetched); keep the upstream value so saved
+// "Default" policies keep resolving to server config.
+export const DEFAULT_FILL_ASSIST_RULES_URL = "https://fillassist.bitwarden.com";
 
 /**
  * Historical values of DEFAULT_FILL_ASSIST_RULES_URL. Policies saved before
