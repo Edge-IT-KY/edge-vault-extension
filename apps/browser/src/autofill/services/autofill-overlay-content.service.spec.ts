@@ -82,9 +82,15 @@ describe("AutofillOverlayContentService", () => {
     autofillInit.init();
     autofillOverlayContentService["showInlineMenuCards"] = true;
     autofillOverlayContentService["showInlineMenuIdentities"] = true;
+    // Edge IT: identity and card suggestions default to off; these tests cover them switched on.
     sendExtensionMessageSpy = jest
       .spyOn(autofillOverlayContentService as any, "sendExtensionMessage")
-      .mockResolvedValue(undefined);
+      .mockImplementation(async (command: string) =>
+        command === "getInlineMenuCardsVisibility" ||
+        command === "getInlineMenuIdentitiesVisibility"
+          ? true
+          : undefined,
+      );
     Object.defineProperty(document, "readyState", {
       value: defaultWindowReadyState,
       writable: true,

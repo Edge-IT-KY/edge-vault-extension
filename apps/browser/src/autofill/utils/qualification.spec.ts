@@ -10,6 +10,8 @@ import {
   formContainsKeyword,
   isNonLoginUsernameField,
   isAmbiguousFieldNonLogin,
+  isLikelyOneTimeCodeField,
+  isNotOneTimeCodeField,
   KeywordMatchMode,
 } from "./qualification";
 
@@ -484,5 +486,57 @@ describe("isAmbiguousFieldNonLogin", () => {
     });
 
     expect(isAmbiguousFieldNonLogin(field, pageDetails)).toBe(false);
+  });
+});
+
+describe("Edge IT one-time code detection", () => {
+  const codeField = (overrides = {}) =>
+    neutralField({ htmlID: "", htmlName: "", type: "text", maxLength: 999, ...overrides });
+
+  it("accepts Microsoft's sign-in code box (name otc, placeholder Code)", () => {
+    const field = codeField({
+      htmlID: "idTxtBx_SAOTCC_OTC",
+      htmlName: "otc",
+      type: "tel",
+      placeholder: "Code",
+      "label-aria": "Code",
+      autoCompleteType: "off",
+    });
+
+    expect(isLikelyOneTimeCodeField(field)).toBe(true);
+  });
+
+  it("accepts a plain code box with a code-sized max length", () => {
+    expect(isLikelyOneTimeCodeField(codeField({ htmlName: "code", maxLength: 6 }))).toBe(true);
+  });
+
+  it("accepts a code box with a number keypad", () => {
+    expect(isLikelyOneTimeCodeField(codeField({ htmlName: "pin", type: "number" }))).toBe(true);
+  });
+
+  it("rejects a plain code box with no size or keypad hint", () => {
+    expect(isLikelyOneTimeCodeField(codeField({ htmlName: "code" }))).toBe(false);
+  });
+
+  it.each([
+    ["zip code", { htmlName: "zipcode", maxLength: 5 }],
+    ["postal code", { htmlName: "postal_code", maxLength: 6 }],
+    ["promo code", { htmlName: "promo_code", maxLength: 8 }],
+    ["card security code", { htmlName: "cc-csc", "label-left": "Card security code", type: "tel" }],
+    ["recovery code", { htmlName: "recovery_code", maxLength: 8 }],
+  ])("rejects a %s box", (_, overrides) => {
+    expect(isLikelyOneTimeCodeField(codeField(overrides))).toBe(false);
+  });
+
+  it("rejects password and email boxes", () => {
+    expect(isLikelyOneTimeCodeField(codeField({ htmlName: "otp", type: "password" }))).toBe(false);
+    expect(isLikelyOneTimeCodeField(codeField({ htmlName: "otp", type: "email" }))).toBe(false);
+  });
+
+  it("does not knock out words that merely contain a short excluded word", () => {
+    const field = codeField({ htmlName: "code", htmlClass: "discard-area-text", maxLength: 6 });
+
+    expect(isNotOneTimeCodeField(field)).toBe(false);
+    expect(isLikelyOneTimeCodeField(field)).toBe(true);
   });
 });

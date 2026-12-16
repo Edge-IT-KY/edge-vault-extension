@@ -6,6 +6,8 @@ import {
   getSubmitButtonKeywordsSet,
   isNonLoginUsernameField,
   isAmbiguousFieldNonLogin,
+  isLikelyOneTimeCodeField,
+  isNotOneTimeCodeField,
   KeywordMatchMode,
 } from "../utils/qualification";
 
@@ -1177,9 +1179,19 @@ export class InlineMenuFieldQualificationService implements InlineMenuFieldQuali
       return true;
     }
 
+    // Edge IT: a checkout's "Card security code" (or a postal/promo code) is not a sign-in code.
+    if (
+      this.isExcludedFieldType(field, this.excludedAutofillFieldTypesSet) ||
+      isNotOneTimeCodeField(field)
+    ) {
+      return false;
+    }
+
+    // Edge IT: also accept code boxes the stock keyword list misses (Microsoft's "otc" box,
+    // plain "Code" boxes), so the vault menu offers the code there.
     return (
-      !this.isExcludedFieldType(field, this.excludedAutofillFieldTypesSet) &&
-      fieldContainsKeyword(field, AutoFillConstants.TotpFieldNames)
+      fieldContainsKeyword(field, AutoFillConstants.TotpFieldNames) ||
+      isLikelyOneTimeCodeField(field)
     );
   };
 

@@ -1228,6 +1228,16 @@ export class AutofillOverlayContentService implements AutofillOverlayContentServ
         pageDetails,
       )
     ) {
+      // Edge IT: with identity suggestions off, a lone email/name box on a sign-up or newsletter
+      // form has nothing useful to offer, so only password boxes keep the menu (generator).
+      if (
+        !this.showInlineMenuIdentities &&
+        !this.inlineMenuFieldQualificationService.isNewPasswordField(autofillFieldData) &&
+        !this.inlineMenuFieldQualificationService.isUpdateCurrentPasswordField(autofillFieldData)
+      ) {
+        return true;
+      }
+
       this.setQualifiedAccountCreationFillType(autofillFieldData);
       return false;
     }
@@ -1509,26 +1519,26 @@ export class AutofillOverlayContentService implements AutofillOverlayContentServ
 
   /**
    * Queries the background script for the autofill inline menu's Cards visibility setting.
-   * If the setting is not found, a default value of true will be used
+   * If the setting is not found, a default value of false will be used (Edge IT default)
    * @private
    */
   private async getInlineMenuCardsVisibility() {
     const inlineMenuCardsVisibility = await this.sendExtensionMessage(
       "getInlineMenuCardsVisibility",
     );
-    this.showInlineMenuCards = inlineMenuCardsVisibility ?? true;
+    this.showInlineMenuCards = inlineMenuCardsVisibility ?? false;
   }
 
   /**
    * Queries the background script for the autofill inline menu's Identities visibility setting.
-   * If the setting is not found, a default value of true will be used
+   * If the setting is not found, a default value of false will be used (Edge IT default)
    * @private
    */
   private async getInlineMenuIdentitiesVisibility() {
     const inlineMenuIdentitiesVisibility = await this.sendExtensionMessage(
       "getInlineMenuIdentitiesVisibility",
     );
-    this.showInlineMenuIdentities = inlineMenuIdentitiesVisibility ?? true;
+    this.showInlineMenuIdentities = inlineMenuIdentitiesVisibility ?? false;
   }
 
   /**

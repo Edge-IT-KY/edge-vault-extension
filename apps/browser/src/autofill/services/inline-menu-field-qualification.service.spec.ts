@@ -3,7 +3,7 @@ import { mock, MockProxy } from "jest-mock-extended";
 import AutofillField from "../models/autofill-field";
 import AutofillForm from "../models/autofill-form";
 import AutofillPageDetails from "../models/autofill-page-details";
-import { createAutofillFormMock } from "../spec/autofill-mocks";
+import { createAutofillFieldMock, createAutofillFormMock } from "../spec/autofill-mocks";
 
 import { AutoFillConstants } from "./autofill-constants";
 import { InlineMenuFieldQualificationService } from "./inline-menu-field-qualification.service";
@@ -49,6 +49,39 @@ describe("InlineMenuFieldQualificationService", () => {
       expect(inlineMenuFieldQualificationService.isFieldForLoginForm(field, pageDetails)).toBe(
         false,
       );
+    });
+
+    it("qualifies Microsoft's sign-in code box for premium users (Edge IT)", () => {
+      inlineMenuFieldQualificationService["premiumEnabled"] = true;
+      const field = mock<AutofillField>({
+        type: "tel",
+        autoCompleteType: "off",
+        htmlName: "otc",
+        htmlID: "idTxtBx_SAOTCC_OTC",
+        placeholder: "Code",
+        maxLength: 999,
+      });
+
+      expect(inlineMenuFieldQualificationService.isTotpField(field)).toBe(true);
+      expect(inlineMenuFieldQualificationService.isFieldForLoginForm(field, pageDetails)).toBe(
+        true,
+      );
+    });
+
+    it("does not treat a card security code box as a sign-in code (Edge IT)", () => {
+      const field = createAutofillFieldMock({
+        type: "tel",
+        autoCompleteType: "cc-csc",
+        htmlName: "cc-csc",
+        htmlID: "cvc",
+        htmlClass: "",
+        title: "",
+        placeholder: "",
+        "label-left": "Card security code",
+        maxLength: 4,
+      });
+
+      expect(inlineMenuFieldQualificationService.isTotpField(field)).toBe(false);
     });
 
     describe("qualifying a password field for a login form", () => {
