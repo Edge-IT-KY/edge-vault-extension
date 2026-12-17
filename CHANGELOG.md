@@ -9,6 +9,13 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.12.1 (2026-12-17)
+
+Microsoft Edge and Safari (Jeff, 2026-12-17: "Go"). No change to the extension's behaviour.
+
+- **Edge Add-ons:** new workflow `publish-edge.yml` (logic and tests `tools/edge-publish.mjs`, `tools/edge-publish.test.mjs`) uploads every version merged to main to Microsoft Edge Add-ons and submits it for certification, like Chrome. It stays switched off (warns and skips) until the first version is submitted by hand in Partner Center, `EDGE_PRODUCT_ID` is filled in, and `tools/Set-EdgeSecrets.ps1` has stored the API credentials (`EDGE_CLIENT_ID`, `EDGE_API_KEY`). Steps in `docs/STORE-LISTING.md`.
+- **Safari:** the Safari app wrapper is back (`apps/browser/src/safari`, removed in 0.1.0), rebranded: app "Edge IT Vault" (`com.edgeitky.vault-safari`), extension `com.edgeitky.vault-safari.extension`, Edge IT team, padlock app icon, macOS 12 or later, Edge IT wording in the app window and menus. The Mac App Store build, signing and upload run in the edge-vault-ios repo ("Safari app (Mac App Store)" workflow), which holds the Apple keys; it builds `npm run build:prod:safari` from this repo's main branch.
+
 ## 0.12.0 (2026-12-16)
 
 Autofill fixes after Jeff reported glitches in Chrome (codes not filling, the menu popping up on boxes that are not sign-in boxes).
