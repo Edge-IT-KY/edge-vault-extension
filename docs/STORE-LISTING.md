@@ -7,8 +7,8 @@ when a listing changes. Nothing is submitted or changed in a store without Jeff'
 
 | Store | Status |
 | --- | --- |
-| Chrome Web Store | Submitted 2026-12-02 (version 0.1.1), in review. Extension ID `mjkfmlojnmdjlciehjfplbbmalfamhgm`. Visibility: Unlisted. The next upload must have a version above 0.1.1. |
-| Microsoft Edge Add-ons | Not started. Needs a Microsoft Partner Center account (free). |
+| Chrome Web Store | Public. Extension ID `mjkfmlojnmdjlciehjfplbbmalfamhgm`. Every version merged to main uploads and is submitted by itself (`publish-chrome.yml`). |
+| Microsoft Edge Add-ons | First submission by hand (Jeff), steps in the project folder `edge-store/SUBMIT-STEPS.md`. Later versions upload by themselves once `publish-edge.yml` is set up (see below). |
 
 ## Shared details (both stores)
 
@@ -110,12 +110,12 @@ Files are in the project folder `chrome-store/`, generated from the real extensi
 | Edge store logo | 300x300 | Ready: `apps/browser/store/icons/windows-icon300.png` |
 | Marquee tile, video | | Not used |
 
-## Microsoft Edge Add-ons (when Jeff is ready)
+## Microsoft Edge Add-ons
 
 Partner Center: https://partner.microsoft.com/dashboard/microsoftedge/overview
 
 1. Upload the Edge zip from `npm run package` (`dist/edge-it-vault-<version>-edge.zip`).
-2. Availability: Hidden (the Edge equivalent of Chrome's Unlisted) for the pilot; all markets.
+2. Availability: Public, all markets (the Chrome listing is public too). Hidden is the Edge version of Unlisted.
 3. Properties: category Productivity; privacy policy URL, website and support from the table above; "requires a
    personal information" = yes.
 4. Store listing (English): the description and short description above, the 300x300 logo, the screenshots and the
@@ -124,8 +124,14 @@ Partner Center: https://partner.microsoft.com/dashboard/microsoftedge/overview
 5. Notes for certification: same test account and instructions as the Chrome "Test instructions" tab (Jeff enters the
    credentials himself), plus: "Open source under GPL-3.0, source at https://github.com/Edge-IT-KY/edge-vault-extension."
 6. Edge assigns its own extension ID after upload. Add it to the deploy scripts' Edge parameters.
+7. Automatic updates after that first version: Partner Center > Publish API > Create API credentials, run
+   `tools/Set-EdgeSecrets.ps1` (sets the EDGE_CLIENT_ID and EDGE_API_KEY secrets), and put the Product ID (Extension
+   overview) in `EDGE_PRODUCT_ID` in `.github/workflows/publish-edge.yml`. From then on every version merged to main
+   uploads and is submitted by itself, like Chrome. The API key expires (Partner Center shows the date): make a new
+   one and run the script again.
 
 ## Accounts
 
 - Chrome Web Store developer account: registered and paid (2026-12-02).
-- Microsoft Partner Center (Edge Add-ons): not yet created. Free. Turn on 2-step verification.
+- Microsoft Partner Center (Edge Add-ons): free; Jeff creates it with the Edge IT work account. Turn on 2-step
+  verification.

@@ -1,0 +1,91 @@
+# Uploads every new version to Microsoft Edge Add-ons and submits it for certification, like publish-chrome.yml
+# (Jeff, 2026-12-17: "Go" on Edge + Safari). Runs after every successful Build on main, or by hand: Actions > Publish to
+# Edge Add-ons > Run workflow (tick "dry run" to only check). Microsoft reviews each version; it goes live once approved.
+#
+# One-time setup (Jeff): the FIRST version is submitted by hand in Partner Center (the API can only update an existing
+# extension). Then Partner Center > Microsoft Edge > Publish API > Create API credentials, and run
+# tools/Set-EdgeSecrets.ps1 to store EDGE_CLIENT_ID and EDGE_API_KEY as repo secrets (they expire; make new ones then).
+# EDGE_PRODUCT_ID below comes from Partner Center > the extension > Extension overview. Until all three are set, this
+# workflow only warns and skips. Logic and tests: tools/edge-publish.mjs, tools/edge-publish.test.mjs.
+name: Publish to Edge Add-ons
+
+on:
+  workflow_run:
+    workflows: [Build]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only check what would happen; upload nothing"
+        type: boolean
+        default: false
+
+concurrency:
+  group: edge-add-ons
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  actions: read
+
+env:
+  # Not a secret: Partner Center > Edge IT Vault > Extension overview > Product ID. Empty = skip.
+  EDGE_PRODUCT_ID: ""
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Test the publish script
+        run: node --test tools/edge-publish.test.mjs
+      - name: Check the setup
+        id: setup
+        env:
+          EDGE_CLIENT_ID: ${{ secrets.EDGE_CLIENT_ID }}
+          EDGE_API_KEY: ${{ secrets.EDGE_API_KEY }}
+        run: |
+          if [ -z "$EDGE_PRODUCT_ID" ] || [ -z "$EDGE_CLIENT_ID" ] || [ -z "$EDGE_API_KEY" ]; then
+            echo "::warning::Edge Add-ons is not set up yet (EDGE_PRODUCT_ID in this workflow, secrets EDGE_CLIENT_ID and EDGE_API_KEY): skipping."
+            exit 0
+          fi
+          echo "ready=1" >> "$GITHUB_OUTPUT"
+      - name: Download the zips from the Build run
+        if: steps.setup.outputs.ready == '1' && github.event_name == 'workflow_run'
+        uses: actions/download-artifact@v4
+        with:
+          name: edge-it-vault-zips
+          path: dist
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+      - name: Build the zips (manual run)
+        if: steps.setup.outputs.ready == '1' && github.event_name != 'workflow_run'
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          node scripts/edge/package.mjs edge
+      - name: Find the Edge zip and its version
+        if: steps.setup.outputs.ready == '1'
+        id: zip
+        run: |
+          VERSION=$(node -p "require('./apps/browser/src/manifest.v3.json').version")
+          ZIP="dist/edge-it-vault-${VERSION}-edge.zip"
+          if [ ! -f "$ZIP" ]; then echo "::error::$ZIP not found"; ls dist; exit 1; fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "zip=$ZIP" >> "$GITHUB_OUTPUT"
+      - name: Upload and submit for certification
+        if: steps.setup.outputs.ready == '1'
+        env:
+          EDGE_CLIENT_ID: ${{ secrets.EDGE_CLIENT_ID }}
+          EDGE_API_KEY: ${{ secrets.EDGE_API_KEY }}
+          EDGE_ZIP: ${{ steps.zip.outputs.zip }}
+          EDGE_VERSION: ${{ steps.zip.outputs.version }}
+          EDGE_DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: node tools/edge-publish.mjs
