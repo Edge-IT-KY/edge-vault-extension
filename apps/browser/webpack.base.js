@@ -206,7 +206,25 @@ module.exports.buildConfig = function buildConfig(params) {
           transform: manifest.transform(browser),
         },
         { from: path.resolve(__dirname, "src/managed_schema.json"), to: "managed_schema.json" },
-        { from: path.resolve(__dirname, "src/_locales"), to: "_locales" },
+        {
+          from: path.resolve(__dirname, "src/_locales"),
+          to: "_locales",
+          // Edge IT: App Store Connect rejects a Safari extension whose localized description (extDesc) is longer
+          // than 112 characters in any locale; Chrome allows 132. For Safari only, a locale whose description is
+          // too long falls back to the English one.
+          transform:
+            browser === "safari"
+              ? (content, absoluteFrom) => {
+                  if (!absoluteFrom.endsWith("messages.json")) return content;
+                  const messages = JSON.parse(content.toString());
+                  const desc = messages.extDesc && messages.extDesc.message;
+                  if (desc && desc.length <= 112) return content;
+                  const english = require(path.resolve(__dirname, "src/_locales/en/messages.json"));
+                  messages.extDesc = { ...messages.extDesc, message: english.extDesc.message };
+                  return JSON.stringify(messages, null, 2);
+                }
+              : undefined,
+        },
         // For beta builds (CHANNEL=beta), *_beta.png variants overwrite their default
         // siblings so the manifest/action/runtime icon paths resolve to beta icons
         // without any manifest or code changes. Non-beta builds filter *_beta.png
