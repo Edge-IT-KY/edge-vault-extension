@@ -9,6 +9,10 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.12.3 (2026-12-17)
+
+- **Safari build only:** App Store Connect also limits the extension name to 40 characters per language (five translations were 41-44). The Safari build now uses the English name ("Edge IT Vault") for those, the same way as the description in 0.12.2. Chrome and Edge builds are unchanged.
+
 ## 0.12.2 (2026-12-17)
 
 - **Safari build only:** App Store Connect refused the first Mac upload because the extension description was longer than 112 characters in 27 languages (Apple's Safari limit; Chrome allows 132). The Safari build now uses the English description for those languages (`webpack.base.js`, `_locales` copy). Chrome and Edge builds are unchanged.

@@ -209,19 +209,26 @@ module.exports.buildConfig = function buildConfig(params) {
         {
           from: path.resolve(__dirname, "src/_locales"),
           to: "_locales",
-          // Edge IT: App Store Connect rejects a Safari extension whose localized description (extDesc) is longer
-          // than 112 characters in any locale; Chrome allows 132. For Safari only, a locale whose description is
-          // too long falls back to the English one.
+          // Edge IT: App Store Connect rejects a Safari extension whose localized name (extName) is longer than
+          // 40 characters or description (extDesc) longer than 112 in any locale (error 90862); Chrome allows
+          // 75 and 132. For Safari only, a locale whose text is too long falls back to the English text.
           transform:
             browser === "safari"
               ? (content, absoluteFrom) => {
                   if (!absoluteFrom.endsWith("messages.json")) return content;
                   const messages = JSON.parse(content.toString());
-                  const desc = messages.extDesc && messages.extDesc.message;
-                  if (desc && desc.length <= 112) return content;
                   const english = require(path.resolve(__dirname, "src/_locales/en/messages.json"));
-                  messages.extDesc = { ...messages.extDesc, message: english.extDesc.message };
-                  return JSON.stringify(messages, null, 2);
+                  let changed = false;
+                  for (const [key, max] of [
+                    ["extName", 40],
+                    ["extDesc", 112],
+                  ]) {
+                    const text = messages[key] && messages[key].message;
+                    if (text && text.length <= max) continue;
+                    messages[key] = { ...messages[key], message: english[key].message };
+                    changed = true;
+                  }
+                  return changed ? JSON.stringify(messages, null, 2) : content;
                 }
               : undefined,
         },
