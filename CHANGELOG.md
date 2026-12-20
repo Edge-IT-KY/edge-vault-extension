@@ -14,7 +14,7 @@ Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/s
 No change to the extension's behaviour.
 
 - **CI:** the Build workflow now runs every unit test (extension and shared libs, about 24,400) and lints the Edge IT code (`apps/browser/src/edge`, `scripts/edge`, `tools`) with ESLint and Prettier, and runs the store-publish tool tests.
-- **Tests:** six tests that still expected Bitwarden help links now expect `edgeitky.com/contact` (what `rebrand-links.mjs` sets). The Keeper import copy test reads the extension's English strings instead of the removed web app's. `libs/components` no longer looks for the upstream `.storybook` folder, which this fork does not have. The password-strength timing test warms zxcvbn up before it measures, so a busy CI runner does not fail it.
+- **Tests:** six tests that still expected Bitwarden help links now expect `edgeitky.com/contact` (what `rebrand-links.mjs` sets). The Keeper import copy test reads the extension's English strings instead of the removed web app's. `libs/components` no longer looks for the upstream `.storybook` folder, which this fork does not have. The password-strength timing test warms zxcvbn up and compares the oversized password with scoring the capped prefix, instead of a fixed 1 second that a busy CI runner went over.
 - **Lint:** a root `tailwind.config.js` again (browser only), so the ESLint Tailwind rules work. Edge IT scripts and tools are formatted with Prettier.
 
 ## 0.12.3 (2026-12-17)
