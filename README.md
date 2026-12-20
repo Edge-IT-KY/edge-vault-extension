@@ -96,8 +96,9 @@ import. Remove or stub that feature; do not copy Bitwarden-licensed code into th
 
 ## Releasing
 
-Every change bumps the version (`apps/browser/package.json`, `package.json` and both manifests) and adds a `CHANGELOG.md`
-entry. Work on a branch, open a pull request, merge into `main`. After merging, tag `vX.Y.Z` and attach the zips from the
-Build workflow.
+Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision restarts at 1 each month). Every change
+runs `node tools/set-version.mjs` with no argument (it updates both `package.json` files, both manifests and
+`package-lock.json`) and adds a `CHANGELOG.md` entry. Work on a branch, open a pull request, merge into `main`. After
+merging, tag `vYYYY.M.R` and attach the zips from the Build workflow.
 
 Store submission is manual and not done yet. See [docs/STORE-LISTING.md](docs/STORE-LISTING.md) for the text and assets each store needs.

@@ -2,12 +2,16 @@
 
 Every change to the Edge IT Vault extension gets a version number and an entry here.
 
-- **Major** (1.0.0): the first store release, or changes that need people to do something differently.
-- **Minor** (0.2.0): new features.
-- **Patch** (0.1.1): fixes, upstream merges, small wording changes.
+Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision restarts at 1 each month, no leading
+zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
+`apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
-Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
-`apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
+## 2026.12.1 (2026-12-20)
+
+- Version numbers are now Year.Month.Revision, like every other Edge IT app (this release follows 0.13.0).
+- New `tools/set-version.mjs` sets the next version everywhere it lives.
+- The vault server now sees a current client version, so items that need a newer client (such as SSH keys) are no
+  longer hidden, and the extension keeps working once the server stops accepting old clients.
 
 ## 0.13.0 (2026-12-20)
 
