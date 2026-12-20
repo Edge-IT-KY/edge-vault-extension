@@ -16,7 +16,9 @@ import { join } from "node:path";
 const root = fileURLToPath(new URL("../../", import.meta.url));
 // The white Edge IT "E" on the padlock body, taken from the padlock art in bitwarden-icon.ts
 // (written by scripts/edge/make-logo-svgs.mjs).
-const emblem = readFileSync(join(root, "libs/assets/src/svg/svgs/bitwarden-icon.ts"), "utf8").match(/fill="#fff">([\s\S]*?)<\/g>/)[1];
+const emblem = readFileSync(join(root, "libs/assets/src/svg/svgs/bitwarden-icon.ts"), "utf8").match(
+  /fill="#fff">([\s\S]*?)<\/g>/,
+)[1];
 
 const NAVY = "#06004F";
 const BLUE = "#436BE2";
@@ -34,7 +36,8 @@ function padlock(tile, shackle, body) {
 }
 
 function svg(kind, size) {
-  const shifted = kind === "gray" ? padlock("#5F6378", "#D0D3DE", GRAY) : padlock(NAVY, LIGHT, BLUE);
+  const shifted =
+    kind === "gray" ? padlock("#5F6378", "#D0D3DE", GRAY) : padlock(NAVY, LIGHT, BLUE);
   let extra = "";
   if (kind === "locked") {
     extra = `<circle cx="352" cy="352" r="104" fill="#fff"/><g fill="${NAVY}"><rect x="304" y="338" width="96" height="70" rx="12"/><path d="M322 342v-22a30 30 0 0 1 60 0v22h-16v-22a14 14 0 0 0-28 0v22z"/></g>`;
@@ -48,11 +51,17 @@ const jobs = [];
 const imgDir = join(root, "apps/browser/src/images");
 for (const f of readdirSync(imgDir)) {
   let m;
-  if ((m = f.match(/^icon(\d+)(?:_(gray|locked))?(?:_beta)?\.png$/))) jobs.push([join(imgDir, f), m[2] || "plain", +m[1]]);
+  if ((m = f.match(/^icon(\d+)(?:_(gray|locked))?(?:_beta)?\.png$/)))
+    jobs.push([join(imgDir, f), m[2] || "plain", +m[1]]);
   else if ((m = f.match(/^berry(\d+)\.png$/))) jobs.push([join(imgDir, f), "berry", +m[1]]);
-  else if ((m = f.match(/^icon18_safari(_locked)?(@2x)?\.png$/))) jobs.push([join(imgDir, f), m[1] ? "locked" : "plain", m[2] ? 36 : 18]);
+  else if ((m = f.match(/^icon18_safari(_locked)?(@2x)?\.png$/)))
+    jobs.push([join(imgDir, f), m[1] ? "locked" : "plain", m[2] ? 36 : 18]);
 }
-for (const [f, k, s] of [["chrome-icon128.png", "plain", 128], ["icon64.png", "plain", 64], ["windows-icon300.png", "plain", 300]]) {
+for (const [f, k, s] of [
+  ["chrome-icon128.png", "plain", 128],
+  ["icon64.png", "plain", 64],
+  ["windows-icon300.png", "plain", 300],
+]) {
   jobs.push([join(root, "apps/browser/store/icons", f), k, s]);
 }
 
@@ -61,7 +70,13 @@ const page = await browser.newPage({ deviceScaleFactor: 1 });
 for (const [file, kind, size] of jobs) {
   await page.setViewportSize({ width: size, height: size });
   await page.setContent(`<body style="margin:0;background:transparent">${svg(kind, size)}</body>`);
-  writeFileSync(file, await page.screenshot({ omitBackground: true, clip: { x: 0, y: 0, width: size, height: size } }));
+  writeFileSync(
+    file,
+    await page.screenshot({
+      omitBackground: true,
+      clip: { x: 0, y: 0, width: size, height: size },
+    }),
+  );
 }
 await browser.close();
 console.log(`wrote ${jobs.length} icons`);

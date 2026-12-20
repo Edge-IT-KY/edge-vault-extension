@@ -13,9 +13,21 @@ const mapUrl = (url) => {
 };
 // Runtime server hosts and the phishing list are not marketing links; leave them alone.
 const KEEP = /\/\/(?:assets|api|identity|icons|notifications|events|scim|send|vault)\.bitwarden/i;
-const URL_RE = /https?:\/\/(?:[a-z0-9-]+\.)?bitwarden(?:-gov)?\.(?:com|net|eu)(?:\/[^\s"'`)<>]*)?/gi;
+const URL_RE =
+  /https?:\/\/(?:[a-z0-9-]+\.)?bitwarden(?:-gov)?\.(?:com|net|eu)(?:\/[^\s"'`)<>]*)?/gi;
 
-const skipDir = new Set(["node_modules", ".git", "_locales", "locales", "spec-data", "lit-stories", "dist", "build", "coverage", ".angular"]);
+const skipDir = new Set([
+  "node_modules",
+  ".git",
+  "_locales",
+  "locales",
+  "spec-data",
+  "lit-stories",
+  "dist",
+  "build",
+  "coverage",
+  ".angular",
+]);
 const wantFile = (n) => /\.(ts|html|tsx|json|mjs)$/.test(n) && !/\.(spec|stories)\.ts$/.test(n);
 let changed = 0;
 function walk(d) {

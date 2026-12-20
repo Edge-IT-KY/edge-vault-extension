@@ -255,7 +255,7 @@ describe("AdditionalOptionsSectionComponent", () => {
       link.click();
 
       expect(platformUtilsService.launchUri).toHaveBeenCalledWith(
-        "https://bitwarden.com/help/basic-auth-autofill/",
+        "https://edgeitky.com/contact",
       );
     });
 

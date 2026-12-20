@@ -9,6 +9,14 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.12.4 (2026-12-20)
+
+No change to the extension's behaviour.
+
+- **CI:** the Build workflow now runs every unit test (extension and shared libs, about 24,400) and lints the Edge IT code (`apps/browser/src/edge`, `scripts/edge`, `tools`) with ESLint and Prettier, and runs the store-publish tool tests.
+- **Tests:** six tests that still expected Bitwarden help links now expect `edgeitky.com/contact` (what `rebrand-links.mjs` sets). The Keeper import copy test reads the extension's English strings instead of the removed web app's. `libs/components` no longer looks for the upstream `.storybook` folder, which this fork does not have.
+- **Lint:** a root `tailwind.config.js` again (browser only), so the ESLint Tailwind rules work. Edge IT scripts and tools are formatted with Prettier.
+
 ## 0.12.3 (2026-12-17)
 
 - **Safari build only:** App Store Connect also limits the extension name to 40 characters per language (five translations were 41-44). The Safari build now uses the English name ("Edge IT Vault") for those, the same way as the description in 0.12.2. Chrome and Edge builds are unchanged.

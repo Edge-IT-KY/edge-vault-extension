@@ -8,8 +8,8 @@ const sharedConfig = require("../shared/jest.config.angular");
 module.exports = {
   ...sharedConfig,
   displayName: "libs/components tests",
-  // Include the repo-root .storybook dir so specs for shared Storybook helpers run.
-  roots: ["<rootDir>", "<rootDir>/../../.storybook"],
+  // Edge IT Vault: upstream also added the repo-root .storybook dir, which this fork does not have.
+  roots: ["<rootDir>"],
   setupFilesAfterEnv: ["<rootDir>/test.setup.ts"],
   moduleNameMapper: pathsToModuleNameMapper(compilerOptions?.paths || {}, {
     prefix: "<rootDir>/../../",

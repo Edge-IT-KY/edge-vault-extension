@@ -19,10 +19,19 @@ const WR = process.env.WRANGLER || "wrangler";
 const env = { ...process.env, CLOUDFLARE_ACCOUNT_ID: ACCT };
 const tmp = mkdtempSync(join(tmpdir(), "bk-"));
 
-const version = (readFileSync(cfg.version_file, "utf8").match(new RegExp(cfg.version_regex)) || [])[1];
+const version = (readFileSync(cfg.version_file, "utf8").match(new RegExp(cfg.version_regex)) ||
+  [])[1];
 if (!version) throw new Error(`version not found in ${cfg.version_file}`);
 const parts = Object.fromEntries(
-  new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" })
+  new Intl.DateTimeFormat("en-CA", {
+    timeZone: "America/New_York",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    hourCycle: "h23",
+  })
     .formatToParts(new Date())
     .map((x) => [x.type, x.value]),
 );
@@ -35,7 +44,21 @@ const note = `v${version} backed up from GitHub (${repo}@${sha.slice(0, 7)})`;
 async function put(key, file, type) {
   for (let i = 1; i <= 3; i++) {
     try {
-      await run(WR, ["r2", "object", "put", `${BUCKET}/${key}`, "--file", file, "--content-type", type, "--remote"], { env, maxBuffer: 1 << 26 });
+      await run(
+        WR,
+        [
+          "r2",
+          "object",
+          "put",
+          `${BUCKET}/${key}`,
+          "--file",
+          file,
+          "--content-type",
+          type,
+          "--remote",
+        ],
+        { env, maxBuffer: 1 << 26 },
+      );
       return;
     } catch (e) {
       if (i === 3) throw new Error(`upload failed for ${key}: ${e.stderr || e.message}`);
@@ -71,8 +94,18 @@ for (const z of zips) {
 // 3. info.json
 const old = JSON.parse((await get(`apps/${NAME}/info.json`)) || "{}");
 const info = {
-  ...old, name: NAME, type: "Browser extension", description: cfg.app.description, url: cfg.app.url, owner: old.owner || "Edge IT",
-  github: `https://github.com/${repo}`, version, latest_backup: srcKey, latest_zips: zips.length ? folder : old.latest_zips, updated: now, last_change: note,
+  ...old,
+  name: NAME,
+  type: "Browser extension",
+  description: cfg.app.description,
+  url: cfg.app.url,
+  owner: old.owner || "Edge IT",
+  github: `https://github.com/${repo}`,
+  version,
+  latest_backup: srcKey,
+  latest_zips: zips.length ? folder : old.latest_zips,
+  updated: now,
+  last_change: note,
 };
 const fi = join(tmp, "info.json");
 writeFileSync(fi, JSON.stringify(info, null, 2));
@@ -87,7 +120,15 @@ if (!entry) {
   entry = { folder: `apps/${NAME}/`, name: NAME, type: "Browser extension", owner: "Edge IT" };
   cat.apps.push(entry);
 }
-Object.assign(entry, { description: cfg.app.description, url: cfg.app.url, github: `https://github.com/${repo}`, version, latest_backup: srcKey, updated: now, last_change: note });
+Object.assign(entry, {
+  description: cfg.app.description,
+  url: cfg.app.url,
+  github: `https://github.com/${repo}`,
+  version,
+  latest_backup: srcKey,
+  updated: now,
+  last_change: note,
+});
 cat.updated = now;
 const fc = join(tmp, "CATALOG.json");
 writeFileSync(fc, JSON.stringify(cat, null, 2));

@@ -41,3 +41,41 @@ jobs:
           name: edge-it-vault-zips
           path: dist/*.zip
           if-no-files-found: error
+
+  test:
+    # All unit tests (the extension and the shared libs), so a change that breaks behaviour we rely
+    # on, or a test we forgot to update, fails the pull request.
+    name: Unit tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Install
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Run unit tests
+        run: npx jest --ci --silent --coverage=false
+
+  lint:
+    # Lint and formatting for the Edge IT code (scripts, tools and the Edge popup screens).
+    # Upstream code keeps upstream's style and is not checked here.
+    name: Lint Edge IT code
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Install
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: ESLint
+        run: npx eslint apps/browser/src/edge scripts/edge tools/*.mjs
+      - name: Prettier
+        run: npx prettier --check apps/browser/src/edge scripts/edge "tools/*.mjs" tailwind.config.js apps/browser/tailwind.config.js
+      - name: Tools tests
+        run: node --test tools/*.test.mjs

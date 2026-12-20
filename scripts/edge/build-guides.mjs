@@ -6,15 +6,18 @@ import { join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { chromium } from "playwright";
 
-const dirs = ["guides", "admin"].map((d) => fileURLToPath(new URL(`../../docs/${d}/`, import.meta.url)));
+const dirs = ["guides", "admin"].map((d) =>
+  fileURLToPath(new URL(`../../docs/${d}/`, import.meta.url)),
+);
 
 const browser = await chromium.launch();
 const page = await browser.newPage();
-for (const dir of dirs) for (const file of readdirSync(dir).filter((f) => f.endsWith(".html"))) {
-  await page.goto(pathToFileURL(join(dir, file)).href, { waitUntil: "networkidle" });
-  await page.evaluate(() => document.fonts.ready);
-  const out = join(dir, "pdf", file.replace(/\.html$/, ".pdf"));
-  await page.pdf({ path: out, format: "Letter", printBackground: true, preferCSSPageSize: true });
-  console.log(`wrote ${out}`);
-}
+for (const dir of dirs)
+  for (const file of readdirSync(dir).filter((f) => f.endsWith(".html"))) {
+    await page.goto(pathToFileURL(join(dir, file)).href, { waitUntil: "networkidle" });
+    await page.evaluate(() => document.fonts.ready);
+    const out = join(dir, "pdf", file.replace(/\.html$/, ".pdf"));
+    await page.pdf({ path: out, format: "Letter", printBackground: true, preferCSSPageSize: true });
+    console.log(`wrote ${out}`);
+  }
 await browser.close();
