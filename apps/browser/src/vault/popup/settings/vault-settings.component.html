@@ -27,12 +27,7 @@
         </ng-container>
       </button>
     </bit-item>
-    <bit-item>
-      <a bit-item-content routerLink="/export">
-        {{ "exportNoun" | i18n }}
-        <i slot="end" class="bwi bwi-angle-right" aria-hidden="true"></i>
-      </a>
-    </bit-item>
+    <!-- Edge IT Vault: Export vault removed (like Android 0.2.7). -->
     @if (userCanArchive()) {
       <bit-item>
         <a data-test-id="archive-link" bit-item-content routerLink="/archive">

@@ -18,6 +18,7 @@ import { FakeAccountService, FakeStateProvider, mockAccountServiceWith } from ".
 import { PolicyService } from "../../../admin-console/abstractions/policy/policy.service.abstraction";
 import { Policy } from "../../../admin-console/models/domain/policy";
 import { TokenService } from "../../../auth/services/token.service";
+import { EdgeLockedSettings } from "../../../edge/edge-locked-settings";
 import { LogService } from "../../../platform/abstractions/log.service";
 import { Utils } from "../../../platform/misc/utils";
 import { UserId } from "../../../types/guid";
@@ -494,6 +495,20 @@ describe("VaultTimeoutSettingsService", () => {
     });
 
     describe("no policy", () => {
+      it("Edge IT Vault: returns 15 minutes whatever the user picked", async () => {
+        EdgeLockedSettings.enabled = true;
+        userDecryptionOptionsSubject.next(new UserDecryptionOptions({ hasMasterPassword: true }));
+        policyService.policiesByType$.mockReturnValue(of([]));
+
+        await stateProvider.setUserState(VAULT_TIMEOUT, VaultTimeoutStringType.Never, mockUserId);
+
+        const result = await firstValueFrom(
+          vaultTimeoutSettingsService.getVaultTimeoutByUserId$(mockUserId),
+        );
+
+        expect(result).toBe(EdgeLockedSettings.vaultTimeoutMinutes);
+      });
+
       it("when vault timeout is null, returns default", async () => {
         userDecryptionOptionsSubject.next(new UserDecryptionOptions({ hasMasterPassword: true }));
         policyService.policiesByType$.mockReturnValue(of([]));

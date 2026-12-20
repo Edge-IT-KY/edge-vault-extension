@@ -61,13 +61,13 @@ export class TabsV2Component {
     switchMap((userId) => this.healthAccessService.healthNavButton$(userId)),
   );
 
-  private sendEnabled$ = this.sendPolicyService.disableSend$.pipe(
-    map((disableSend) => !disableSend),
-  );
+  // Edge IT Vault: Send is removed from every Edge IT Vault app (like Android 0.2.7), so its tab
+  // never shows.
+  private sendEnabled$ = this.sendPolicyService.disableSend$.pipe(map(() => false));
 
   protected navButtons$: Observable<BottomNavigationButton[]> = combineLatest([
     this.showSettingsBerry$.pipe(startWith(false)),
-    this.sendEnabled$.pipe(startWith(true)),
+    this.sendEnabled$.pipe(startWith(false)),
     this.healthNavButton$.pipe(startWith(undefined)),
     toObservable(this.listFiltersService.cachedVaultScopeId).pipe(startWith(null)),
     toObservable(this.listFiltersService.cachedVaultScopeCollection).pipe(startWith(null)),

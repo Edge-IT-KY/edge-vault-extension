@@ -86,6 +86,7 @@ import { ProtectedByComponent } from "../dirt/phishing-detection/popup/protected
 import { EdgeEmergencyAccessPromptComponent } from "../edge/popup/emergency-access/edge-emergency-access-prompt.component";
 import { edgeEmergencyAccessPromptGuard } from "../edge/popup/emergency-access/edge-emergency-access-prompt.guard";
 import { EDGE_IT_EMERGENCY_PROMPT_ROUTE } from "../edge/popup/emergency-access/edge-emergency-access.constants";
+import { edgeRemovedFeatureGuard } from "../edge/popup/removed-features/edge-removed-feature.guard";
 import BrowserPopupUtils from "../platform/browser/browser-popup-utils";
 import { popupRouterCacheGuard } from "../platform/popup/view-cache/popup-router-cache.service";
 import { RouteCacheOptions } from "../platform/services/popup-view-cache-background.service";
@@ -370,7 +371,7 @@ const routes: Routes = [
   {
     path: "export",
     component: ExportBrowserV2Component,
-    canActivate: [authGuard],
+    canActivate: [authGuard, edgeRemovedFeatureGuard],
     data: { elevation: 2 } satisfies RouteDataProperties,
   },
   {
@@ -454,19 +455,19 @@ const routes: Routes = [
   {
     path: "add-send",
     component: SendAddEditV2Component,
-    canActivate: [authGuard, filePickerPopoutGuard()],
+    canActivate: [authGuard, edgeRemovedFeatureGuard, filePickerPopoutGuard()],
     data: { elevation: 1 } satisfies RouteDataProperties,
   },
   {
     path: "edit-send",
     component: SendAddEditV2Component,
-    canActivate: [authGuard],
+    canActivate: [authGuard, edgeRemovedFeatureGuard],
     data: { elevation: 1 } satisfies RouteDataProperties,
   },
   {
     path: "send-created",
     component: SendCreatedComponent,
-    canActivate: [authGuard],
+    canActivate: [authGuard, edgeRemovedFeatureGuard],
     data: { elevation: 1 } satisfies RouteDataProperties,
   },
   {
@@ -891,7 +892,7 @@ const routes: Routes = [
       {
         path: "send",
         component: SendV2Component,
-        canActivate: [authGuard],
+        canActivate: [authGuard, edgeRemovedFeatureGuard],
         data: { elevation: 0 } satisfies RouteDataProperties,
       },
       {

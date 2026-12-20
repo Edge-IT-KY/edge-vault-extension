@@ -9562,5 +9562,11 @@
   },
   "month": {
     "message": "month"
+  },
+  "edgeLockedSessionTimeout": {
+    "message": "Set by Edge IT: Edge IT Vault locks after 15 minutes. You unlock it with your master password."
+  },
+  "edgeLockedClearClipboard": {
+    "message": "Set by Edge IT: copied passwords are cleared from the clipboard after 1 minute."
   }
 }
