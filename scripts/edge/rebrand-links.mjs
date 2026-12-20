@@ -12,7 +12,8 @@ const mapUrl = (url) => {
   return HELP;
 };
 // Runtime server hosts and the phishing list are not marketing links; leave them alone.
-const KEEP = /\/\/(?:assets|api|identity|icons|notifications|events|scim|send|vault)\.bitwarden/i;
+const KEEP =
+  /\/\/(?:assets|api|identity|icons|notifications|events|scim|send|vault|fillassist)\.bitwarden/i;
 const URL_RE =
   /https?:\/\/(?:[a-z0-9-]+\.)?bitwarden(?:-gov)?\.(?:com|net|eu)(?:\/[^\s"'`)<>]*)?/gi;
 
