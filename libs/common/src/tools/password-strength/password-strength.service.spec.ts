@@ -46,6 +46,9 @@ describe("PasswordStrengthService", () => {
 
     it("scores an oversized high-entropy password as strong without hanging", () => {
       const service = new PasswordStrengthService();
+      // Edge IT Vault: warm zxcvbn up first, so the timing measures the capped scoring and not the
+      // one-off JIT start-up, which alone passed 1 s on a busy 4-core CI runner.
+      service.getPasswordStrength(oversizedPassword.substring(0, MAX_PASSWORD_STRENGTH_LENGTH));
 
       const start = Date.now();
       const result = service.getPasswordStrength(oversizedPassword);
