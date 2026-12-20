@@ -3224,13 +3224,20 @@ describe("CollectAutofillContentService", () => {
           collectAutofillContentService["shadowTracker"]["hostsAwaitingShadowRoot"].has(host),
         ).toBe(true);
 
+        const callsBeforeAttach = checkSpy.mock.results.length;
         const shadowRoot = host.attachShadow({ mode: "open" });
         shadowRoot.appendChild(Object.assign(document.createElement("input"), { type: "text" }));
 
         // Cover the next backoff retry regardless of rounds consumed so far.
         await jest.advanceTimersByTimeAsync(2000);
 
-        expect(checkSpy).toHaveLastReturnedWith(expect.objectContaining({ foundNewRoot: true }));
+        // Edge IT Vault: look at every check after the root was attached, not only the last one.
+        // On a busy CI runner a later check can run after the root was found and report
+        // foundNewRoot: false, which failed the old "last returned" assertion.
+        const resultsAfterAttach = checkSpy.mock.results
+          .slice(callsBeforeAttach)
+          .map((result) => result.value);
+        expect(resultsAfterAttach).toContainEqual(expect.objectContaining({ foundNewRoot: true }));
         expect(collectAutofillContentService["shadowTracker"]["hostsAwaitingShadowRoot"].size).toBe(
           0,
         );
