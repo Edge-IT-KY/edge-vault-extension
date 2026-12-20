@@ -28,6 +28,7 @@ import { UserVerificationService } from "@bitwarden/common/auth/abstractions/use
 import { LogoutService } from "@bitwarden/common/auth/logout";
 import { getUserId } from "@bitwarden/common/auth/services/account.service";
 import { PhishingDetectionSettingsServiceAbstraction } from "@bitwarden/common/dirt/services/abstractions/phishing-detection-settings.service.abstraction";
+import { EdgeLockedSettings } from "@bitwarden/common/edge/edge-locked-settings";
 import { FeatureFlag } from "@bitwarden/common/enums/feature-flag.enum";
 import { PinServiceAbstraction } from "@bitwarden/common/key-management/pin/pin.service.abstraction";
 import { SharedUnlockSettingsService } from "@bitwarden/common/key-management/shared-unlock";
@@ -104,6 +105,8 @@ import { AuthExtensionRoute } from "../constants/auth-extension-route.constant";
   ],
 })
 export class AccountSecurityComponent implements OnInit, OnDestroy {
+  /** Edge IT Vault: the session timeout is set by Edge IT (15 minutes, lock). */
+  protected readonly edgeLockedSettings = EdgeLockedSettings.enabled;
   showMasterPasswordOnClientRestartOption = true;
   showChangeMasterPass = true;
   pinEnabled$: Observable<boolean> = of(true);

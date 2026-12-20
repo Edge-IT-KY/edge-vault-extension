@@ -29,6 +29,7 @@ import { getFirstPolicy } from "../../../admin-console/services/policy/default-p
 import { AccountService } from "../../../auth/abstractions/account.service";
 import { TokenService } from "../../../auth/abstractions/token.service";
 import { getUserId } from "../../../auth/services/account.service";
+import { EdgeLockedSettings } from "../../../edge/edge-locked-settings";
 import { LogService } from "../../../platform/abstractions/log.service";
 import { StateProvider } from "../../../platform/state";
 import { UserId } from "../../../types/guid";
@@ -212,6 +213,11 @@ export class VaultTimeoutSettingsService implements VaultTimeoutSettingsServiceA
     // if current vault timeout is null, apply the client specific default
     currentVaultTimeout = currentVaultTimeout ?? this.defaultVaultTimeout;
 
+    // Edge IT Vault: the vault always locks after 15 minutes. A policy below can only shorten it.
+    if (EdgeLockedSettings.enabled) {
+      currentVaultTimeout = EdgeLockedSettings.vaultTimeoutMinutes;
+    }
+
     // If no policy applies, return the current vault timeout
     if (maxSessionTimeoutPolicyData == null) {
       return currentVaultTimeout;
@@ -380,6 +386,14 @@ export class VaultTimeoutSettingsService implements VaultTimeoutSettingsServiceA
     }
 
     // No policy applies from here on
+    // Edge IT Vault: lock (never log out) when locking is possible.
+    if (
+      EdgeLockedSettings.enabled &&
+      availableVaultTimeoutActions.includes(VaultTimeoutAction.Lock)
+    ) {
+      return VaultTimeoutAction.Lock;
+    }
+
     // If the current vault timeout is null and lock is an option, set it as the default
     if (
       currentVaultTimeoutAction == null &&

@@ -6,6 +6,7 @@ import { PolicyService } from "../../admin-console/abstractions/policy/policy.se
 import { PolicyType } from "../../admin-console/enums";
 import { AccountService } from "../../auth/abstractions/account.service";
 import { getOptionalUserId, getUserId } from "../../auth/services/account.service";
+import { EdgeLockedSettings } from "../../edge/edge-locked-settings";
 import { FeatureFlag } from "../../enums/feature-flag.enum";
 import { ConfigService } from "../../platform/abstractions/config/config.service";
 import {
@@ -341,7 +342,12 @@ export class AutofillSettingsService implements AutofillSettingsServiceAbstracti
 
     this.clearClipboardDelayState = this.stateProvider.getActive(CLEAR_CLIPBOARD_DELAY);
     this.clearClipboardDelay$ = this.clearClipboardDelayState.state$.pipe(
-      map((x) => x ?? ClearClipboardDelay.FiveMinutes),
+      // Edge IT Vault: copied passwords are always cleared after 1 minute.
+      map((x) =>
+        EdgeLockedSettings.enabled
+          ? ClearClipboardDelay.OneMinute
+          : (x ?? ClearClipboardDelay.FiveMinutes),
+      ),
     );
 
     this.hadPreMigrationClipboardValueState = this.stateProvider.getActive(

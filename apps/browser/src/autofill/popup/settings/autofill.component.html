@@ -48,7 +48,7 @@
         </div>
       }
     }
-    @if (showClipboardNotificationThisSession) {
+    @if (showClipboardNotificationThisSession && !edgeLockedSettings) {
       <div class="tw-mb-4">
         <bit-callout type="info" [title]="'clipboardSettingUpdated' | i18n">
           <p>{{ "clipboardSettingUpdatedMessage" | i18n }}</p>
@@ -353,7 +353,7 @@
               ></bit-option>
             </bit-select>
             <bit-hint class="tw-text-sm" id="clearClipboardHelp">
-              {{ "clearClipboardDesc" | i18n }}
+              {{ (edgeLockedSettings ? "edgeLockedClearClipboard" : "clearClipboardDesc") | i18n }}
             </bit-hint>
           </bit-form-field>
           <bit-form-field disableMargin *ngIf="!isDefaultUriMatchDisabledByPolicy">

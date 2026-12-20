@@ -1,7 +1,13 @@
 import "@bitwarden/ui-common/setup-jest";
+import { EdgeLockedSettings } from "@bitwarden/common/edge/edge-locked-settings";
 import { addCustomMatchers } from "@bitwarden/common/spec";
 
 addCustomMatchers();
+
+// Edge IT Vault: upstream specs check upstream behaviour; Edge IT specs turn this back on.
+beforeEach(() => {
+  EdgeLockedSettings.enabled = false;
+});
 
 // Add chrome storage api
 const QUOTA_BYTES = 10;

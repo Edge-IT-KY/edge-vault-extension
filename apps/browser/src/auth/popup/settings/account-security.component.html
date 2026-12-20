@@ -118,7 +118,15 @@
         </bit-section-header>
 
         <bit-card>
-          <bit-session-timeout-settings [refreshTimeoutActionSettings]="refreshTimeoutSettings$" />
+          @if (edgeLockedSettings) {
+            <p class="tw-mb-0" data-testid="edge-locked-session-timeout">
+              {{ "edgeLockedSessionTimeout" | i18n }}
+            </p>
+          } @else {
+            <bit-session-timeout-settings
+              [refreshTimeoutActionSettings]="refreshTimeoutSettings$"
+            />
+          }
         </bit-card>
       </bit-section>
 

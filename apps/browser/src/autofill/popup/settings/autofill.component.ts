@@ -35,6 +35,7 @@ import {
   DisablePasswordManagerUri,
   InlineMenuVisibilitySetting,
 } from "@bitwarden/common/autofill/types";
+import { EdgeLockedSettings } from "@bitwarden/common/edge/edge-locked-settings";
 import {
   UriMatchStrategy,
   UriMatchStrategySetting,
@@ -130,6 +131,8 @@ export class AutofillComponent implements OnInit {
   protected showClipboardNotification$: Observable<boolean> =
     this.autofillSettingsService.showClipboardSettingUpdateNotification$;
   protected showClipboardNotificationThisSession = false;
+  /** Edge IT Vault: the clipboard is always cleared after 1 minute, set by Edge IT. */
+  protected readonly edgeLockedSettings = EdgeLockedSettings.enabled;
   protected autofillOnPageLoadForm = new FormGroup({
     autofillOnPageLoad: new FormControl(),
     defaultAutofill: new FormControl(),
@@ -381,6 +384,10 @@ export class AutofillComponent implements OnInit {
     this.additionalOptionsForm.controls.clearClipboard.patchValue(this.clearClipboard, {
       emitEvent: false,
     });
+    if (this.edgeLockedSettings) {
+      // Edge IT Vault: always 1 minute, set by Edge IT.
+      this.additionalOptionsForm.controls.clearClipboard.disable({ emitEvent: false });
+    }
 
     const defaultUriMatch = await firstValueFrom(
       this.domainSettingsService.resolvedDefaultUriMatchStrategy$,

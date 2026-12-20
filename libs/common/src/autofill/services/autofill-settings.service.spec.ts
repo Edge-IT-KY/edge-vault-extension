@@ -3,10 +3,12 @@ import { BehaviorSubject, firstValueFrom, Observable } from "rxjs";
 
 import { FakeAccountService, FakeStateProvider, mockAccountServiceWith } from "../../../spec";
 import { PolicyService } from "../../admin-console/abstractions/policy/policy.service.abstraction";
+import { EdgeLockedSettings } from "../../edge/edge-locked-settings";
 import { FeatureFlag } from "../../enums/feature-flag.enum";
 import { ConfigService } from "../../platform/abstractions/config/config.service";
 import { UserId } from "../../types/guid";
 import { RestrictedItemTypesService } from "../../vault/services/restricted-item-types.service";
+import { ClearClipboardDelay } from "../constants";
 
 import { AutofillSettingsService } from "./autofill-settings.service";
 
@@ -102,6 +104,25 @@ describe("AutofillSettingsService", () => {
 
       expect(emissions).toEqual([true]);
       subscription.unsubscribe();
+    });
+  });
+
+  describe("clearClipboardDelay$", () => {
+    it("Edge IT Vault: is always one minute", async () => {
+      EdgeLockedSettings.enabled = true;
+      await autofillSettingsService.setClearClipboardDelay(ClearClipboardDelay.Never);
+
+      expect(await firstValueFrom(autofillSettingsService.clearClipboardDelay$)).toBe(
+        ClearClipboardDelay.OneMinute,
+      );
+    });
+
+    it("follows the user's choice when Edge IT settings are off", async () => {
+      await autofillSettingsService.setClearClipboardDelay(ClearClipboardDelay.Never);
+
+      expect(await firstValueFrom(autofillSettingsService.clearClipboardDelay$)).toBe(
+        ClearClipboardDelay.Never,
+      );
     });
   });
 });

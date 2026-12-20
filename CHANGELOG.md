@@ -9,6 +9,18 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.13.0 (2026-12-20)
+
+Brings the extension in line with the Android app (0.2.7) and the iPhone app (0.2.0).
+
+- Locked settings: the vault locks after 15 minutes (an organization's vault timeout policy can still make it shorter
+  or log out instead) and copied passwords are cleared from the clipboard after 1 minute. Settings > Account security
+  and Settings > Autofill show a note that Edge IT sets these instead of the choices.
+- Removed: Send (tab and pages) and Export vault. Edge IT shares passwords with the Commander's one-time password
+  links instead. Old links to those pages open the vault.
+- Unit tests run with the Edge IT settings off (`test.setup.ts`), so upstream specs keep checking upstream
+  behaviour; new specs cover the locked settings and the removed-feature guard.
+
 ## 0.12.5 (2026-12-20)
 
 - **Upstream update:** merged Bitwarden browser-v2026.11.2 (from 2026.11.0). Brings upstream fixes including cipher decrypt fixes, P-384 passkey support and a fix for one bad tab blocking extension startup.
