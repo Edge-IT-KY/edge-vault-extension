@@ -24,7 +24,7 @@ const page = await ctx.newPage();
 await page.goto(`chrome-extension://${id}/popup/index.html`);
 await page.waitForTimeout(6000);
 await page
-  .getByText(/^log in$/i)
+  .getByRole("button", { name: /^log in$/i })
   .first()
   .click()
   .catch(() => {});

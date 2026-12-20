@@ -9,6 +9,14 @@ Every change to the Edge IT Vault extension gets a version number and an entry h
 Bump the version in `package.json`, `apps/browser/package.json`, `apps/browser/src/manifest.json` and
 `apps/browser/src/manifest.v3.json`, then add an entry at the top of this file.
 
+## 0.12.5 (2026-12-20)
+
+- **Upstream update:** merged Bitwarden browser-v2026.11.2 (from 2026.11.0). Brings upstream fixes including cipher decrypt fixes, P-384 passkey support and a fix for one bad tab blocking extension startup.
+- Merged as one ordinary commit with the import commit `25fb378` as the base. Upstream history is NOT added to this repo (it would bring in the non-GPL `bitwarden_license` history); the next upstream merge uses browser-v2026.11.2 as its base the same way.
+- Kept the fork GPL-only: upstream's web, desktop, CLI, e2e, CI, `.storybook` and `bitwarden_license` files were left out, as in the original import.
+- Edge changes carried over: vault.edgeitky.com as the only built-in server (upstream's new Gov region dropped), recovery auto-enroll provider (upstream deleted the old password-reset enrollment provider next to it), Edge help links moved with upstream's relocated fingerprint dialog, registration page and new HTTP-auth warning dialog, branded card pages now read upstream's new `state()` signal.
+- Re-ran `rebrand-locales.mjs` and `rebrand-links.mjs`; `rebrand-links.mjs` now leaves `fillassist.bitwarden.com` (autofill rules download) alone. The smoke test clicks the Log in button by role, since upstream's intro screen changed.
+
 ## 0.12.4 (2026-12-20)
 
 No change to the extension's behaviour.
