@@ -23,7 +23,11 @@ const id = new URL(sw.url()).host;
 const page = await ctx.newPage();
 await page.goto(`chrome-extension://${id}/popup/index.html`);
 await page.waitForTimeout(6000);
-await page.getByText(/^log in$/i).first().click().catch(() => {});
+await page
+  .getByText(/^log in$/i)
+  .first()
+  .click()
+  .catch(() => {});
 await page.waitForTimeout(3000);
 const text = (await page.locator("body").innerText()).replace(/\s+/g, " ").trim();
 await page.screenshot({ path: shot });

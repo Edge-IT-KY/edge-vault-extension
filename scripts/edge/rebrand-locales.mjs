@@ -23,20 +23,31 @@ const rules = [
   [/BITWARDEN/g, BRAND.toUpperCase()],
 ];
 
-let files = 0, changed = 0;
+let files = 0,
+  changed = 0;
 for (const dir of readdirSync(root)) {
   const f = join(root, dir, "messages.json");
   if (!existsSync(f)) continue;
   files++;
   const src = readFileSync(f, "utf8");
   const nl = src.includes("\r\n") ? "\r\n" : "\n";
-  const out = src.split(/\r?\n/).map((line) => {
-    if (!/^\s*"(message|description)"\s*:/.test(line)) return line;
-    // keep $PLACEHOLDER$ tokens intact
-    const parts = line.split(/(\$[A-Za-z0-9_]+\$)/);
-    return parts.map((p) => (/^\$[A-Za-z0-9_]+\$$/.test(p) ? p : rules.reduce((s, [re, to]) => s.replace(re, to), p))).join("");
-  }).join(nl);
+  const out = src
+    .split(/\r?\n/)
+    .map((line) => {
+      if (!/^\s*"(message|description)"\s*:/.test(line)) return line;
+      // keep $PLACEHOLDER$ tokens intact
+      const parts = line.split(/(\$[A-Za-z0-9_]+\$)/);
+      return parts
+        .map((p) =>
+          /^\$[A-Za-z0-9_]+\$$/.test(p) ? p : rules.reduce((s, [re, to]) => s.replace(re, to), p),
+        )
+        .join("");
+    })
+    .join(nl);
   JSON.parse(out.replace(/^﻿/, "")); // must still be valid JSON
-  if (out !== src) { writeFileSync(f, out); changed++; }
+  if (out !== src) {
+    writeFileSync(f, out);
+    changed++;
+  }
 }
 console.log(`locale files: ${files}, changed: ${changed}`);

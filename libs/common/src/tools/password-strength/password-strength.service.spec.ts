@@ -46,14 +46,25 @@ describe("PasswordStrengthService", () => {
 
     it("scores an oversized high-entropy password as strong without hanging", () => {
       const service = new PasswordStrengthService();
+      const prefix = oversizedPassword.substring(0, MAX_PASSWORD_STRENGTH_LENGTH);
+      // Edge IT Vault: warm zxcvbn up first, so the timing measures the capped scoring and not the
+      // one-off JIT start-up.
+      service.getPasswordStrength(prefix);
 
-      const start = Date.now();
+      // Edge IT Vault: compare with scoring the capped prefix instead of a fixed 1 s, which a busy
+      // shared CI runner (24,000 tests in parallel) went over. Uncapped, this input is 4x longer and
+      // zxcvbn is O(n²), so it would take about 16x as long as the prefix.
+      let start = Date.now();
+      service.getPasswordStrength(prefix);
+      const prefixMs = Date.now() - start;
+
+      start = Date.now();
       const result = service.getPasswordStrength(oversizedPassword);
       const elapsedMs = Date.now() - start;
 
       expect(result.score).toBe(4);
       // Bounded work: full-length scoring took seconds in the bug report; the cap keeps it trivial.
-      expect(elapsedMs).toBeLessThan(1000);
+      expect(elapsedMs).toBeLessThan(prefixMs * 4 + 250);
     });
 
     it("scores only the first MAX_PASSWORD_STRENGTH_LENGTH characters", () => {

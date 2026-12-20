@@ -3,7 +3,15 @@
 //   node scripts/edge/package.mjs chrome     (one)
 // Output: dist/edge-it-vault-<version>-<browser>.zip   (manifest.json is at the zip root)
 import { execSync } from "node:child_process";
-import { readFileSync, readdirSync, statSync, mkdirSync, writeFileSync, rmSync, existsSync } from "node:fs";
+import {
+  readFileSync,
+  readdirSync,
+  statSync,
+  mkdirSync,
+  writeFileSync,
+  rmSync,
+  existsSync,
+} from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import JSZip from "jszip";
@@ -18,7 +26,14 @@ mkdirSync(dist, { recursive: true });
 function walk(dir, base = dir) {
   return readdirSync(dir).flatMap((n) => {
     const p = join(dir, n);
-    return statSync(p).isDirectory() ? walk(p, base) : [p.slice(base.length + 1).split("\\").join("/")];
+    return statSync(p).isDirectory()
+      ? walk(p, base)
+      : [
+          p
+            .slice(base.length + 1)
+            .split("\\")
+            .join("/"),
+        ];
   });
 }
 
@@ -30,12 +45,21 @@ for (const target of targets) {
 
   const manifest = JSON.parse(readFileSync(join(build, "manifest.json"), "utf8"));
   if (manifest.manifest_version !== 3) throw new Error("expected a Manifest V3 build");
-  if (manifest.version !== version) throw new Error(`manifest version ${manifest.version} != ${version}`);
+  if (manifest.version !== version)
+    throw new Error(`manifest version ${manifest.version} != ${version}`);
 
   const zip = new JSZip();
   const fixedDate = new Date("2026-01-01T00:00:00Z"); // reproducible zips
-  for (const f of walk(build).sort()) zip.file(f, readFileSync(join(build, f)), { date: fixedDate });
+  for (const f of walk(build).sort())
+    zip.file(f, readFileSync(join(build, f)), { date: fixedDate });
   const out = join(dist, `edge-it-vault-${version}-${target}.zip`);
-  writeFileSync(out, await zip.generateAsync({ type: "nodebuffer", compression: "DEFLATE", compressionOptions: { level: 9 } }));
+  writeFileSync(
+    out,
+    await zip.generateAsync({
+      type: "nodebuffer",
+      compression: "DEFLATE",
+      compressionOptions: { level: 9 },
+    }),
+  );
   console.log(`wrote ${out}`);
 }
