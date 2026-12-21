@@ -6,6 +6,14 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## 2026.12.2 (2026-12-21)
+
+- Edge Add-ons: the first version is submitted in Partner Center, so `publish-edge.yml` now has the product ID
+  (fb453cf8-5ed8-4fda-b96c-03763e8d9e95). New versions upload to Edge Add-ons by themselves once the
+  `EDGE_CLIENT_ID` and `EDGE_API_KEY` secrets are set (`tools/Set-EdgeSecrets.ps1`).
+- Bangla and Hindi: the upstream name, written in those scripts, is replaced with Edge IT Vault everywhere
+  (extension name, description and app text). The Hindi description is shortened to fit Safari's 112-character limit.
+
 ## 2026.12.1 (2026-12-20)
 
 - Version numbers are now Year.Month.Revision, like every other Edge IT app (this release follows 0.13.0).

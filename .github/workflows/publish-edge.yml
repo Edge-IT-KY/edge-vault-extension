@@ -31,7 +31,7 @@ permissions:
 
 env:
   # Not a secret: Partner Center > Edge IT Vault > Extension overview > Product ID. Empty = skip.
-  EDGE_PRODUCT_ID: ""
+  EDGE_PRODUCT_ID: "fb453cf8-5ed8-4fda-b96c-03763e8d9e95"
 
 jobs:
   publish:
