@@ -6,6 +6,14 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## 2026.12.3 (2026-12-22)
+
+- Fixed: the autofill menu in the login box said "No saved logins for this site" while right-click > Autofill login
+  showed the login and filled it. One failed refresh stopped the menu's login list from ever refreshing again until the
+  browser restarted, so every site looked empty. A failed refresh is now logged and the next one works.
+- Fixed: a saved login whose authenticator key is not valid caused such a failure. The login is now listed, just
+  without a code.
+
 ## 2026.12.2 (2026-12-21)
 
 - Edge Add-ons: the first version is submitted in Partner Center, so `publish-edge.yml` now has the product ID

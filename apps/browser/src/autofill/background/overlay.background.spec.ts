@@ -1,5 +1,5 @@
 import { mock, MockProxy, mockReset } from "jest-mock-extended";
-import { BehaviorSubject, of, Subject } from "rxjs";
+import { BehaviorSubject, of, Subject, throwError } from "rxjs";
 import { map } from "rxjs/operators";
 
 import { PolicyService } from "@bitwarden/common/admin-console/abstractions/policy/policy.service.abstraction";
@@ -1134,6 +1134,66 @@ describe("OverlayBackground", () => {
         previousTab,
         { command: "closeAutofillInlineMenu", overlayElement: undefined },
         { frameId: 0 },
+      );
+    });
+
+    it("keeps refreshing the ciphers after an update fails", async () => {
+      getTabFromCurrentWindowIdSpy.mockResolvedValue(tab);
+      cipherService.sortCiphersByLastUsedThenName.mockReturnValue(-1);
+      const error = new Error("lookup failed");
+      cipherService.getAllDecryptedForUrl.mockRejectedValueOnce(error);
+
+      await overlayBackground.updateOverlayCiphers();
+      await flushPromises();
+
+      expect(logService.error).toHaveBeenCalledWith(error);
+
+      cipherService.getAllDecryptedForUrl.mockResolvedValue([loginCipher1]);
+      // Past the 100ms throttle window of the failed update.
+      await new Promise((resolve) => setTimeout(resolve, 150));
+      await overlayBackground.updateOverlayCiphers();
+      await flushPromises();
+
+      expect(Array.from(overlayBackground["inlineMenuCiphers"].values())).toEqual([loginCipher1]);
+    });
+
+    it("still refreshes the ciphers when the tab of the last focused field is gone", async () => {
+      getTabFromCurrentWindowIdSpy.mockResolvedValueOnce(tab);
+      cipherService.getAllDecryptedForUrl.mockResolvedValue([loginCipher1]);
+      overlayBackground["focusedFieldData"] = createFocusedFieldDataMock({ tabId: 15 });
+      getTabSpy.mockRejectedValueOnce(new Error("No tab with id: 15."));
+
+      await overlayBackground.updateOverlayCiphers();
+      await flushPromises();
+
+      expect(Array.from(overlayBackground["inlineMenuCiphers"].values())).toEqual([loginCipher1]);
+    });
+
+    it("lists a login whose authenticator key cannot produce a code", async () => {
+      const badTotpCipher = mock<CipherView>({
+        id: "id-6",
+        name: "name-6",
+        type: CipherType.Login,
+        login: { username: "username-6", password: "password", totp: "not a key", uri: url },
+      });
+      overlayBackground["focusedFieldData"] = createFocusedFieldDataMock({ tabId: tab.id });
+      getTabFromCurrentWindowIdSpy.mockResolvedValueOnce(tab);
+      cipherService.getAllDecryptedForUrl.mockResolvedValue([badTotpCipher]);
+      totpService.getCode$.mockReturnValueOnce(throwError(() => new Error("invalid key")));
+
+      await overlayBackground.updateOverlayCiphers();
+      await flushPromises();
+
+      expect(listPortSpy.postMessage).toHaveBeenCalledWith(
+        expect.objectContaining({
+          command: "updateAutofillInlineMenuListCiphers",
+          ciphers: [
+            expect.objectContaining({
+              name: "name-6",
+              login: expect.objectContaining({ username: "username-6", totp: undefined }),
+            }),
+          ],
+        }),
       );
     });
 
