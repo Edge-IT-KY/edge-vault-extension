@@ -42,9 +42,11 @@ import { algorithmByCurve, EcdsaAlgorithm, preferredAlgorithm } from "./fido2-al
 import { Fido2Utils } from "./fido2-utils";
 import { guidToStandardFormat } from "./guid-utils";
 
-// AAGUID: d548826e-79b4-db40-a3d8-11116f7e8349
+// Edge IT Vault AAGUID: 07ede726-39a8-4708-8f6a-35631c3c697d
+// Sites name a new passkey by this ID. Never change it: it is the ID in the FIDO Metadata Service listing
+// (docs/fido-mds) and must be the same in every Edge IT Vault app.
 export const AAGUID = new Uint8Array([
-  0xd5, 0x48, 0x82, 0x6e, 0x79, 0xb4, 0xdb, 0x40, 0xa3, 0xd8, 0x11, 0x11, 0x6f, 0x7e, 0x83, 0x49,
+  0x07, 0xed, 0xe7, 0x26, 0x39, 0xa8, 0x47, 0x08, 0x8f, 0x6a, 0x35, 0x63, 0x1c, 0x3c, 0x69, 0x7d,
 ]);
 
 const KeyUsages: KeyUsage[] = ["sign"];

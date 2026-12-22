@@ -37,6 +37,7 @@ import { CBOR } from "./cbor";
 import { parseCredentialId } from "./credential-id-utils";
 import { AAGUID, Fido2AuthenticatorService } from "./fido2-authenticator.service";
 import { Fido2Utils } from "./fido2-utils";
+import { guidToStandardFormat } from "./guid-utils";
 
 type ParentWindowReference = string;
 
@@ -439,6 +440,8 @@ describe("FidoAuthenticatorService", () => {
         expect(flags).toEqual(new Uint8Array([0b01011001])); // UP = true, AT = true, BE = true, BS = true
         expect(counter).toEqual(new Uint8Array([0, 0, 0, 0])); // 0 because of new counter
         expect(aaguid).toEqual(AAGUID);
+        // Edge IT Vault ID, not the upstream one. Pinned: the FIDO listing and the other apps use this exact value.
+        expect(guidToStandardFormat(aaguid)).toBe("07ede726-39a8-4708-8f6a-35631c3c697d");
         expect(credentialIdLength).toEqual(new Uint8Array([0, 16])); // 16 bytes because we're using GUIDs
         expect(credentialId).toEqual(credentialIdBytes);
       });
