@@ -50,9 +50,10 @@ Your encrypted vault and account stay on the vault server for as long as you hav
 at any time.
 
 **Deleting your account:** sign in at https://vault.edgeitky.com and use Settings > My account > Delete account, or
-email Support@EdgeITKY.com and we will delete it for you within 30 days. Deleting your account permanently removes your vault, your account information and
-your registered devices from the vault server. Encrypted server backups are overwritten in the normal backup cycle.
-If your account belongs to an organization, your administrator can also remove it.
+email Support@EdgeITKY.com and we will delete it for you within 30 days. Deleting your account permanently removes your
+vault, your account information and your registered devices from the vault server. Encrypted server backups are
+overwritten in the normal backup cycle. If your account belongs to an organization, your administrator can also remove
+it.
 
 Uninstalling the app deletes its local data from your phone.
 
