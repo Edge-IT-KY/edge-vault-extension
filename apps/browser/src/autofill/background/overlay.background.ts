@@ -64,6 +64,7 @@ import { LoginView } from "@bitwarden/common/vault/models/view/login.view";
 import { SshKeyView } from "@bitwarden/common/vault/models/view/ssh-key.view";
 import { CredentialGeneratorService, GenerateRequest, Type } from "@bitwarden/generator-core";
 import { GeneratorHistoryService } from "@bitwarden/generator-history";
+import { TotpResponse } from "@bitwarden/sdk-internal";
 
 // FIXME (PM-22628): Popup imports are forbidden in background
 // eslint-disable-next-line no-restricted-imports
@@ -343,9 +344,15 @@ export class OverlayBackground implements OverlayBackgroundInterface {
     this.updateOverlayCiphers$
       .pipe(
         throttleTime(100, undefined, { leading: true, trailing: true }),
-        switchMap((updateOverlayCiphersParams) =>
-          this.handleOverlayCiphersUpdate(updateOverlayCiphersParams),
-        ),
+        switchMap(async (updateOverlayCiphersParams) => {
+          // An error that reaches this stream ends it. `updateOverlayCiphers` empties the cipher
+          // list before each update, so the menu would show no logins until the browser restarts.
+          try {
+            await this.handleOverlayCiphersUpdate(updateOverlayCiphersParams);
+          } catch (error) {
+            this.logService.error(error);
+          }
+        }),
       )
       .subscribe();
     this.storeInlineMenuFido2Credentials$
@@ -501,7 +508,10 @@ export class OverlayBackground implements OverlayBackgroundInterface {
       this.focusedFieldData.tabId !== undefined &&
       currentTab?.id !== this.focusedFieldData.tabId
     ) {
-      const focusedFieldTab = await BrowserApi.getTab(this.focusedFieldData.tabId);
+      // The tab can already be closed, in which case there is no menu left to close.
+      const focusedFieldTab = await BrowserApi.getTab(this.focusedFieldData.tabId)?.catch(
+        (): null => null,
+      );
       if (focusedFieldTab) {
         this.closeInlineMenu({ tab: focusedFieldTab }, { forceCloseInlineMenu: true });
       }
@@ -897,9 +907,7 @@ export class OverlayBackground implements OverlayBackgroundInterface {
     };
 
     if (cipher.type === CipherType.Login) {
-      const totpResponse = cipher.login?.totp
-        ? await firstValueFrom(this.totpService.getCode$(cipher.login.totp))
-        : undefined;
+      const totpResponse = await this.getTotpResponse(cipher);
 
       const fido2Cred = cipher.login.fido2Credentials?.[0];
       const rpName = typeof fido2Cred?.rpName === "string" ? fido2Cred.rpName : undefined;
@@ -929,6 +937,26 @@ export class OverlayBackground implements OverlayBackgroundInterface {
     inlineMenuData.identity =
       identityData || this.getIdentityCipherData(cipher, showInlineMenuAccountCreation);
     return inlineMenuData;
+  }
+
+  /**
+   * Gets the current verification code of a login. A stored authenticator key that cannot produce
+   * a code (a typo or a bad import) gives no code, so the login itself can still be offered.
+   *
+   * @param cipher - The login cipher to get the code for
+   */
+  private async getTotpResponse(cipher: CipherView): Promise<TotpResponse | undefined> {
+    if (!cipher.login?.totp) {
+      return undefined;
+    }
+
+    try {
+      return await firstValueFrom(this.totpService.getCode$(cipher.login.totp));
+    } catch {
+      // The SDK error is not logged, since it can describe the stored key.
+      this.logService.warning("Could not generate a verification code for an inline menu login.");
+      return undefined;
+    }
   }
 
   /**
