@@ -1,6 +1,6 @@
 # Edge IT Vault for Android: privacy policy
 
-Last updated: December 3, 2026
+Last updated: December 22, 2026
 
 This policy covers the Edge IT Vault app for Android (package `com.edgeitky.vault`), published by Edge IT, LLC
 ("Edge IT", "we"). The browser extension has its own policy in [PRIVACY.md](PRIVACY.md). For everything else Edge IT
@@ -34,8 +34,7 @@ Android app. It is not affiliated with or endorsed by Bitwarden, Inc.
 ## What stays on your phone
 
 - **Autofill.** To fill logins, the app reads the login fields and the name of the app or website you are using,
-  through Android Autofill or, only if you turn it on, the accessibility service. This is used on your phone to match
-  vault items. It is not sent to Edge IT or anyone else.
+  through Android Autofill. This is used on your phone to match vault items. It is not sent to Edge IT or anyone else.
 - **Camera.** Used only when you scan a QR code to add a verification code (TOTP). Images are not stored or sent.
 - **Fingerprint and face unlock.** Handled by Android. The app never receives your biometric data.
 
@@ -50,9 +49,8 @@ Android app. It is not affiliated with or endorsed by Bitwarden, Inc.
 Your encrypted vault and account stay on the vault server for as long as you have an account. You can delete items
 at any time.
 
-**Deleting your account:** in the app, go to Settings > Account security > Delete account. You can also sign in at
-https://vault.edgeitky.com and use Settings > My account > Delete account, or email Support@EdgeITKY.com and we will
-delete it for you within 30 days. Deleting your account permanently removes your vault, your account information and
+**Deleting your account:** sign in at https://vault.edgeitky.com and use Settings > My account > Delete account, or
+email Support@EdgeITKY.com and we will delete it for you within 30 days. Deleting your account permanently removes your vault, your account information and
 your registered devices from the vault server. Encrypted server backups are overwritten in the normal backup cycle.
 If your account belongs to an organization, your administrator can also remove it.
 

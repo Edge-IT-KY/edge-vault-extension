@@ -6,6 +6,12 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-22)
+
+- `PRIVACY-ANDROID.md`: matches the current Android app. The accessibility service (removed in Android 0.2.4) and the
+  in-app Delete account (removed in Android 0.2.7) are gone; accounts are deleted from the web vault or by emailing
+  support. The extension itself did not change, so its version stays 2026.12.3 and nothing goes to the stores.
+
 ## 2026.12.3 (2026-12-22)
 
 - Fixed: the autofill menu in the login box said "No saved logins for this site" while right-click > Autofill login
