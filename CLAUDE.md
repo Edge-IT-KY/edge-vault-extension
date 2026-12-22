@@ -19,3 +19,7 @@ Chrome and Edge extension (Manifest V3) for Edge IT Vault (vault.edgeitky.com, V
 - Every change adds an entry to the top of `CHANGELOG.md`. Change on a branch, open a pull request, merge into `main`. The Back up to R2 workflow keeps the second copy in `edge-code-backups`; if it fails, fix it first.
 - No passwords, keys or tokens in the repo. This extension handles vault data: never log or print secrets.
 - Needs Jeff's OK first: publishing to any browser store, anything that spends money, and any deletion.
+
+## What not to do
+- Don't run `gh` here without `-R Edge-IT-KY/edge-vault-extension`: the `upstream` remote makes it act on `bitwarden/clients`.
+- Don't test an update by swapping an unpacked build in the same browser profile: Chromium keeps the old cached background script. Delete the profile's `Default/Service Worker` folder first.

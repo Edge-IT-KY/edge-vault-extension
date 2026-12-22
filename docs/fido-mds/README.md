@@ -7,7 +7,7 @@ Edge IT Vault app. Sites look the name and logo up in the FIDO Metadata Service,
 
 Not submitted yet. Only Jeff registers the account, accepts the terms and submits.
 
-- `metadata.json`: the full entry, logos included, ready to paste.
+- `metadata.json`: the entry's values, logos included, ready to paste.
 - `logo-light.svg`, `logo-dark.svg`: the same logos as files (SVG Tiny PS, as FIDO requires).
 
 ## Steps (Jeff)
@@ -15,7 +15,9 @@ Not submitted yet. Only Jeff registers the account, accepts the terms and submit
 1. Register at <https://mymds.fidoalliance.org/register> with the company email, read and accept the terms, and wait for
    the approval email.
 2. Open <https://mymds.fidoalliance.org/metadata-management> > **Add New** > **Sample FIDO2 Non-CTAP**.
-3. Replace the sample with the contents of `metadata.json` and submit.
+3. In the sample, set these fields to the values in `metadata.json`: `aaguid`, `friendlyNames`, `description`,
+   `authenticationAlgorithms`, `providerLogoDark` and `providerLogoLight`. Delete `cxConfigURL`, leave the rest alone,
+   and submit.
 
 Cost: FIDO's metadata pages, vendor guide and submission terms state no fee, and the guide says certification is not
 required for a listing. The registration form itself was not checked: stop if it asks for payment.
