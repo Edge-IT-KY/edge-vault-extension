@@ -6,6 +6,13 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## 2026.12.4 (2026-12-22)
+
+- Changed: new passkeys identify themselves with Edge IT Vault's own provider ID instead of the upstream one, so sites
+  stop calling them by the upstream name. Sites show a generic name until the ID is listed with the FIDO Metadata
+  Service; the listing files and steps are in `docs/fido-mds`.
+- Passkeys already saved still sign in and keep their old label on the site.
+
 ## Documents only (2026-12-22)
 
 - `PRIVACY-ANDROID.md`: matches the current Android app. The accessibility service (removed in Android 0.2.4) and the
