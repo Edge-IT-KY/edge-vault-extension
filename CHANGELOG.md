@@ -6,6 +6,14 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-23)
+
+- Guide 2 (HTML and PDF) said nobody can reset a master password, then said Edge IT can. Version 0.10.1 added account
+  recovery but left the old line in. It now says one thing: Edge IT can't see your master password, but can set a new
+  one if account recovery was on for your account before you forgot it, and you keep everything in your vault.
+- Same fix in the `docs/portal` Sign in and Help pages. The live copies are in the edgeitky-site repo and are not
+  changed here. The extension itself did not change, so its version stays 2026.12.4 and nothing goes to the stores.
+
 ## 2026.12.4 (2026-12-22)
 
 - Changed: new passkeys identify themselves with Edge IT Vault's own provider ID instead of the upstream one, so sites
