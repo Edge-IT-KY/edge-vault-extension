@@ -28,4 +28,5 @@ Instructions followed: <https://github.com/passkeydeveloper/passkey-authenticato
 
 - Until the entry is listed, and each site refreshes its copy, new passkeys show a generic name.
 - Passkeys saved before this change keep the old label on the site. They still sign in.
-- `description` names Chrome and Edge only. Add Android and iPhone once those apps send the same ID.
+- `description` names no platform, because every Edge IT Vault app shares this ID and entry. The Android app sends it from
+  0.5.5. The iPhone app probably still sends the upstream ID (not checked).
