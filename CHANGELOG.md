@@ -13,6 +13,8 @@ zeros). Run `node tools/set-version.mjs` with no argument to set the next versio
   one if account recovery was on for your account before you forgot it, and you keep everything in your vault.
 - Same fix in the `docs/portal` Sign in and Help pages. The live copies are in the edgeitky-site repo and are not
   changed here. The extension itself did not change, so its version stays 2026.12.4 and nothing goes to the stores.
+- Guide 4 (HTML and PDF) and the `docs/portal` Emergency access page now also say a reset only works if account recovery
+  was on before you forgot your master password.
 
 ## 2026.12.4 (2026-12-22)
 
