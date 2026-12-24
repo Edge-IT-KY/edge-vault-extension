@@ -6,6 +6,12 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-24, sign-in on phones)
+
+- Added `docs/admin/web-branding/apply-phone-viewport.sh` and `edge-phone-viewport.js`: the web vault's signed-out
+  screens fit phone width; the signed-in vault keeps its desktop layout. Not live until run on the server. No extension
+  change.
+
 ## Documents only (2026-12-24, two-step pages)
 
 - Added `docs/admin/web-branding/apply-connector-titles.sh`: takes "Bitwarden" out of the tab titles and logo labels of
