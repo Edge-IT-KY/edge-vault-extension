@@ -13,6 +13,12 @@ zeros). Run `node tools/set-version.mjs` with no argument to set the next versio
   extension change.
 - `apply-connector-titles.sh` now places its rule above other marked rules, so undoing one never removes another.
 
+## Documents only (2026-12-24, side menu logo)
+
+- Added `docs/admin/web-branding/apply-side-nav-logo.sh` and `edge-side-nav.css`: the white Edge IT logo stays readable
+  on the web vault's light-theme Admin Console menu and on closed side menus. Not live until run on the server. No
+  extension change.
+
 ## Documents only (2026-12-24, sign-in on phones)
 
 - Added `docs/admin/web-branding/apply-phone-viewport.sh` and `edge-phone-viewport.js`: the web vault's signed-out

@@ -85,3 +85,18 @@ drawing in the side menu (a picture, not text).
 
 After a Vaultwarden upgrade, run `--undo` and then the dry run: it stops if the main script no longer has the words it
 looks for.
+
+## Logo on the signed-in side menus (C6)
+
+The signed-in side menus show the white Edge IT logo. The Admin Console menu is pale in the light theme, so the logo
+all but disappears, and on any closed menu the full logo is squeezed too small to read. `edge-side-nav.css` puts a navy
+tile behind the Admin Console logo (light theme only) and shows the emblem alone on closed menus. Copy
+`apply-side-nav-logo.sh` and `edge-side-nav.css` into one folder, then:
+
+    bash apply-side-nav-logo.sh            # dry run
+    bash apply-side-nav-logo.sh --apply    # backs up the Caddyfile, checks, rolls back if a check fails
+    bash apply-side-nav-logo.sh --undo     # roll back
+
+The backup goes to `/opt/vaultwarden/backups/<time>-side-nav-logo/`. Then retest C6 with Ctrl+F5 in both themes, menu
+open and closed. After a Vaultwarden upgrade, check it again: the rules go by the web vault's own element and class
+names. If you edit the `.css` file, update `CSS_MD5` in the script.
