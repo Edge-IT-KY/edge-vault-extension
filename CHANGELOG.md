@@ -6,6 +6,11 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-24, web vault)
+
+- Added `docs/admin/web-branding`: a script and installer that take the Vaultwarden and Bitwarden names off the web
+  vault's signed-out screens (footer lines and logo labels). Not live until run on the server. No extension change.
+
 ## 2026.12.6 (2026-12-23)
 
 - Removed "Create account": accounts are by invite.
