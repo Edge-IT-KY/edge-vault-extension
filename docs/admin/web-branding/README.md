@@ -46,3 +46,19 @@ marked Caddy rewrite that matches only those six pages and uses "Edge IT Vault".
     bash apply-connector-titles.sh            # dry run: shows the live titles and the Caddyfile change
     bash apply-connector-titles.sh --apply    # backs up the Caddyfile, checks, rolls back if a check fails
     bash apply-connector-titles.sh --undo     # roll back
+
+## Sign-in screens on phones (C1)
+
+The web vault asks browsers for a page 1010px wide, so phones show the sign-in screen at under half size.
+`edge-phone-viewport.js` changes only that viewport setting: device width on the signed-out screens (sign-in, single
+sign-on, create account, hint, recovery, lock), and the stock 1010px again in the signed-in vault, which is a desktop
+layout. Copy `apply-phone-viewport.sh` and `edge-phone-viewport.js` into one folder, then:
+
+    bash apply-phone-viewport.sh            # dry run
+    bash apply-phone-viewport.sh --apply    # backs up the Caddyfile, checks, rolls back if a check fails
+    bash apply-phone-viewport.sh --undo     # roll back
+
+It adds one script tag next to the extension-popup tag. The backup goes to
+`/opt/vaultwarden/backups/<time>-phone-viewport/`. Then retest C1 by emulating a phone (an iframe ignores the viewport
+setting). After a Vaultwarden upgrade, check it again: the script tells the screens apart by the web vault's own element
+names (`bit-landing-layout`, `bit-layout`). If you edit the `.js` file, update `JS_MD5` in the script.
