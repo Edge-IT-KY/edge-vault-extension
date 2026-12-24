@@ -6,6 +6,14 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents and server script: account recovery on Vaultwarden 1.38.0 (2026-12-24)
+
+- Added `docs/admin/server-settings`: a script that sets `ENFORCE_SINGLE_ORG_WITH_RESET_PW_POLICY=false`, so account
+  recovery can be turned on for new client organizations again.
+- Admin runbook (HTML and PDF): what was reproduced on 1.38.0, including that the Commander reset button fails for
+  accounts created on 1.38.0 and the web vault's Recover account still works.
+- The extension did not change, so there is no version bump.
+
 ## Documents only: admin runbook (2026-12-24)
 
 - The admin runbook (HTML and PDF) now says the server runs Vaultwarden 1.38.0 with web vault 2026.11.5 (checked live),
