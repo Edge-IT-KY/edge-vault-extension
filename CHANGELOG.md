@@ -6,6 +6,11 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-24, 404 footer)
+
+- Added `docs/admin/web-branding/apply-404-footer.sh`: takes the Vaultwarden and Bitwarden footer off the web vault's
+  "Page not found" page. Not live until run on the server. No extension change.
+
 ## Documents and server script: account recovery on Vaultwarden 1.38.0 (2026-12-24)
 
 - Added `docs/admin/server-settings`: a script that sets `ENFORCE_SINGLE_ORG_WITH_RESET_PW_POLICY=false`, so account
