@@ -6,6 +6,11 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-24)
+
+- Guide 3 (and its web copy in `docs/portal`): the import step said Settings > Vault > Import. The extension's menu is
+  Settings > **Vault options** > Import. PDF rebuilt. No extension change.
+
 ## 2026.12.5 (2026-12-23)
 
 - Safari: removed the "incoming network connections" entitlement (`com.apple.security.network.server`) from the Mac
