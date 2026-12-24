@@ -25,3 +25,14 @@ Bitwarden or Vaultwarden name on sign-in or single sign-on, version number still
 
 After a Vaultwarden upgrade, check C1 again: the script finds the footer by the web vault's own element names.
 If you edit the `.js` file, update `JS_MD5` in the script and the `?v=` number.
+
+## "Page not found" footer (C4)
+
+The 404 page is a Vaultwarden server template, not part of the web vault, and its footer reads
+"Vaultwarden (unofficial Bitwarden® server)". `apply-404-footer.sh` hides it with one rule added to
+`branding/edge-pages.css`, which Caddy already loads on that page. No Caddyfile change, reload or restart. The text is
+hidden, not deleted: it is still in the page source, but not shown or read out by screen readers.
+
+    bash apply-404-footer.sh            # dry run: also checks the live page loads edge-pages.css
+    bash apply-404-footer.sh --apply    # backs up the file, checks, rolls back if a check fails
+    bash apply-404-footer.sh --undo     # roll back
