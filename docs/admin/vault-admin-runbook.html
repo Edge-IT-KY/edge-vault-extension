@@ -92,7 +92,11 @@
 <h2>6. Reset a forgotten master password (account recovery)</h2>
 <p>This is the everyday fix when a client user forgets their master password. Edge IT sets a new master password for them and <b>everything stays</b>: their personal items, folders, attachments and their place in the company organization. It is separate from emergency access (section 5), which a user opts in to and which has a 1-day wait.</p>
 <p>It works because each enrolled member's vault key is also locked with the organization's key. An Owner or Admin can unlock it in their own browser and lock it again with the new master password. The server never sees either password. Vaultwarden 1.37.5 supported this (checked in its source: policy "Account recovery administration", needs working email, which we have). It has not been re-checked on 1.38.0.</p>
-<div class="warn"><strong>Changed in 1.38.0, not yet tried here.</strong> By default the server now expects the <span class="ui">Single organization</span> policy to be on before <span class="ui">Account recovery administration</span> can be turned on (setting <code>ENFORCE_SINGLE_ORG_WITH_RESET_PW_POLICY</code>, from published release summaries). For a new client organization, check that account recovery really turned on. If it did not, turn on <span class="ui">Single organization</span> first, after checking that no client user belongs to a second organization.</div>
+<div class="warn"><strong>Vaultwarden 1.38.0 (tried on a test server, 2026-12-24).</strong>
+<ul>
+  <li>By default the vault refuses to turn on account recovery without the <span class="ui">Single organization</span> policy, so the automatic turn-on fails for a new client. The server setting <code>ENFORCE_SINGLE_ORG_WITH_RESET_PW_POLICY=false</code> restores the earlier behaviour (script and notes in <code>docs/admin/server-settings</code>). Organizations that already had recovery on keep working.</li>
+  <li>For an account created on 1.38.0, the Commander button fails with <span class="ui">Unexpected vault key size for that member</span> until the gateway is updated. Use the web vault instead: sign in as an Owner or Admin, open the organization's <span class="ui">Members</span>, the <span class="ui">&middot;&middot;&middot;</span> menu next to the person, <span class="ui">Recover account</span>.</li>
+</ul></div>
 
 <h3>One-time setup per organization (mostly automatic)</h3>
 <ol class="steps">
@@ -140,7 +144,7 @@
   <tr><td>Invitation emails vs admin panel link</td><td>SMTP is set up, so organization invites send an email with the join link; the admin panel's Invite User sends an account invite only. Not yet seen end to end.</td><td>Test steps 2 and 3</td></tr>
   <tr><td>Microsoft sign-in for client staff</td><td>The Entra app is single-tenant (edgeitky.com), so client users in their own Microsoft 365 tenants use email + master password for now.</td><td>Open decision</td></tr>
   <tr><td>Wait time</td><td>Guide 4 tells clients 1 day (24 hours). Confirmed by Jeff 2026-12-04.</td><td>Jeff</td></tr>
-  <tr><td>Account recovery in the bundled web vault</td><td>The server side was in 1.37.5 (policy, enrollment, recover-account, email); 1.38.0 changed the policy default (section 6) and fixed an enrollment security issue. The menu labels and whether the dialog offers a two-step reset depend on the bundled web vault version.</td><td>Test steps 11 and 12</td></tr>
+  <tr><td>Account recovery in the bundled web vault</td><td>The server side was in 1.37.5 (policy, enrollment, recover-account, email); 1.38.0 changed the policy default and the key format of new accounts (section 6). The menu labels and whether the dialog offers a two-step reset depend on the bundled web vault version.</td><td>Test steps 11 and 12</td></tr>
   <tr><td>Exact button names</td><td>Labels come from the web vault bundled with the server (2026.11.5 with 1.38.0) and may differ slightly from this runbook.</td><td>First real run</td></tr>
 </table>
 </main>
