@@ -62,3 +62,18 @@ It adds one script tag next to the extension-popup tag. The backup goes to
 `/opt/vaultwarden/backups/<time>-phone-viewport/`. Then retest C1 by emulating a phone (an iframe ignores the viewport
 setting). After a Vaultwarden upgrade, check it again: the script tells the screens apart by the web vault's own element
 names (`bit-landing-layout`, `bit-layout`). If you edit the `.js` file, update `JS_MD5` in the script.
+
+## Logo on the signed-in side menus (C6)
+
+The signed-in side menus show the white Edge IT logo. The Admin Console menu is pale in the light theme, so the logo
+all but disappears, and on any closed menu the full logo is squeezed too small to read. `edge-side-nav.css` puts a navy
+tile behind the Admin Console logo (light theme only) and shows the emblem alone on closed menus. Copy
+`apply-side-nav-logo.sh` and `edge-side-nav.css` into one folder, then:
+
+    bash apply-side-nav-logo.sh            # dry run
+    bash apply-side-nav-logo.sh --apply    # backs up the Caddyfile, checks, rolls back if a check fails
+    bash apply-side-nav-logo.sh --undo     # roll back
+
+The backup goes to `/opt/vaultwarden/backups/<time>-side-nav-logo/`. Then retest C6 with Ctrl+F5 in both themes, menu
+open and closed. After a Vaultwarden upgrade, check it again: the rules go by the web vault's own element and class
+names. If you edit the `.css` file, update `CSS_MD5` in the script.
