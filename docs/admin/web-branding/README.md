@@ -1,6 +1,6 @@
 # Web vault: stock names on the signed-out screens
 
-`vault.edgeitky.com` runs the official, unmodified Vaultwarden 1.37.5 web vault. Its signed-out screens put
+`vault.edgeitky.com` runs the official, unmodified Vaultwarden 1.38.0 web vault. Its signed-out screens put
 "Vaultwarden Web" and a Bitwarden/Vaultwarden disclaimer in the footer, and name the logo "Vaultwarden" /
 "Bitwarden logo" for screen readers and hover tips. `edge-name-branding.js` removes the two footer items and renames
 the labels to "Edge IT Vault". The version number stays.

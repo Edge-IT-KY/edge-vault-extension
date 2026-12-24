@@ -6,6 +6,14 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only: admin runbook (2026-12-24)
+
+- The admin runbook (HTML and PDF) now says the server runs Vaultwarden 1.38.0 with web vault 2026.11.5 (checked live),
+  not 1.37.5. Facts that were read in the 1.37.5 source are marked as not re-checked.
+- Added a warning that 1.38.0 by default expects the Single organization policy before account recovery can be turned on.
+- Same version fix in `docs/admin/web-branding/README.md`.
+- The extension did not change, so there is no version bump.
+
 ## Documents only (2026-12-24, web vault)
 
 - Added `docs/admin/web-branding`: a script and installer that take the Vaultwarden and Bitwarden names off the web

@@ -19,7 +19,7 @@
 
 <table>
   <tr><th>Item</th><th>Value</th></tr>
-  <tr><td>Web vault</td><td>https://vault.edgeitky.com (Vaultwarden 1.37.5, official image)</td></tr>
+  <tr><td>Web vault</td><td>https://vault.edgeitky.com (Vaultwarden 1.38.0 with web vault 2026.11.5, official image; checked live 2026-12-24)</td></tr>
   <tr><td>Admin panel</td><td>https://vault.edgeitky.com/admin. The admin token is never written in this document, a ticket or chat. Reset it with <code>C:\Claude Code\EdgeIT-ResetVaultAdminToken.ps1</code> if it is lost.</td></tr>
   <tr><td>Sign-in</td><td>Microsoft single sign-on (edgeitky.com tenant only) or email + master password. New accounts only by invitation (signups off, invitations on).</td></tr>
   <tr><td>Email</td><td>Sent from noreply@edgeitky.com, so invitation and emergency access emails do go out.</td></tr>
@@ -48,7 +48,7 @@
   <li>Click <span class="ui">Submit</span>. Jeff is now the organization's <span class="ui">Owner</span>.</li>
   <li>Before inviting anyone, add the reset account as Admin so account recovery turns on (section 6, "One-time setup per organization"). People who join before that are still enrolled later by the extension, but doing it first covers web-only users too.</li>
 </ol>
-<div class="note"><strong>Why Edge IT stays Owner.</strong> A recovery takeover removes the locked-out user from every organization where they are not an Owner (checked in the Vaultwarden 1.37.5 source). Keeping client users as User or Manager means a takeover never touches the organization itself; you add the user back afterwards.</div>
+<div class="note"><strong>Why Edge IT stays Owner.</strong> A recovery takeover removes the locked-out user from every organization where they are not an Owner (checked in the Vaultwarden 1.37.5 source; not re-checked on 1.38.0). Keeping client users as User or Manager means a takeover never touches the organization itself; you add the user back afterwards.</div>
 
 <h2>3. The Business passwords collection</h2>
 <ol class="steps">
@@ -91,7 +91,8 @@
 
 <h2>6. Reset a forgotten master password (account recovery)</h2>
 <p>This is the everyday fix when a client user forgets their master password. Edge IT sets a new master password for them and <b>everything stays</b>: their personal items, folders, attachments and their place in the company organization. It is separate from emergency access (section 5), which a user opts in to and which has a 1-day wait.</p>
-<p>It works because each enrolled member's vault key is also locked with the organization's key. An Owner or Admin can unlock it in their own browser and lock it again with the new master password. The server never sees either password. Vaultwarden 1.37.5 supports this (checked in its source: policy "Account recovery administration", needs working email, which we have).</p>
+<p>It works because each enrolled member's vault key is also locked with the organization's key. An Owner or Admin can unlock it in their own browser and lock it again with the new master password. The server never sees either password. Vaultwarden 1.37.5 supported this (checked in its source: policy "Account recovery administration", needs working email, which we have). It has not been re-checked on 1.38.0.</p>
+<div class="warn"><strong>Changed in 1.38.0, not yet tried here.</strong> By default the server now expects the <span class="ui">Single organization</span> policy to be on before <span class="ui">Account recovery administration</span> can be turned on (setting <code>ENFORCE_SINGLE_ORG_WITH_RESET_PW_POLICY</code>, from published release summaries). For a new client organization, check that account recovery really turned on. If it did not, turn on <span class="ui">Single organization</span> first, after checking that no client user belongs to a second organization.</div>
 
 <h3>One-time setup per organization (mostly automatic)</h3>
 <ol class="steps">
@@ -135,12 +136,12 @@
 <h2>8. Points still to verify</h2>
 <table>
   <tr><th>Point</th><th>What we know</th><th>Checked by</th></tr>
-  <tr><td>Does emergency access need a premium flag?</td><td>Likely not. Vaultwarden 1.37.5 reports every user as premium and the emergency access code has no premium check (read in the source). Still not seen in the live web vault.</td><td>Test step 5</td></tr>
+  <tr><td>Does emergency access need a premium flag?</td><td>Likely not. Vaultwarden 1.37.5 reported every user as premium and its emergency access code had no premium check (read in the source; not re-checked on 1.38.0). Still not seen in the live web vault.</td><td>Test step 5</td></tr>
   <tr><td>Invitation emails vs admin panel link</td><td>SMTP is set up, so organization invites send an email with the join link; the admin panel's Invite User sends an account invite only. Not yet seen end to end.</td><td>Test steps 2 and 3</td></tr>
   <tr><td>Microsoft sign-in for client staff</td><td>The Entra app is single-tenant (edgeitky.com), so client users in their own Microsoft 365 tenants use email + master password for now.</td><td>Open decision</td></tr>
   <tr><td>Wait time</td><td>Guide 4 tells clients 1 day (24 hours). Confirmed by Jeff 2026-12-04.</td><td>Jeff</td></tr>
-  <tr><td>Account recovery in the bundled web vault</td><td>The server side is in 1.37.5 (policy, enrollment, recover-account, email). The menu labels and whether the dialog offers a two-step reset depend on the bundled web vault version.</td><td>Test steps 11 and 12</td></tr>
-  <tr><td>Exact button names</td><td>Labels come from the web vault bundled with 1.37.5 and may differ slightly from this runbook.</td><td>First real run</td></tr>
+  <tr><td>Account recovery in the bundled web vault</td><td>The server side was in 1.37.5 (policy, enrollment, recover-account, email); 1.38.0 changed the policy default (section 6) and fixed an enrollment security issue. The menu labels and whether the dialog offers a two-step reset depend on the bundled web vault version.</td><td>Test steps 11 and 12</td></tr>
+  <tr><td>Exact button names</td><td>Labels come from the web vault bundled with the server (2026.11.5 with 1.38.0) and may differ slightly from this runbook.</td><td>First real run</td></tr>
 </table>
 </main>
 <footer class="letterfoot">
