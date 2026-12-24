@@ -63,6 +63,29 @@ It adds one script tag next to the extension-popup tag. The backup goes to
 setting). After a Vaultwarden upgrade, check it again: the script tells the screens apart by the web vault's own element
 names (`bit-landing-layout`, `bit-layout`). If you edit the `.js` file, update `JS_MD5` in the script.
 
+## Signed-in screens (C6)
+
+The Invite members box asks for a "Bitwarden account", and so do many other signed-in messages, because the web vault's
+message files carry that name. The tab titles say "Vaultwarden Web". `apply-admin-names.sh` adds one marked Caddy block
+that rewrites those files as they are served, in every language, to "Edge IT Vault". It also renames the entry an
+authenticator app creates for two-step login (new set-ups only). The files on disk and anything people saved are not
+touched.
+
+    bash apply-admin-names.sh            # dry run
+    bash apply-admin-names.sh --apply    # backs up the Caddyfile, checks, rolls back if a check fails
+    bash apply-admin-names.sh --undo     # roll back
+
+The backup goes to `/opt/vaultwarden/backups/<time>-admin-names/`. It reloads Caddy, not Vaultwarden. Browsers keep the
+web vault's files for a week, so the block also makes the page ask for them under a new address (`?edge=1`); open pages
+pick it up on their next reload, within about 10 minutes. If you change a rewrite later, raise that number.
+
+Names that stay on purpose: "Bitwarden Authenticator", "Bitwarden CLI" and "Bitwarden Directory Connector" are separate
+programs, and web addresses such as bitwarden.com are unchanged. Not covered: e-mails the server sends, and the logo
+drawing in the side menu (a picture, not text).
+
+After a Vaultwarden upgrade, run `--undo` and then the dry run: it stops if the main script no longer has the words it
+looks for.
+
 ## Logo on the signed-in side menus (C6)
 
 The signed-in side menus show the white Edge IT logo. The Admin Console menu is pale in the light theme, so the logo

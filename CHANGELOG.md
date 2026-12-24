@@ -6,6 +6,13 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-24, signed-in names)
+
+- Added `docs/admin/web-branding/apply-admin-names.sh`: takes "Bitwarden" and "Vaultwarden" out of the signed-in web
+  vault (Invite members box and other messages, tab titles, two-step entry name). Not live until run on the server. No
+  extension change.
+- `apply-connector-titles.sh` now places its rule above other marked rules, so undoing one never removes another.
+
 ## Documents only (2026-12-24, side menu logo)
 
 - Added `docs/admin/web-branding/apply-side-nav-logo.sh` and `edge-side-nav.css`: the white Edge IT logo stays readable
