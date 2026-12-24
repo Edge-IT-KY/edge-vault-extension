@@ -1,0 +1,12 @@
+/* Edge IT Vault web vault: keep the white Edge IT logo readable on the signed-in side menus.
+   The Admin Console menu is pale in the light theme, so its logo gets a navy tile. */
+.theme_light app-side-nav[variant="secondary"] bit-nav-logo a:has(svg) {
+  background-color: #06004f !important;
+  --tw-ring-color: #8fa9ee !important;
+}
+/* A closed side menu is too narrow for the full logo, so it shows the emblem alone. */
+bit-nav-logo a[class*="h-[55px]"]:has(svg)::after {
+  inset: 10px 4px;
+  background-image: url("/edge-branding/edge-it-emblem-white.svg");
+  background-position: center;
+}
