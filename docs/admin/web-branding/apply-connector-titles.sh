@@ -41,7 +41,7 @@ fi
 [ "$MODE" = "dry" ] || [ "$MODE" = "--apply" ] || die "unknown option $MODE"
 grep -qF "$START" "$CADDYFILE" && die "already applied (found '$START' in the Caddyfile)"
 # The rule goes just above the first existing rewrite, at the same level.
-LINE=$( { grep -nE '^[[:space:]]*replace[[:space:]]' "$CADDYFILE" || true; } | head -1 | cut -d: -f1)
+LINE=$( { grep -nE '^[[:space:]]*(replace[[:space:]]|# edge-[a-z0-9-]+ start)' "$CADDYFILE" || true; } | head -1 | cut -d: -f1)
 [ -n "$LINE" ] || die "no existing 'replace' rule in the Caddyfile; send this output to Claude"
 
 titles() {
