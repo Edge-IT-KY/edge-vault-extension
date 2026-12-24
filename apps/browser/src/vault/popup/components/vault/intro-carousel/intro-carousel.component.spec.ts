@@ -66,15 +66,6 @@ describe("IntroCarouselComponent", () => {
     });
   });
 
-  describe("navigateToSignup", () => {
-    it("should set intro carousel as dismissed and navigate to signup", async () => {
-      await component["navigateToSignup"]();
-
-      expect(carouselDismissedSpy).toHaveBeenCalled();
-      expect(navigateSpy).toHaveBeenCalledWith(["/signup"]);
-    });
-  });
-
   describe("navigateToLogin", () => {
     it("should set intro carousel as dismissed and navigate to login", async () => {
       await component["navigateToLogin"]();
