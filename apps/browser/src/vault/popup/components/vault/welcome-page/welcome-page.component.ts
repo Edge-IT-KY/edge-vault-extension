@@ -71,11 +71,6 @@ export class WelcomePageComponent implements OnInit {
     });
   }
 
-  protected async navigateToSignup() {
-    await this.introCarouselService.setIntroCarouselDismissed();
-    await this.router.navigate(["/signup"]);
-  }
-
   protected async navigateToLogin() {
     await this.introCarouselService.setIntroCarouselDismissed();
     await this.router.navigate(["/login"]);

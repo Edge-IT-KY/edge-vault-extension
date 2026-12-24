@@ -71,13 +71,6 @@ describe("WelcomePageComponent", () => {
     expect(mockToastService.showToast).not.toHaveBeenCalled();
   });
 
-  it("dismisses the intro and navigates to signup", async () => {
-    await component["navigateToSignup"]();
-
-    expect(mockIntroCarouselService.setIntroCarouselDismissed).toHaveBeenCalled();
-    expect(mockRouter.navigate).toHaveBeenCalledWith(["/signup"]);
-  });
-
   it("dismisses the intro and navigates to login", async () => {
     await component["navigateToLogin"]();
 
