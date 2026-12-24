@@ -1,0 +1,27 @@
+# Web vault: stock names on the signed-out screens
+
+`vault.edgeitky.com` runs the official, unmodified Vaultwarden 1.38.0 web vault. Its signed-out screens put
+"Vaultwarden Web" and a Bitwarden/Vaultwarden disclaimer in the footer, and name the logo "Vaultwarden" /
+"Bitwarden logo" for screen readers and hover tips. `edge-name-branding.js` removes the two footer items and renames
+the labels to "Edge IT Vault". The version number stays.
+
+## Why the disclaimer can go (checked 2026-12-24)
+
+- The web vault is GPL-3.0. GPL section 5(d) is about "Appropriate Legal Notices" (copyright, no warranty, license).
+  The disclaimer is none of those, and nothing is modified or passed on: a script only changes what the page shows.
+- [Bitwarden's trademark guidelines](https://github.com/bitwarden/server/blob/main/TRADEMARK_GUIDELINES.md) require a
+  trademark notice from people licensed to use the marks. Taking the names off the screen uses no mark.
+
+## Put it live (Build and Deploy, on the vault VPS as root)
+
+Copy `apply-name-branding.sh` and `edge-name-branding.js` into one folder, then:
+
+    bash apply-name-branding.sh            # dry run
+    bash apply-name-branding.sh --apply    # backs up the Caddyfile, checks, rolls back if a check fails
+    bash apply-name-branding.sh --undo     # roll back
+
+The backup goes to `/opt/vaultwarden/backups/<time>-name-branding/`. Then retest C1 with Ctrl+F5: no
+Bitwarden or Vaultwarden name on sign-in or single sign-on, version number still in the footer.
+
+After a Vaultwarden upgrade, check C1 again: the script finds the footer by the web vault's own element names.
+If you edit the `.js` file, update `JS_MD5` in the script and the `?v=` number.

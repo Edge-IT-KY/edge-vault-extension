@@ -11,7 +11,13 @@ zeros). Run `node tools/set-version.mjs` with no argument to set the next versio
 - The admin runbook (HTML and PDF) now says the server runs Vaultwarden 1.38.0 with web vault 2026.11.5 (checked live),
   not 1.37.5. Facts that were read in the 1.37.5 source are marked as not re-checked.
 - Added a warning that 1.38.0 by default expects the Single organization policy before account recovery can be turned on.
+- Same version fix in `docs/admin/web-branding/README.md`.
 - The extension did not change, so there is no version bump.
+
+## Documents only (2026-12-24, web vault)
+
+- Added `docs/admin/web-branding`: a script and installer that take the Vaultwarden and Bitwarden names off the web
+  vault's signed-out screens (footer lines and logo labels). Not live until run on the server. No extension change.
 
 ## 2026.12.6 (2026-12-23)
 
