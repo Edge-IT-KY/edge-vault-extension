@@ -8,6 +8,8 @@ zeros). Run `node tools/set-version.mjs` with no argument to set the next versio
 
 ## Documents only (2026-12-24)
 
+- Guide 3 (and its web copy in `docs/portal`): the import step said Settings > Vault > Import. The extension's menu is
+  Settings > **Vault options** > Import. PDF rebuilt. No extension change.
 - Guide 1 (HTML and PDF) and the `docs/portal` Install page described the old icon, a white E on a blue tile. They now
   describe the current one, a blue padlock with a white E on a navy tile, which looks gray until you sign in.
 - The live copies are in the edgeitky-site repo and are not changed here. The extension itself did not change, so there
