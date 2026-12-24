@@ -6,6 +6,10 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## 2026.12.6 (2026-12-23)
+
+- Removed "Create account": accounts are by invite.
+
 ## 2026.12.5 (2026-12-23)
 
 - Safari: removed the "incoming network connections" entitlement (`com.apple.security.network.server`) from the Mac
