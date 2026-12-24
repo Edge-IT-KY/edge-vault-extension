@@ -6,6 +6,11 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-24, two-step pages)
+
+- Added `docs/admin/web-branding/apply-connector-titles.sh`: takes "Bitwarden" out of the tab titles and logo labels of
+  the web vault's two-step and redirect pages. Not live until run on the server. No extension change.
+
 ## Documents only (2026-12-24, 404 footer)
 
 - Added `docs/admin/web-branding/apply-404-footer.sh`: takes the Vaultwarden and Bitwarden footer off the web vault's

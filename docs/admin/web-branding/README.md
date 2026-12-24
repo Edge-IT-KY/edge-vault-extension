@@ -36,3 +36,13 @@ hidden, not deleted: it is still in the page source, but not shown or read out b
     bash apply-404-footer.sh            # dry run: also checks the live page loads edge-pages.css
     bash apply-404-footer.sh --apply    # backs up the file, checks, rolls back if a check fails
     bash apply-404-footer.sh --undo     # roll back
+
+## Two-step and redirect pages (C4)
+
+`webauthn-connector.html`, its fallback and mobile versions and the three redirect pages are static files with
+"Bitwarden" tab titles (some also label the logo "Bitwarden" or "Vaultwarden"). `apply-connector-titles.sh` adds one
+marked Caddy rewrite that matches only those six pages and uses "Edge IT Vault". It reloads Caddy, not Vaultwarden.
+
+    bash apply-connector-titles.sh            # dry run: shows the live titles and the Caddyfile change
+    bash apply-connector-titles.sh --apply    # backs up the Caddyfile, checks, rolls back if a check fails
+    bash apply-connector-titles.sh --undo     # roll back
