@@ -6,6 +6,13 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-24)
+
+- Guide 1 (HTML and PDF) and the `docs/portal` Install page described the old icon, a white E on a blue tile. They now
+  describe the current one, a blue padlock with a white E on a navy tile, which looks gray until you sign in.
+- The live copies are in the edgeitky-site repo and are not changed here. The extension itself did not change, so there
+  is no version bump.
+
 ## 2026.12.5 (2026-12-23)
 
 - Safari: removed the "incoming network connections" entitlement (`com.apple.security.network.server`) from the Mac
