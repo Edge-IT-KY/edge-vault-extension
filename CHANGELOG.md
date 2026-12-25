@@ -6,6 +6,12 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-25, FIDO listing)
+
+- `docs/fido-mds`: the steps now match FIDO's portal guide (account approval, Analyze, Save, Publish), the status is
+  current, and the iPhone app is noted as sending Edge IT Vault's ID. `metadata.json` gains `icon` and `iconDark`, which
+  the portal asks for. No extension change.
+
 ## Documents only (2026-12-24, signed-in names)
 
 - Added `docs/admin/web-branding/apply-admin-names.sh`: takes "Bitwarden" and "Vaultwarden" out of the signed-in web
