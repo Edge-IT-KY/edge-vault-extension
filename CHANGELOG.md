@@ -6,6 +6,12 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-25, signed-in names, ready-made files)
+
+- `docs/admin/web-branding/apply-admin-names.sh` now rewrites the message files once and serves them compressed instead
+  of rewriting each request, which made sign-in slow. It also checks size and speed. Not live until run on the server.
+  No extension change.
+
 ## Documents only (2026-12-25, signed-in names, second try)
 
 - `docs/admin/web-branding/apply-admin-names.sh` now fits the server's existing rules: it only rewrites the message
