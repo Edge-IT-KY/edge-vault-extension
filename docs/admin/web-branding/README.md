@@ -66,22 +66,21 @@ names (`bit-landing-layout`, `bit-layout`). If you edit the `.js` file, update `
 ## Signed-in screens (C6)
 
 The Invite members box asks for a "Bitwarden account", and so do many other signed-in messages, because the web vault's
-message files carry that name. `apply-admin-names.sh` adds one marked Caddy block that rewrites those files as they are
-served, in every language, to "Edge IT Vault". Tab titles and the two-step entry name were already handled by the
-server's `@main_js` rule.
+message files carry that name. `apply-admin-names.sh` rewrites all of them once, in every language, compresses them and
+saves them in `branding/admin-names/`, where Caddy hands them out as they are. (Rewriting on every request made the
+English file 695 KB and 4 to 6 seconds on the live server.)
 
-    bash apply-admin-names.sh            # dry run
-    bash apply-admin-names.sh --apply    # backs up the Caddyfile, checks, rolls back if a check fails
+    bash apply-admin-names.sh            # dry run: builds aside, changes nothing
+    bash apply-admin-names.sh --apply    # backs up the Caddyfile, checks size, speed and content, rolls back on failure
     bash apply-admin-names.sh --undo     # roll back
 
 The backup goes to `/opt/vaultwarden/backups/<time>-admin-names/`. It reloads Caddy, not Vaultwarden. Browsers keep the
-web vault's files for a week, so it also updates two existing lines to make them fetch the message files again:
+web vault's files for a week, so it also points the stale `@main_js` message file line at the current build and adds
+`-names2` to the main script's `?v=edgeN` number. Open pages pick it up on their next reload, within about 10 minutes.
 
-- The `@main_js` line for the message file address expected `?cache=rjxzf` and no longer matched. It now matches any value.
-- The `?v=edgeN` number on the main script tag gets `-names` added. Open pages pick it up on their next reload, within
-  about 10 minutes.
+**After a Vaultwarden upgrade** the block no longer answers, so the new build's own files are served (stock names back,
+nothing broken). Run `--undo` and apply again. The `@main_js` line must hold `rjxzf` for the script to apply, which
+`--undo` restores.
 
 Names that stay on purpose: "Bitwarden Authenticator", "Bitwarden CLI" and "Bitwarden Directory Connector" are separate
 programs, and web addresses such as bitwarden.com are unchanged. Not covered: e-mails the server sends.
-
-After a Vaultwarden upgrade, check C6 again. If you change a rewrite later, change the `?v=` number too.
