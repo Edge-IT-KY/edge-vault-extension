@@ -213,7 +213,7 @@ export class VaultTimeoutSettingsService implements VaultTimeoutSettingsServiceA
     // if current vault timeout is null, apply the client specific default
     currentVaultTimeout = currentVaultTimeout ?? this.defaultVaultTimeout;
 
-    // Edge IT Vault: the vault always locks after 15 minutes. A policy below can only shorten it.
+    // Edge IT Vault: the vault always locks after 4 hours without use. A policy below can only shorten it.
     if (EdgeLockedSettings.enabled) {
       currentVaultTimeout = EdgeLockedSettings.vaultTimeoutMinutes;
     }
