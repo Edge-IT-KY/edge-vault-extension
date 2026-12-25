@@ -1,0 +1,13 @@
+/* Edge IT Vault web vault: "Already have an account? Log in" under the create account card.
+   The page behind it is navy in both themes, so it takes light colors, not the theme's text colors. */
+auth-anon-layout auth-registration-start-secondary > span {
+  color: rgba(255, 255, 255, 0.78) !important;
+}
+auth-anon-layout auth-registration-start-secondary a,
+auth-anon-layout auth-registration-start-secondary a span {
+  color: #bcccf6 !important;
+}
+auth-anon-layout auth-registration-start-secondary a:hover,
+auth-anon-layout auth-registration-start-secondary a:hover span {
+  color: #fff !important;
+}
