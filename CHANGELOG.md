@@ -6,6 +6,12 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-25, signed-in names, second try)
+
+- `docs/admin/web-branding/apply-admin-names.sh` now fits the server's existing rules: it only rewrites the message
+  files, repairs the stale message file address rule, and marks the main script address so browsers fetch again. Not
+  live until run on the server. No extension change.
+
 ## Documents only (2026-12-25, create account screen)
 
 - Added `docs/admin/web-branding/apply-signup-link.sh`: makes "Already have an account? Log in" readable on the web
