@@ -105,7 +105,7 @@ import { AuthExtensionRoute } from "../constants/auth-extension-route.constant";
   ],
 })
 export class AccountSecurityComponent implements OnInit, OnDestroy {
-  /** Edge IT Vault: the session timeout is set by Edge IT (15 minutes, lock). */
+  /** Edge IT Vault: the session timeout is set by Edge IT (4 hours, lock). */
   protected readonly edgeLockedSettings = EdgeLockedSettings.enabled;
   showMasterPasswordOnClientRestartOption = true;
   showChangeMasterPass = true;

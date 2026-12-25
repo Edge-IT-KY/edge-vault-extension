@@ -6,6 +6,13 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Unreleased (2026-12-25)
+
+- Changed: the extension now locks after 4 hours without use instead of 15 minutes, so the master password is asked
+  for much less often on a computer (Jeff's choice, 2026-12-25). It still locks when the browser restarts, and an
+  organization's vault timeout policy can still shorten it. The Android and iPhone apps stay at 15 minutes. Code:
+  `libs/common/src/edge/edge-locked-settings.ts`.
+
 ## Documents only (2026-12-25, FIDO listing)
 
 - `docs/fido-mds`: the steps now match FIDO's portal guide (account approval, Analyze, Save, Publish), the status is
@@ -61,6 +68,10 @@ zeros). Run `node tools/set-version.mjs` with no argument to set the next versio
 
 - Added `docs/admin/web-branding`: a script and installer that take the Vaultwarden and Bitwarden names off the web
   vault's signed-out screens (footer lines and logo labels). Not live until run on the server. No extension change.
+
+## 2026.12.7 (2026-12-25)
+
+- The vault now locks 4 hours after it was last used, instead of 15 minutes. Restarting the browser still locks it.
 
 ## 2026.12.6 (2026-12-23)
 
