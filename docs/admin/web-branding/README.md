@@ -66,51 +66,22 @@ names (`bit-landing-layout`, `bit-layout`). If you edit the `.js` file, update `
 ## Signed-in screens (C6)
 
 The Invite members box asks for a "Bitwarden account", and so do many other signed-in messages, because the web vault's
-message files carry that name. The tab titles say "Vaultwarden Web". `apply-admin-names.sh` adds one marked Caddy block
-that rewrites those files as they are served, in every language, to "Edge IT Vault". It also renames the entry an
-authenticator app creates for two-step login (new set-ups only). The files on disk and anything people saved are not
-touched.
+message files carry that name. `apply-admin-names.sh` adds one marked Caddy block that rewrites those files as they are
+served, in every language, to "Edge IT Vault". Tab titles and the two-step entry name were already handled by the
+server's `@main_js` rule.
 
     bash apply-admin-names.sh            # dry run
     bash apply-admin-names.sh --apply    # backs up the Caddyfile, checks, rolls back if a check fails
     bash apply-admin-names.sh --undo     # roll back
 
 The backup goes to `/opt/vaultwarden/backups/<time>-admin-names/`. It reloads Caddy, not Vaultwarden. Browsers keep the
-web vault's files for a week, so the block also makes the page ask for them under a new address (`?edge=1`); open pages
-pick it up on their next reload, within about 10 minutes. If you change a rewrite later, raise that number.
+web vault's files for a week, so it also updates two existing lines to make them fetch the message files again:
+
+- The `@main_js` line for the message file address expected `?cache=rjxzf` and no longer matched. It now matches any value.
+- The `?v=edgeN` number on the main script tag gets `-names` added. Open pages pick it up on their next reload, within
+  about 10 minutes.
 
 Names that stay on purpose: "Bitwarden Authenticator", "Bitwarden CLI" and "Bitwarden Directory Connector" are separate
-programs, and web addresses such as bitwarden.com are unchanged. Not covered: e-mails the server sends, and the logo
-drawing in the side menu (a picture, not text).
+programs, and web addresses such as bitwarden.com are unchanged. Not covered: e-mails the server sends.
 
-After a Vaultwarden upgrade, run `--undo` and then the dry run: it stops if the main script no longer has the words it
-looks for.
-
-## Logo on the signed-in side menus (C6)
-
-The signed-in side menus show the white Edge IT logo. The Admin Console menu is pale in the light theme, so the logo
-all but disappears, and on any closed menu the full logo is squeezed too small to read. `edge-side-nav.css` puts a navy
-tile behind the Admin Console logo (light theme only) and shows the emblem alone on closed menus. Copy
-`apply-side-nav-logo.sh` and `edge-side-nav.css` into one folder, then:
-
-    bash apply-side-nav-logo.sh            # dry run
-    bash apply-side-nav-logo.sh --apply    # backs up the Caddyfile, checks, rolls back if a check fails
-    bash apply-side-nav-logo.sh --undo     # roll back
-
-The backup goes to `/opt/vaultwarden/backups/<time>-side-nav-logo/`. Then retest C6 with Ctrl+F5 in both themes, menu
-open and closed. After a Vaultwarden upgrade, check it again: the rules go by the web vault's own element and class
-names. If you edit the `.css` file, update `CSS_MD5` in the script.
-
-## "Log in" line on the create account screen
-
-"Already have an account? Log in", under the card on `#/signup`, takes the theme's dark text colors but sits on the
-navy page, so in the light theme it can hardly be read. `edge-signup-link.css` gives that line light colors. Copy
-`apply-signup-link.sh` and `edge-signup-link.css` into one folder, then:
-
-    bash apply-signup-link.sh            # dry run
-    bash apply-signup-link.sh --apply    # backs up the Caddyfile, checks, rolls back if a check fails
-    bash apply-signup-link.sh --undo     # roll back
-
-The backup goes to `/opt/vaultwarden/backups/<time>-signup-link/`. Then retest `#/signup` with Ctrl+F5, on a desktop
-and a phone, without sending the form. After a Vaultwarden upgrade, check it again: the rules go by the web vault's
-own element names. If you edit the `.css` file, update `CSS_MD5` in the script.
+After a Vaultwarden upgrade, check C6 again. If you change a rewrite later, change the `?v=` number too.
