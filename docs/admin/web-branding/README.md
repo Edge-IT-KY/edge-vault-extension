@@ -100,3 +100,17 @@ tile behind the Admin Console logo (light theme only) and shows the emblem alone
 The backup goes to `/opt/vaultwarden/backups/<time>-side-nav-logo/`. Then retest C6 with Ctrl+F5 in both themes, menu
 open and closed. After a Vaultwarden upgrade, check it again: the rules go by the web vault's own element and class
 names. If you edit the `.css` file, update `CSS_MD5` in the script.
+
+## "Log in" line on the create account screen
+
+"Already have an account? Log in", under the card on `#/signup`, takes the theme's dark text colors but sits on the
+navy page, so in the light theme it can hardly be read. `edge-signup-link.css` gives that line light colors. Copy
+`apply-signup-link.sh` and `edge-signup-link.css` into one folder, then:
+
+    bash apply-signup-link.sh            # dry run
+    bash apply-signup-link.sh --apply    # backs up the Caddyfile, checks, rolls back if a check fails
+    bash apply-signup-link.sh --undo     # roll back
+
+The backup goes to `/opt/vaultwarden/backups/<time>-signup-link/`. Then retest `#/signup` with Ctrl+F5, on a desktop
+and a phone, without sending the form. After a Vaultwarden upgrade, check it again: the rules go by the web vault's
+own element names. If you edit the `.css` file, update `CSS_MD5` in the script.
