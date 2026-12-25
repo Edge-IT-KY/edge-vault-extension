@@ -69,6 +69,10 @@ zeros). Run `node tools/set-version.mjs` with no argument to set the next versio
 - Added `docs/admin/web-branding`: a script and installer that take the Vaultwarden and Bitwarden names off the web
   vault's signed-out screens (footer lines and logo labels). Not live until run on the server. No extension change.
 
+## 2026.12.7 (2026-12-25)
+
+- The vault now locks 4 hours after it was last used, instead of 15 minutes. Restarting the browser still locks it.
+
 ## 2026.12.6 (2026-12-23)
 
 - Removed "Create account": accounts are by invite.
