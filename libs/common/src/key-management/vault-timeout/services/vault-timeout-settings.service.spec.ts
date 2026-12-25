@@ -495,7 +495,7 @@ describe("VaultTimeoutSettingsService", () => {
     });
 
     describe("no policy", () => {
-      it("Edge IT Vault: returns 15 minutes whatever the user picked", async () => {
+      it("Edge IT Vault: returns 4 hours whatever the user picked", async () => {
         EdgeLockedSettings.enabled = true;
         userDecryptionOptionsSubject.next(new UserDecryptionOptions({ hasMasterPassword: true }));
         policyService.policiesByType$.mockReturnValue(of([]));
@@ -506,7 +506,7 @@ describe("VaultTimeoutSettingsService", () => {
           vaultTimeoutSettingsService.getVaultTimeoutByUserId$(mockUserId),
         );
 
-        expect(result).toBe(EdgeLockedSettings.vaultTimeoutMinutes);
+        expect(result).toBe(240);
       });
 
       it("when vault timeout is null, returns default", async () => {
