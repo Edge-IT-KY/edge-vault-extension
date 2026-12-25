@@ -6,6 +6,12 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-25, setup page wording)
+
+- `docs/admin/web-branding/apply-admin-names.sh` now builds from the files as the site serves them, which restores the
+  "Edge IT Support" / edgeitky.com tip on the setup-extension page. Not live until run on the server. No extension
+  change.
+
 ## Documents only (2026-12-25, signed-in names, ready-made files)
 
 - `docs/admin/web-branding/apply-admin-names.sh` now rewrites the message files once and serves them compressed instead
