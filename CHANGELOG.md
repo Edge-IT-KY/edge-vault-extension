@@ -30,6 +30,12 @@ zeros). Run `node tools/set-version.mjs` with no argument to set the next versio
   vault's create account screen (it was dark text on the navy page). Not live until run on the server. No extension
   change.
 
+## Tools only (2026-12-25, store sends once a day)
+
+- Chrome and Edge are no longer sent to the stores after every merge; the daily release (or a person) starts it (Jeff's
+  release rule).
+- Chrome: a version that is waiting for review is no longer cancelled, except with `replace_pending` for urgent fixes.
+
 ## Unreleased (2026-12-25)
 
 - Changed: the extension now locks after 4 hours without use instead of 15 minutes, so the master password is asked

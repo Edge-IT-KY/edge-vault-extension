@@ -8,7 +8,7 @@
 // What it does:
 //   - Store already has this version (published, or waiting for review): nothing to do.
 //   - Store has a newer version: stop (never goes backwards).
-//   - An older version is waiting for review: cancels that submission, then uploads this one.
+//   - An older version is waiting for review: leaves it alone (CWS_REPLACE_PENDING=1 cancels it first).
 //   - Uploads, waits for the upload to finish, then publishes (goes live by itself once Google approves it).
 import { createSign } from "node:crypto";
 import { readFileSync } from "node:fs";
@@ -41,7 +41,7 @@ const versionOf = (rev) =>
 /**
  * Decides what to do from the store's status. Returns { action: "skip" | "upload" | "stop", cancelFirst, reason }.
  */
-export function plan(status, version) {
+export function plan(status, version, replacePending = false) {
   const published = versionOf(status && status.publishedItemRevisionStatus);
   const sub = status && status.submittedItemRevisionStatus;
   const submitted = versionOf(sub);
@@ -59,6 +59,11 @@ export function plan(status, version) {
     return {
       action: compareVersions(published, version) === 0 ? "skip" : "stop",
       reason: `the store already has ${published}`,
+    };
+  if (pending && !replacePending)
+    return {
+      action: "stop",
+      reason: `${submitted || "an older version"} is still waiting for review; left alone`,
     };
   return {
     action: "upload",
@@ -134,7 +139,7 @@ export async function run(
   };
   const status = () => call("GET", `${API}/v2/${name}:fetchStatus`);
 
-  const p = plan(await status(), version);
+  const p = plan(await status(), version, env.CWS_REPLACE_PENDING === "1");
   log(`Chrome Web Store: ${version}: ${p.action} (${p.reason})`);
   if (p.action !== "upload") return p;
   if (env.CWS_DRY_RUN === "1") {

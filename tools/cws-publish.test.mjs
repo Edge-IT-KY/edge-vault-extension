@@ -45,6 +45,7 @@ test("plan: upload, skip, stop, replace a pending older one", () => {
       submittedItemRevisionStatus: rev("PENDING_REVIEW", "0.10.0"),
     },
     "0.11.0",
+    true,
   );
   assert.deepEqual([p.action, p.cancelFirst], ["upload", true]);
   assert.equal(plan({ takenDown: true }, "0.11.0").action, "stop");
@@ -105,11 +106,22 @@ function setup(status) {
   return { env, fetchFn, calls };
 }
 
+test("run: leaves an older pending review alone unless told to replace it", async () => {
+  const s = setup({
+    publishedItemRevisionStatus: rev("PUBLISHED", "0.9.0"),
+    submittedItemRevisionStatus: rev("PENDING_REVIEW", "0.10.0"),
+  });
+  const r = await run(s.env, s.fetchFn, () => {});
+  assert.equal(r.action, "stop");
+  assert.equal(s.calls.length, 2); // sign-in and status only
+});
+
 test("run: cancels an older pending review, uploads, publishes", async () => {
   const s = setup({
     publishedItemRevisionStatus: rev("PUBLISHED", "0.9.0"),
     submittedItemRevisionStatus: rev("PENDING_REVIEW", "0.10.0"),
   });
+  s.env.CWS_REPLACE_PENDING = "1";
   const r = await run(s.env, s.fetchFn, () => {});
   assert.equal(r.submitted, true);
   assert.deepEqual(
