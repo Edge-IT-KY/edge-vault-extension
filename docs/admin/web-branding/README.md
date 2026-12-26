@@ -67,8 +67,11 @@ names (`bit-landing-layout`, `bit-layout`). If you edit the `.js` file, update `
 
 The Invite members box asks for a "Bitwarden account", and so do many other signed-in messages, because the web vault's
 message files carry that name. `apply-admin-names.sh` rewrites all of them once, in every language, compresses them and
-saves them in `branding/admin-names/`, where Caddy hands them out as they are. (Rewriting on every request made the
+saves them in `branding/admin-names3/`, where Caddy hands them out as they are. (Rewriting on every request made the
 English file 695 KB and 4 to 6 seconds on the live server.)
+
+It builds from the files as the site serves them, so wording added by earlier rules (the English setup-extension page:
+"Edge IT Support", edgeitky.com) is kept. `--apply` over an older version replaces it; `--undo` removes it altogether.
 
     bash apply-admin-names.sh            # dry run: builds aside, changes nothing
     bash apply-admin-names.sh --apply    # backs up the Caddyfile, checks size, speed and content, rolls back on failure
@@ -76,11 +79,10 @@ English file 695 KB and 4 to 6 seconds on the live server.)
 
 The backup goes to `/opt/vaultwarden/backups/<time>-admin-names/`. It reloads Caddy, not Vaultwarden. Browsers keep the
 web vault's files for a week, so it also points the stale `@main_js` message file line at the current build and adds
-`-names2` to the main script's `?v=edgeN` number. Open pages pick it up on their next reload, within about 10 minutes.
+`-names3` to the main script's `?v=edgeN` number. Open pages pick it up on their next reload, within about 10 minutes.
 
 **After a Vaultwarden upgrade** the block no longer answers, so the new build's own files are served (stock names back,
-nothing broken). Run `--undo` and apply again. The `@main_js` line must hold `rjxzf` for the script to apply, which
-`--undo` restores.
+nothing broken). Run `--undo` and apply again. Change `VER` in the script whenever the rewritten files change.
 
 Names that stay on purpose: "Bitwarden Authenticator", "Bitwarden CLI" and "Bitwarden Directory Connector" are separate
 programs, and web addresses such as bitwarden.com are unchanged. Not covered: e-mails the server sends.
