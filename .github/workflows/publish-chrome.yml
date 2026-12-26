@@ -1,6 +1,7 @@
-# Uploads every new version to the Chrome Web Store and submits it for review (Jeff, 2026-12-08: "every time we build
-# one, we always upload it"). Runs after every successful Build on main, or by hand: Actions > Publish to Chrome Web
-# Store > Run workflow (tick "dry run" to only check). Google reviews each version; it goes live by itself once approved.
+# Uploads the version on the chosen branch to the Chrome Web Store and submits it for review. Run by the once-a-day
+# release or by hand: Actions > Publish to Chrome Web Store > Run workflow (tick "dry run" to only check). It leaves a
+# version that is waiting for review alone unless "replace_pending" is ticked (urgent fixes). Google reviews each
+# version; it goes live by itself once approved.
 #
 # Signs in as the Edge IT service account play-publisher@direct-album-514414-j6.iam.gserviceaccount.com (the same one
 # that publishes the Android app). Its JSON key is read from R2 edge-app-keys/android/play-service-account.json with the
@@ -10,14 +11,15 @@
 name: Publish to Chrome Web Store
 
 on:
-  workflow_run:
-    workflows: [Build]
-    types: [completed]
-    branches: [main]
+  # No automatic run: the store gets at most one build a day (Jeff, 2026-12-25), started by the daily release.
   workflow_dispatch:
     inputs:
       dry_run:
         description: "Only check what would happen; upload nothing"
+        type: boolean
+        default: false
+      replace_pending:
+        description: "Urgent fix only: cancel an older version that is waiting for review"
         type: boolean
         default: false
 
@@ -94,6 +96,7 @@ jobs:
           CWS_ZIP: ${{ steps.zip.outputs.zip }}
           CWS_VERSION: ${{ steps.zip.outputs.version }}
           CWS_DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+          CWS_REPLACE_PENDING: ${{ inputs.replace_pending && '1' || '0' }}
         run: node tools/cws-publish.mjs
       - name: Remove the key
         if: always()

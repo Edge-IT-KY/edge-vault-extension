@@ -1,6 +1,6 @@
-# Uploads every new version to Microsoft Edge Add-ons and submits it for certification, like publish-chrome.yml
-# (Jeff, 2026-12-17: "Go" on Edge + Safari). Runs after every successful Build on main, or by hand: Actions > Publish to
-# Edge Add-ons > Run workflow (tick "dry run" to only check). Microsoft reviews each version; it goes live once approved.
+# Uploads the version on the chosen branch to Microsoft Edge Add-ons and submits it for certification, like
+# publish-chrome.yml (Jeff, 2026-12-17: "Go" on Edge + Safari). Run by the once-a-day release or by hand: Actions >
+# Publish to Edge Add-ons > Run workflow (tick "dry run" to only check). Microsoft reviews each version; it goes live once approved.
 #
 # One-time setup (Jeff): the FIRST version is submitted by hand in Partner Center (the API can only update an existing
 # extension). Then Partner Center > Microsoft Edge > Publish API > Create API credentials, and run
@@ -10,10 +10,7 @@
 name: Publish to Edge Add-ons
 
 on:
-  workflow_run:
-    workflows: [Build]
-    types: [completed]
-    branches: [main]
+  # No automatic run: the store gets at most one build a day (Jeff, 2026-12-25), started by the daily release.
   workflow_dispatch:
     inputs:
       dry_run:
