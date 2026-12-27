@@ -2,21 +2,19 @@ import { firstValueFrom } from "rxjs";
 
 // This import has been flagged as unallowed for this class. It may be involved in a circular dependency loop.
 // eslint-disable-next-line no-restricted-imports
-import {
-  OrganizationUserApiService,
-  OrganizationUserResetPasswordEnrollmentRequest,
-} from "@bitwarden/admin-console/common";
+import { OrganizationUserResetPasswordEnrollmentRequest } from "@bitwarden/admin-console/common";
 // This import has been flagged as unallowed for this class. It may be involved in a circular dependency loop.
 // eslint-disable-next-line no-restricted-imports
 import { KdfConfigService, KeyService } from "@bitwarden/key-management";
 // eslint-disable-next-line no-restricted-imports
 import { EncryptService } from "@bitwarden/legacy-crypto";
 
-import { OrganizationApiServiceAbstraction } from "../../admin-console/abstractions/organization/organization-api.service.abstraction";
+import { ApiService } from "../../abstractions/api.service";
 import { OrganizationService } from "../../admin-console/abstractions/organization/organization.service.abstraction";
 import { PolicyService } from "../../admin-console/abstractions/policy/policy.service.abstraction";
 import { OrganizationUserStatusType, PolicyType } from "../../admin-console/enums";
 import { Policy } from "../../admin-console/models/domain/policy";
+import { OrganizationKeysResponse } from "../../admin-console/models/response/organization-keys.response";
 import { MasterPasswordServiceAbstraction } from "../../key-management/master-password/abstractions/master-password.service.abstraction";
 import { LogService } from "../../platform/abstractions/log.service";
 import { Utils } from "../../platform/misc/utils";
@@ -31,6 +29,10 @@ import { UserId } from "../../types/guid";
  * their user key with the organization's public key and sends it to the server, the same request
  * the web vault sends when someone enrolls by hand.
  *
+ * Both requests name the user, so the server and token are that account's even if the user switches
+ * accounts while this runs. Don't use the shared organization API services here: they send as
+ * whichever account is active.
+ *
  * It only acts on organizations whose policy has automatic enrollment on, never throws, and sends
  * nothing when there is nothing to enroll.
  */
@@ -41,8 +43,7 @@ export class EdgeRecoveryAutoEnrollService {
   constructor(
     private readonly organizationService: OrganizationService,
     private readonly policyService: PolicyService,
-    private readonly organizationApiService: OrganizationApiServiceAbstraction,
-    private readonly organizationUserApiService: OrganizationUserApiService,
+    private readonly apiService: ApiService,
     private readonly keyService: KeyService,
     private readonly encryptService: EncryptService,
     private readonly kdfConfigService: KdfConfigService,
@@ -101,8 +102,10 @@ export class EdgeRecoveryAutoEnrollService {
 
       for (const orgId of orgIds) {
         try {
-          const keys = await this.organizationApiService.getKeys(orgId);
-          if (keys?.publicKey == null) {
+          const keys = new OrganizationKeysResponse(
+            await this.apiService.send("GET", `/organizations/${orgId}/keys`, null, userId, true),
+          );
+          if (keys.publicKey == null) {
             continue;
           }
           const encrypted = await this.encryptService.encapsulateKeyUnsigned(
@@ -112,10 +115,12 @@ export class EdgeRecoveryAutoEnrollService {
           const request = new OrganizationUserResetPasswordEnrollmentRequest();
           request.resetPasswordKey = encrypted.encryptedString;
           request.authenticateWith(auth);
-          await this.organizationUserApiService.putOrganizationUserResetPasswordEnrollment(
-            orgId,
-            userId,
+          await this.apiService.send(
+            "PUT",
+            `/organizations/${orgId}/users/${userId}/reset-password-enrollment`,
             request,
+            userId,
+            false,
           );
           enrolled.push(orgId);
         } catch (e) {
