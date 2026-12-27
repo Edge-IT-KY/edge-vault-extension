@@ -6,6 +6,10 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## CI only (2026-12-27, backup job)
+
+- Tightened when the Back up to R2 workflow runs after a Build. No extension change.
+
 ## 2026.12.8 (2026-12-27)
 
 - Account recovery enrollment is more reliable when more than one account is signed in.
