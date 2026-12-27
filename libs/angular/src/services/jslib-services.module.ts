@@ -1461,8 +1461,7 @@ const safeProviders: SafeProvider[] = [
     deps: [
       OrganizationServiceAbstraction,
       PolicyServiceAbstraction,
-      OrganizationApiServiceAbstraction,
-      OrganizationUserApiService,
+      ApiServiceAbstraction,
       KeyService,
       EncryptService,
       KdfConfigService,

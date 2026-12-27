@@ -3,14 +3,11 @@ import { of } from "rxjs";
 
 // This import has been flagged as unallowed for this class. It may be involved in a circular dependency loop.
 // eslint-disable-next-line no-restricted-imports
-import { OrganizationUserApiService } from "@bitwarden/admin-console/common";
-// This import has been flagged as unallowed for this class. It may be involved in a circular dependency loop.
-// eslint-disable-next-line no-restricted-imports
 import { KdfConfigService, KeyService } from "@bitwarden/key-management";
 // eslint-disable-next-line no-restricted-imports
 import { EncryptService } from "@bitwarden/legacy-crypto";
 
-import { OrganizationApiServiceAbstraction } from "../../admin-console/abstractions/organization/organization-api.service.abstraction";
+import { ApiService } from "../../abstractions/api.service";
 import { OrganizationService } from "../../admin-console/abstractions/organization/organization.service.abstraction";
 import { PolicyService } from "../../admin-console/abstractions/policy/policy.service.abstraction";
 import { OrganizationUserStatusType, PolicyType } from "../../admin-console/enums";
@@ -38,8 +35,7 @@ function policy(orgId: string, data: any, enabled = true, type = PolicyType.Rese
 describe("EdgeRecoveryAutoEnrollService", () => {
   let organizationService: MockProxy<OrganizationService>;
   let policyService: MockProxy<PolicyService>;
-  let organizationApiService: MockProxy<OrganizationApiServiceAbstraction>;
-  let organizationUserApiService: MockProxy<OrganizationUserApiService>;
+  let apiService: MockProxy<ApiService>;
   let keyService: MockProxy<KeyService>;
   let encryptService: MockProxy<EncryptService>;
   let kdfConfigService: MockProxy<KdfConfigService>;
@@ -49,8 +45,7 @@ describe("EdgeRecoveryAutoEnrollService", () => {
   beforeEach(() => {
     organizationService = mock<OrganizationService>();
     policyService = mock<PolicyService>();
-    organizationApiService = mock<OrganizationApiServiceAbstraction>();
-    organizationUserApiService = mock<OrganizationUserApiService>();
+    apiService = mock<ApiService>();
     keyService = mock<KeyService>();
     encryptService = mock<EncryptService>();
     kdfConfigService = mock<KdfConfigService>();
@@ -62,7 +57,9 @@ describe("EdgeRecoveryAutoEnrollService", () => {
     masterPasswordService.makeMasterPasswordAuthenticationData.mockResolvedValue({
       masterPasswordAuthenticationHash: "server-hash",
     } as any);
-    organizationApiService.getKeys.mockResolvedValue({ publicKey: "AAAA" } as any);
+    apiService.send.mockImplementation(async (method) =>
+      method === "GET" ? { publicKey: "AAAA" } : undefined,
+    );
     encryptService.encapsulateKeyUnsigned.mockResolvedValue({
       encryptedString: "4.wrapped",
     } as any);
@@ -70,8 +67,7 @@ describe("EdgeRecoveryAutoEnrollService", () => {
     service = new EdgeRecoveryAutoEnrollService(
       organizationService,
       policyService,
-      organizationApiService,
-      organizationUserApiService,
+      apiService,
       keyService,
       encryptService,
       kdfConfigService,
@@ -103,13 +99,10 @@ describe("EdgeRecoveryAutoEnrollService", () => {
     const result = await service.enrollAfterPasswordEntry(userId, "correct horse");
 
     expect(result).toEqual(["auto"]);
-    expect(
-      organizationUserApiService.putOrganizationUserResetPasswordEnrollment,
-    ).toHaveBeenCalledTimes(1);
-    const [orgId, uid, request] =
-      organizationUserApiService.putOrganizationUserResetPasswordEnrollment.mock.calls[0];
-    expect(orgId).toBe("auto");
-    expect(uid).toBe(userId);
+    const puts = apiService.send.mock.calls.filter(([method]) => method === "PUT");
+    expect(puts).toHaveLength(1);
+    const [, path, request] = puts[0];
+    expect(path).toBe("/organizations/auto/users/user-1/reset-password-enrollment");
     expect(request.resetPasswordKey).toBe("4.wrapped");
     expect(request.masterPasswordHash).toBe("server-hash");
     expect(masterPasswordService.makeMasterPasswordAuthenticationData).toHaveBeenCalledWith(
@@ -117,6 +110,25 @@ describe("EdgeRecoveryAutoEnrollService", () => {
       expect.anything(),
       "salt",
     );
+  });
+
+  it("sends every request as the account that entered the password", async () => {
+    organizationService.organizations$.mockReturnValue(of([org("a")]));
+    policyService.policies$.mockReturnValue(of([policy("a", { autoEnrollEnabled: true })]));
+
+    await service.enrollAfterPasswordEntry(userId, "pw");
+
+    // A user id (not `true`, which means "whoever is active") pins server and token.
+    expect(apiService.send.mock.calls).toEqual([
+      ["GET", "/organizations/a/keys", null, userId, true],
+      [
+        "PUT",
+        "/organizations/a/users/user-1/reset-password-enrollment",
+        expect.anything(),
+        userId,
+        false,
+      ],
+    ]);
   });
 
   it("does nothing without a master password", async () => {
@@ -137,13 +149,14 @@ describe("EdgeRecoveryAutoEnrollService", () => {
     policyService.policies$.mockReturnValue(
       of([policy("bad", { autoEnrollEnabled: true }), policy("good", { autoEnrollEnabled: true })]),
     );
-    organizationUserApiService.putOrganizationUserResetPasswordEnrollment.mockImplementation(
-      async (orgId: string) => {
-        if (orgId === "bad") {
-          throw new Error("server said no");
-        }
-      },
-    );
+    apiService.send.mockImplementation(async (method, path) => {
+      if (method === "GET") {
+        return { publicKey: "AAAA" };
+      }
+      if (path.startsWith("/organizations/bad/")) {
+        throw new Error("server said no");
+      }
+    });
 
     await expect(service.enrollAfterPasswordEntry(userId, "pw")).resolves.toEqual(["good"]);
   });
