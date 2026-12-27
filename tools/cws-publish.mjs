@@ -1,6 +1,6 @@
 // Uploads the Chrome zip to the Chrome Web Store and submits it for review (Chrome Web Store API v2).
-// Run by .github/workflows/publish-chrome.yml after every successful Build on main (Jeff, 2026-12-08: "every time we
-// build one, we always upload it"). Uses no packages.
+// Run by .github/workflows/publish-chrome.yml, which is started by the once-a-day release or by hand (Jeff, 2026-12-25:
+// at most one build a day). Uses no packages.
 //
 // Env: CWS_SA_KEY_FILE (service-account JSON key; read from R2 by the workflow, never in the repo),
 //      CWS_PUBLISHER_ID, CWS_ITEM_ID, CWS_ZIP (path to dist/edge-it-vault-<version>-chrome.zip),

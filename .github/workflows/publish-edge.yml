@@ -24,7 +24,6 @@ concurrency:
 
 permissions:
   contents: read
-  actions: read
 
 env:
   # Not a secret: Partner Center > Edge IT Vault > Extension overview > Product ID. Empty = skip.
@@ -34,11 +33,8 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
       - uses: actions/setup-node@v4
         with:
           node-version: 24
@@ -55,16 +51,8 @@ jobs:
             exit 0
           fi
           echo "ready=1" >> "$GITHUB_OUTPUT"
-      - name: Download the zips from the Build run
-        if: steps.setup.outputs.ready == '1' && github.event_name == 'workflow_run'
-        uses: actions/download-artifact@v4
-        with:
-          name: edge-it-vault-zips
-          path: dist
-          run-id: ${{ github.event.workflow_run.id }}
-          github-token: ${{ github.token }}
-      - name: Build the zips (manual run)
-        if: steps.setup.outputs.ready == '1' && github.event_name != 'workflow_run'
+      - name: Build the zips
+        if: steps.setup.outputs.ready == '1'
         run: |
           npm ci --ignore-scripts --no-audit --no-fund
           node scripts/edge/package.mjs edge

@@ -1,5 +1,6 @@
 // Uploads the Edge zip to Microsoft Edge Add-ons and submits it for certification (Edge Add-ons API v1.1).
-// Run by .github/workflows/publish-edge.yml after every successful Build on main, like the Chrome one. Uses no packages.
+// Run by .github/workflows/publish-edge.yml, which is started by the once-a-day release or by hand, like the Chrome one.
+// Uses no packages.
 // The very first version must be submitted by hand in Partner Center; this only updates an existing product.
 //
 // Env: EDGE_PRODUCT_ID (Partner Center > the extension > Extension overview > Product ID; not a secret),
