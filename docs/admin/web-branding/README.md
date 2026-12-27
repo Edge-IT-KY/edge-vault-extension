@@ -63,6 +63,19 @@ It adds one script tag next to the extension-popup tag. The backup goes to
 setting). After a Vaultwarden upgrade, check it again: the script tells the screens apart by the web vault's own element
 names (`bit-landing-layout`, `bit-layout`). If you edit the `.js` file, update `JS_MD5` in the script.
 
+## Signed-in side menus (C6)
+
+The white Edge IT logo is hard to see on the light-theme Admin Console menu and tiny on a closed menu.
+`apply-side-nav-logo.sh` adds one stylesheet, `edge-side-nav.css`. Copy both files into one folder, then run it with no
+option (dry run), `--apply` or `--undo`. It reloads Caddy, not Vaultwarden. The backup goes to
+`/opt/vaultwarden/backups/<time>-side-nav-logo/`. If you edit the `.css` file, update `CSS_MD5` in the script.
+
+## Create account screen
+
+"Already have an account? Log in" is dark text on the navy page. `apply-signup-link.sh` adds one stylesheet,
+`edge-signup-link.css`. Run it the same way, with both files in one folder. The backup goes to
+`/opt/vaultwarden/backups/<time>-signup-link/`. If you edit the `.css` file, update `CSS_MD5` in the script.
+
 ## Signed-in screens (C6)
 
 The Invite members box asks for a "Bitwarden account", and so do many other signed-in messages, because the web vault's
