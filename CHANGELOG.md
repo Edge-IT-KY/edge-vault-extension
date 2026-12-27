@@ -10,6 +10,14 @@ zeros). Run `node tools/set-version.mjs` with no argument to set the next versio
 
 - Removed unused automatic-run steps from the two store publish workflows (they are started by the daily release or by hand) and updated the script comments. No extension change.
 
+## Documents only (2026-12-27, cleanup)
+
+- Removed `docs/portal/` and `scripts/edge/build-portal.mjs`, and the Build step that packaged them. The published
+  client pages at edgeitky.com/vault live in the website's repository.
+- `docs/admin/server-settings/apply-account-recovery-setting.sh`: the check that the setting took effect can no longer
+  fail by chance. No change on the server.
+- `docs/admin/web-branding/README.md` now covers the side menu logo and create account scripts. No extension change.
+
 ## 2026.12.8 (2026-12-27)
 
 - Account recovery enrollment is more reliable when more than one account is signed in.
