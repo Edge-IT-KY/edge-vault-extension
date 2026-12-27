@@ -31,7 +31,7 @@ alive() {
   return 1
 }
 # The resolved compose configuration holds secrets: only ever search it, never print it.
-in_effect() { docker compose config | grep -Eq "$NAME: [\"']?false"; }
+in_effect() { grep -Eq "$NAME: [\"']?false" <<<"$(docker compose config)"; }
 save() { mkdir -p "$BACKUP"; chmod 700 "$BACKUP"; cp -a "$ENVFILE" "$BACKUP/vaultwarden.env"; }
 restore() {
   echo "CHECK FAILED: $1. Putting the old vaultwarden.env back."
