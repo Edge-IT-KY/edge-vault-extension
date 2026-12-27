@@ -9,6 +9,9 @@ zeros). Run `node tools/set-version.mjs` with no argument to set the next versio
 ## CI only (2026-12-27, backup job)
 
 - Tightened when the Back up to R2 workflow runs after a Build. No extension change.
+## CI only (2026-12-27, store publish workflows)
+
+- Removed unused automatic-run steps from the two store publish workflows (they are started by the daily release or by hand) and updated the script comments. No extension change.
 
 ## Documents only (2026-12-27, cleanup)
 
