@@ -73,6 +73,8 @@ type NotificationBarWindowMessage = {
     cipherId?: string;
     task?: NotificationTaskInfo;
     itemName?: string;
+    /** Set when a separate login was created from the update notification */
+    isNewLogin?: boolean;
   };
   error?: string;
   initData?: NotificationBarIframeInitData;

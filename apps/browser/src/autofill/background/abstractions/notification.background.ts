@@ -32,6 +32,10 @@ export type AddLoginNotificationData = {
 export type ChangePasswordNotificationData = {
   cipherIds: CipherView["id"][];
   newPassword: string;
+  /** Username typed on the page, when one was captured; used to save a separate login */
+  username?: string;
+  /** Page the password was typed on */
+  uri?: string;
 };
 
 export type UnlockVaultNotificationData = never;
@@ -149,6 +153,7 @@ export type NotificationBackgroundExtensionMessage = {
   data?: Partial<AdjustNotificationBarMessageData> & Partial<UnlockVaultMessageData>;
   folder?: string;
   edit?: boolean;
+  saveAsNewLogin?: boolean;
   details?: AutofillPageDetails;
   tab?: chrome.tabs.Tab;
   sender?: string;

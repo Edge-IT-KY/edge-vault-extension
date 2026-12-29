@@ -71,6 +71,7 @@ function getI18n() {
     notificationLoginUpdatedConfirmation: chrome.i18n.getMessage(
       "notificationLoginUpdatedConfirmation",
     ),
+    notificationUsernameNotDetected: chrome.i18n.getMessage("notificationUsernameNotDetected"),
     notificationUnlock: chrome.i18n.getMessage("notificationUnlock"),
     notificationUnlockDesc: chrome.i18n.getMessage("notificationUnlockDesc"),
     notificationUpdate: chrome.i18n.getMessage("notificationChangeSave"),
@@ -81,6 +82,7 @@ function getI18n() {
     saveFailureDetails: chrome.i18n.getMessage("saveFailureDetails"),
     saveLogin: chrome.i18n.getMessage("saveLogin"),
     typeLogin: chrome.i18n.getMessage("typeLogin"),
+    username: chrome.i18n.getMessage("username"),
     unlockToSave: chrome.i18n.getMessage("unlockToSave"),
     updateLogin: chrome.i18n.getMessage("updateLogin"),
     updateLoginAction: chrome.i18n.getMessage("updateLoginAction"),
@@ -288,6 +290,7 @@ async function initNotificationBar(message: NotificationBarWindowMessage) {
         personalVaultIsAllowed: !personalVaultDisallowed,
         handleCloseNotification,
         handleSaveAction,
+        handleSaveAsNewLogin,
         handleEditOrUpdateAction,
         i18n,
       }),
@@ -339,6 +342,11 @@ function handleSaveAction(e: Event) {
   }
 }
 
+function handleSaveAsNewLogin(e: Event) {
+  e.preventDefault();
+  sendPlatformMessage({ command: "bgSaveCipher", saveAsNewLogin: true });
+}
+
 function sendSaveCipherMessage(cipherId: CipherView["id"] | null, edit: boolean, folder?: string) {
   sendPlatformMessage({
     command: "bgSaveCipher",
@@ -373,10 +381,13 @@ function openViewVaultItemPopout(cipherId: string) {
 function handleSaveCipherConfirmation(message: NotificationBarWindowMessage) {
   const { theme, type } = notificationBarIframeInitData;
   const { error, data } = message;
-  const { cipherId, task, itemName } = data || {};
+  const { cipherId, task, itemName, isNewLogin } = data || {};
   const i18n = getI18n();
   const resolvedTheme = getResolvedTheme(theme ?? ThemeTypes.Light);
-  const resolvedType = resolveNotificationType(notificationBarIframeInitData);
+  // "Save as new login" is chosen on the update notification but confirms as a new save
+  const resolvedType = isNewLogin
+    ? NotificationTypes.Add
+    : resolveNotificationType(notificationBarIframeInitData);
   const headerMessage = getConfirmationHeaderMessage(i18n, resolvedType, error);
   const notificationTestId = getNotificationTestId(resolvedType, true);
   appendHeaderMessageToTitle(headerMessage);
@@ -397,7 +408,7 @@ function handleSaveCipherConfirmation(message: NotificationBarWindowMessage) {
       notificationTestId,
       task,
       theme: resolvedTheme,
-      type: type as NotificationType,
+      type: isNewLogin ? NotificationTypes.Add : (type as NotificationType),
     }),
     document.body,
   );

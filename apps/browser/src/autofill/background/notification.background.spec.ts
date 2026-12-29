@@ -981,6 +981,7 @@ describe("NotificationBackground", () => {
             mockFormattedURI,
             formEntryData.newPassword,
             tab,
+            formEntryData,
             true, // will yield an unlock prompt followed by an update password prompt
           );
         });
@@ -1077,6 +1078,7 @@ describe("NotificationBackground", () => {
             mockFormattedURI,
             formEntryData.newPassword,
             sender.tab,
+            formEntryData,
           );
         });
 
@@ -1170,6 +1172,7 @@ describe("NotificationBackground", () => {
             mockFormattedURI,
             formEntryData.newPassword,
             sender.tab,
+            formEntryData,
           );
         });
 
@@ -1226,6 +1229,7 @@ describe("NotificationBackground", () => {
             mockFormattedURI,
             formEntryData.newPassword,
             sender.tab,
+            formEntryData,
           );
         });
 
@@ -1322,6 +1326,7 @@ describe("NotificationBackground", () => {
             mockFormattedURI,
             formEntryData.newPassword,
             sender.tab,
+            formEntryData,
           );
         });
 
@@ -1390,6 +1395,7 @@ describe("NotificationBackground", () => {
             mockFormattedURI,
             formEntryData.newPassword,
             sender.tab,
+            formEntryData,
           );
         });
 
@@ -1474,6 +1480,7 @@ describe("NotificationBackground", () => {
             mockFormattedURI,
             formEntryData.newPassword,
             tab,
+            formEntryData,
             true, // will yield an unlock followed by an update password notification
           );
         });
@@ -1526,6 +1533,7 @@ describe("NotificationBackground", () => {
             mockFormattedURI,
             formEntryData.newPassword,
             sender.tab,
+            formEntryData,
           );
         });
 
@@ -1707,6 +1715,7 @@ describe("NotificationBackground", () => {
             mockFormattedURI,
             formEntryData.newPassword,
             tab,
+            formEntryData,
             true, // will yield an unlock followed by an update password notification
           );
         });
@@ -1759,6 +1768,7 @@ describe("NotificationBackground", () => {
             mockFormattedURI,
             formEntryData.newPassword,
             sender.tab,
+            formEntryData,
           );
         });
 
@@ -1882,6 +1892,7 @@ describe("NotificationBackground", () => {
             mockFormattedURI,
             formEntryData.password,
             sender.tab,
+            formEntryData,
           );
         });
 
@@ -1965,6 +1976,7 @@ describe("NotificationBackground", () => {
             mockFormattedURI,
             formEntryData.password,
             sender.tab,
+            formEntryData,
           );
         });
 
@@ -2021,6 +2033,7 @@ describe("NotificationBackground", () => {
             mockFormattedURI,
             formEntryData.password,
             sender.tab,
+            formEntryData,
           );
         });
 
@@ -2177,6 +2190,7 @@ describe("NotificationBackground", () => {
             mockFormattedURI,
             formEntryData.newPassword,
             tab,
+            formEntryData,
             true, // will yield an unlock followed by an update password notification
           );
         });
@@ -2229,6 +2243,7 @@ describe("NotificationBackground", () => {
             mockFormattedURI,
             formEntryData.newPassword,
             sender.tab,
+            formEntryData,
           );
         });
 
@@ -2391,6 +2406,107 @@ describe("NotificationBackground", () => {
           folderExistsSpy = jest.spyOn(notificationBackground as any, "folderExists");
 
           accountService.activeAccount$ = activeAccountSubject;
+        });
+
+        describe("save as new login from the update notification", () => {
+          const sendSaveAsNew = async (username: string | undefined) => {
+            const tab = createChromeTabMock({ id: 1, url: "https://example.com/login" });
+            const sender = mock<chrome.runtime.MessageSender>({ tab });
+            notificationBackground["notificationQueue"] = [
+              mock<AddChangePasswordNotificationQueueMessage>({
+                type: NotificationType.ChangePassword,
+                tab,
+                domain: "example.com",
+                data: {
+                  cipherIds: ["cipher-id-1"],
+                  newPassword: "second-password",
+                  username,
+                  uri: "https://example.com/login",
+                },
+              }),
+            ];
+            jest
+              .spyOn(notificationBackground as any, "removeIndividualVault")
+              .mockResolvedValue(false);
+            createWithServerSpy.mockResolvedValue({ id: "new-id" } as any);
+            editItemSpy.mockImplementation();
+
+            sendMockExtensionMessage({ command: "bgSaveCipher", saveAsNewLogin: true }, sender);
+            await flushPromises();
+            return tab;
+          };
+
+          it("creates a second login and leaves the saved one alone", async () => {
+            const tab = await sendSaveAsNew("second-user");
+
+            expect(updateWithServerSpy).not.toHaveBeenCalled();
+            expect(updatePasswordSpy).not.toHaveBeenCalled();
+            expect(createWithServerSpy).toHaveBeenCalledWith(
+              expect.objectContaining({
+                login: expect.objectContaining({
+                  username: "second-user",
+                  password: "second-password",
+                }),
+              }),
+              expect.anything(),
+            );
+            expect(tabSendMessageDataSpy).toHaveBeenCalledWith(tab, "saveCipherAttemptCompleted", {
+              itemName: "example.com",
+              cipherId: "new-id",
+              isNewLogin: true,
+            });
+          });
+
+          it("handles the second page of a two-step sign-in without touching either saved login", async () => {
+            const tab = createChromeTabMock({ id: 1, url: "https://example.com/password" });
+            const sender = mock<chrome.runtime.MessageSender>({ tab });
+            activeAccountStatusMock$.next(AuthenticationStatus.Unlocked);
+            jest
+              .spyOn(notificationBackground as any, "getEnableChangedPasswordPrompt")
+              .mockResolvedValue(true);
+            getAllDecryptedForUrlSpy.mockResolvedValueOnce([
+              mock<CipherView>({ id: "first", login: { username: "a", password: "one" } }),
+              mock<CipherView>({ id: "second", login: { username: "b", password: "two" } }),
+            ]);
+            editItemSpy.mockImplementation();
+
+            await notificationBackground.triggerCipherNotification(
+              {
+                uri: "https://example.com/password",
+                username: "",
+                password: "three",
+                newPassword: "",
+              },
+              tab,
+            );
+            expect(notificationBackground["notificationQueue"][0]).toEqual(
+              expect.objectContaining({
+                data: {
+                  cipherIds: ["first", "second"],
+                  newPassword: "three",
+                  username: "",
+                  uri: "https://example.com/password",
+                },
+              }),
+            );
+
+            sendMockExtensionMessage({ command: "bgSaveCipher", saveAsNewLogin: true }, sender);
+            await flushPromises();
+
+            expect(updateWithServerSpy).not.toHaveBeenCalled();
+            expect(editItemSpy).toHaveBeenCalledTimes(1);
+          });
+
+          it("opens the editor to add the username when none was captured", async () => {
+            await sendSaveAsNew(undefined);
+
+            expect(updateWithServerSpy).not.toHaveBeenCalled();
+            expect(createWithServerSpy).not.toHaveBeenCalled();
+            expect(editItemSpy).toHaveBeenCalledTimes(1);
+            const [cipher] = editItemSpy.mock.calls[0];
+            expect(cipher.id).toBeFalsy();
+            expect(cipher.login.password).toBe("second-password");
+          });
         });
 
         it("skips saving the cipher if the notification queue does not have a tab that is related to the sender", async () => {

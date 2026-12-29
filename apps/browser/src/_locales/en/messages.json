@@ -1418,6 +1418,10 @@
     "message": "Save as new login",
     "description": "Button text for saving login details as a new entry."
   },
+  "notificationUsernameNotDetected": {
+    "message": "not detected",
+    "description": "Shown after 'Username:' on the update login notification when the page gave no username."
+  },
   "updateLoginAction": {
     "message": "Update login",
     "description": "Button text for updating an existing login entry."

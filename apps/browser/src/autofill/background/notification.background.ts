@@ -771,7 +771,14 @@ export default class NotificationBackground {
         return false;
       }
       // This needs to be the call that includes the full form data
-      await this.pushChangePasswordToQueue(null, loginDomain, newPasswordFieldValue, tab, true);
+      await this.pushChangePasswordToQueue(
+        null,
+        loginDomain,
+        newPasswordFieldValue,
+        tab,
+        data,
+        true,
+      );
 
       return true;
     }
@@ -979,6 +986,7 @@ export default class NotificationBackground {
             // @TODO handle empty strings / incomplete data structure
             data.newPassword || data.password,
             tab,
+            data,
           );
 
           return true;
@@ -1033,6 +1041,7 @@ export default class NotificationBackground {
           // @TODO handle empty strings / incomplete data structure
           data.newPassword || data.password,
           tab,
+          data,
         );
 
         return true;
@@ -1061,6 +1070,7 @@ export default class NotificationBackground {
           // @TODO handle empty strings / incomplete data structure
           data.newPassword || data.password,
           tab,
+          data,
         );
 
         return true;
@@ -1127,6 +1137,7 @@ export default class NotificationBackground {
           // @TODO handle empty strings / incomplete data structure
           data.newPassword || data.password,
           tab,
+          data,
         );
 
         return true;
@@ -1172,6 +1183,7 @@ export default class NotificationBackground {
     loginDomain: string,
     newPassword: string,
     tab: chrome.tabs.Tab,
+    formData: ModifyLoginCipherFormData,
     isVaultLocked = false,
   ) {
     const ciphers = cipherIds ?? [];
@@ -1180,7 +1192,12 @@ export default class NotificationBackground {
     const launchTimestamp = new Date().getTime();
     const message: AddChangePasswordNotificationQueueMessage = {
       type: NotificationType.ChangePassword,
-      data: { cipherIds: ciphers, newPassword: newPassword },
+      data: {
+        cipherIds: ciphers,
+        newPassword: newPassword,
+        username: formData.username,
+        uri: formData.uri,
+      },
       domain: loginDomain,
       tab: tab,
       launchTimestamp,
@@ -1216,6 +1233,7 @@ export default class NotificationBackground {
                 command: message.command,
                 edit: message.edit,
                 folder: message.folder,
+                saveAsNewLogin: message.saveAsNewLogin,
               },
               [RETRY_SENDER]: sender,
             },
@@ -1223,6 +1241,11 @@ export default class NotificationBackground {
           },
         }),
       );
+      return;
+    }
+
+    if (message.saveAsNewLogin) {
+      await this.saveAsNewLogin(tab);
       return;
     }
 
@@ -1360,6 +1383,70 @@ export default class NotificationBackground {
           error: error instanceof Error ? error.message : String(error),
         });
       }
+    }
+  }
+
+  /**
+   * Saves the login from an update notification as a new item, leaving every saved login
+   * unchanged. Without a captured username, or when the personal vault is not allowed, the
+   * editor opens so the user can complete the item before saving.
+   *
+   * @param tab - The tab that the message was sent from
+   */
+  private async saveAsNewLogin(tab: chrome.tabs.Tab) {
+    const index = this.notificationQueue.findIndex(
+      (message) =>
+        message.type === NotificationType.ChangePassword &&
+        message.tab.id === tab.id &&
+        this.queueMessageIsFromTabOrigin(message, tab),
+    );
+    const queueMessage = this.notificationQueue[index] as
+      AddChangePasswordNotificationQueueMessage | undefined;
+    if (!queueMessage) {
+      return;
+    }
+    // Removed before any await so a second click cannot create the item twice
+    this.notificationQueue.splice(index, 1);
+
+    const activeUserId = await firstValueFrom(
+      this.accountService.activeAccount$.pipe(getOptionalUserId),
+    );
+    if (activeUserId == null) {
+      return;
+    }
+
+    if (
+      !(await this.fillCipherPolicy.canOfferSave(saveCandidateFor(queueMessage, tab), activeUserId))
+    ) {
+      await BrowserApi.tabSendMessageData(tab, "closeNotificationBar", { closedByUser: false });
+      return;
+    }
+
+    const { username, uri, newPassword } = queueMessage.data;
+    const newCipher = this.convertAddLoginQueueMessageToCipherView({
+      ...queueMessage,
+      type: NotificationType.AddLogin,
+      data: { username: username ?? "", password: newPassword, uri: uri || (tab.url ?? "") },
+    });
+
+    if (!username || (await this.removeIndividualVault())) {
+      await this.editItem(newCipher, activeUserId, tab);
+      await BrowserApi.tabSendMessage(tab, { command: "closeNotificationBar" });
+      return;
+    }
+
+    try {
+      const resultCipher = await this.cipherService.createWithServer(newCipher, activeUserId);
+      await BrowserApi.tabSendMessageData(tab, "saveCipherAttemptCompleted", {
+        itemName: newCipher.name,
+        cipherId: resultCipher?.id && String(resultCipher.id),
+        isNewLogin: true,
+      });
+      await BrowserApi.tabSendMessage(tab, { command: "addedCipher" });
+    } catch (error) {
+      await BrowserApi.tabSendMessageData(tab, "saveCipherAttemptCompleted", {
+        error: error instanceof Error ? error.message : String(error),
+      });
     }
   }
 
