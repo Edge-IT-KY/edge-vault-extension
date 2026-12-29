@@ -2471,7 +2471,12 @@ describe("NotificationBackground", () => {
             editItemSpy.mockImplementation();
 
             await notificationBackground.triggerCipherNotification(
-              { uri: "https://example.com/password", username: "", password: "three" },
+              {
+                uri: "https://example.com/password",
+                username: "",
+                password: "three",
+                newPassword: "",
+              },
               tab,
             );
             expect(notificationBackground["notificationQueue"][0]).toEqual(
