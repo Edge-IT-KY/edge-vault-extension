@@ -163,6 +163,7 @@ export const mockI18n = {
   opensInANewWindow: "Opens in a new window",
   saveAction: "Save",
   saveAsNewLoginAction: "Save as new login",
+  notificationUsernameNotDetected: "not detected",
   saveFailure: "Error saving",
   saveFailureDetails: "Oh no! We couldn't save this. Try entering the details manually.",
   saveLogin: "Save login",
