@@ -22,6 +22,7 @@ import {
 export type NotificationContainerProps = NotificationBarIframeInitData & {
   handleCloseNotification: (e: Event) => void;
   handleSaveAction: (e: Event) => void;
+  handleSaveAsNewLogin?: (e: Event) => void;
   handleEditOrUpdateAction: (e: Event) => void;
 } & {
   ciphers?: NotificationCipherData[];
@@ -40,6 +41,7 @@ export function NotificationContainer({
   handleCloseNotification,
   handleEditOrUpdateAction,
   handleSaveAction,
+  handleSaveAsNewLogin,
   ciphers,
   collections,
   folders,
@@ -51,6 +53,7 @@ export function NotificationContainer({
   notificationTestId,
   theme = ThemeTypes.Light,
   type,
+  params,
 }: NotificationContainerProps) {
   const showBody = type !== NotificationTypes.Unlock;
 
@@ -75,6 +78,8 @@ export function NotificationContainer({
       }
       ${NotificationFooter({
         handleSaveAction,
+        handleSaveAsNewLogin,
+        username: (params as { username?: string } | undefined)?.username,
         collections,
         folders,
         i18n,

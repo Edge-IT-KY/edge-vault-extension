@@ -6,6 +6,12 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Unreleased
+
+- The "Update existing login" pop-up now also offers **Save as new login**, and shows the username typed on the page (or
+  "not detected"). Saving as new leaves every saved login unchanged; with no username detected, the editor opens so you
+  can add it first.
+
 ## CI only (2026-12-27, backup job)
 
 - Tightened when the Back up to R2 workflow runs after a Build. No extension change.
