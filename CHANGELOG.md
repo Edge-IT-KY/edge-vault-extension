@@ -6,6 +6,11 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-29, saving logins)
+
+- User guide 1 now warns to check the username before clicking Update in the save pop-up, and how to get an old
+  password back from Password history. No extension change.
+
 ## CI only (2026-12-27, backup job)
 
 - Tightened when the Back up to R2 workflow runs after a Build. No extension change.
