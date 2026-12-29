@@ -6,6 +6,12 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Test builds only (2026-12-29, demo sign-in)
+
+- A build made with `EDGE_TEST_BUILD=1` has a **Use demo account** button on the sign-in and lock screens, read from a
+  `demo-account.json` the tester adds to the unpacked folder (`docs/TESTING-DEMO-ACCOUNT.md`). Store zips do not
+  contain the code, and the Build and publish workflows check that. No version change.
+
 ## 2026.12.9 (2026-12-29)
 
 - The "Update existing login" pop-up now also offers **Save as new login**, and shows the username typed on the page (or

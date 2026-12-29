@@ -273,6 +273,19 @@ module.exports.buildConfig = function buildConfig(params) {
       tsconfig: params.tsConfig,
       entryModule: params.popup.entryModule,
       sourceMap: true,
+      // Edge IT: only a test build gets the real test sign-in component; others compile the empty one.
+      fileReplacements:
+        process.env.EDGE_TEST_BUILD === "1"
+          ? {
+              [path.resolve(
+                __dirname,
+                "../../libs/angular/src/edge-test/edge-test-login.component.ts",
+              )]: path.resolve(
+                __dirname,
+                "../../libs/angular/src/edge-test/edge-test-login.component.test-build.ts",
+              ),
+            }
+          : {},
     }),
     new webpack.ProvidePlugin({
       process: "process/browser.js",

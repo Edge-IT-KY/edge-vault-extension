@@ -145,6 +145,7 @@
     <bit-master-password-lock
       [unlockOptions]="unlockOptions"
       [biometricUnlockBtnText]="biometricUnlockBtnText"
+      [accountEmail]="activeAccount?.email ?? ''"
       (successfulUnlock)="successfulMasterPasswordUnlock($event)"
       (swapToBiometrics)="swapUnlockOption(UnlockOption.Biometrics)"
       (swapToPin)="swapUnlockOption(UnlockOption.Pin)"
