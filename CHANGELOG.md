@@ -6,6 +6,11 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-29, Edge install step)
+
+- User guide 1 now has separate Chrome and Microsoft Edge install steps, including **Allow extensions from other
+  stores** in Edge, to match the web install page. No extension change.
+
 ## Documents only (2026-12-29, saving logins)
 
 - User guide 1 now warns to check the username before clicking Update in the save pop-up, and how to get an old
