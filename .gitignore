@@ -53,6 +53,9 @@ documentation.json
 .eslintcache
 storybook-static
 
+# Test sign-in credentials (docs/TESTING-DEMO-ACCOUNT.md): never commit
+demo-account.json
+
 # Local app configuration
 apps/**/config/local.json
 

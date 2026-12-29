@@ -24,6 +24,14 @@ jobs:
         run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Build Chrome and Edge zips
         run: node scripts/edge/package.mjs
+      - name: No demo sign-in code in the store zips
+        run: node scripts/edge/check-test-code.mjs absent dist/*-chrome.zip dist/*-edge.zip
+      - name: Build the test zip (testers only, holds no credentials)
+        env:
+          EDGE_TEST_BUILD: "1"
+        run: node scripts/edge/package.mjs chrome
+      - name: The test zip has the demo sign-in code
+        run: node scripts/edge/check-test-code.mjs present dist/test/*.zip
       - name: No upstream name in the extension text
         run: |
           if grep -rIi --include=messages.json -E '"(message|description)": ".*bitwarden' apps/browser/src/_locales; then
@@ -33,6 +41,11 @@ jobs:
         with:
           name: edge-it-vault-zips
           path: dist/*.zip
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: edge-it-vault-test-zip
+          path: dist/test/*.zip
           if-no-files-found: error
 
   test:

@@ -59,6 +59,8 @@ jobs:
           if [ ! -f "$ZIP" ]; then echo "::error::$ZIP not found"; ls dist; exit 1; fi
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           echo "zip=$ZIP" >> "$GITHUB_OUTPUT"
+      - name: No demo sign-in code in the store zip
+        run: node scripts/edge/check-test-code.mjs absent "${{ steps.zip.outputs.zip }}"
       - name: Get the service-account key
         id: key
         env:

@@ -13,6 +13,8 @@ import { FormBuilder, FormControl, ReactiveFormsModule, Validators } from "@angu
 import { ActivatedRoute, Params, Router, RouterModule } from "@angular/router";
 import { firstValueFrom, Subject, take, takeUntil, skip, combineLatest, startWith } from "rxjs";
 
+import { EdgeTestAccount } from "@bitwarden/angular/edge-test/edge-test-account";
+import { EdgeTestLoginComponent } from "@bitwarden/angular/edge-test/edge-test-login.component";
 import { JslibModule } from "@bitwarden/angular/jslib.module";
 import { LockIcon, VaultIcon, WaveIcon } from "@bitwarden/assets/svg";
 import {
@@ -78,6 +80,7 @@ export enum LoginUiState {
     ButtonModule,
     CheckboxModule,
     CommonModule,
+    EdgeTestLoginComponent,
     FormFieldModule,
     IconButtonModule,
     IconModule,
@@ -378,6 +381,17 @@ export class LoginComponent implements OnInit, OnDestroy {
       await this.handleSubmitError(error);
     }
   };
+
+  /** Edge IT: only test builds ever emit this (see edge-test-login.component). */
+  protected async useTestAccount({ email, password }: EdgeTestAccount): Promise<void> {
+    this.formGroup.controls.email.setValue(email);
+    await this.loginEmailService.setLoginEmail(email);
+    await this.continuePressed();
+    if (this.loginUiState === LoginUiState.MASTER_PASSWORD_ENTRY) {
+      this.formGroup.controls.masterPassword.setValue(password);
+      await this.submit();
+    }
+  }
 
   /**
    * Handles the error from the submit function.

@@ -93,6 +93,7 @@
         </a>
       </div>
     </div>
+    <edge-test-login (picked)="useTestAccount($event)"></edge-test-login>
   </div>
 
   <div [ngClass]="{ 'tw-hidden': loginUiState !== LoginUiState.MASTER_PASSWORD_ENTRY }">

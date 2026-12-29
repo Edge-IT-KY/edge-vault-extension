@@ -2,6 +2,8 @@ import { Component, computed, inject, input, OnDestroy, OnInit, output } from "@
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from "@angular/forms";
 import { firstValueFrom, Subject, takeUntil } from "rxjs";
 
+import { EdgeTestAccount } from "@bitwarden/angular/edge-test/edge-test-account";
+import { EdgeTestLoginComponent } from "@bitwarden/angular/edge-test/edge-test-login.component";
 import { JslibModule } from "@bitwarden/angular/jslib.module";
 import { ClientType } from "@bitwarden/client-type";
 import { AccountService } from "@bitwarden/common/auth/abstractions/account.service";
@@ -38,6 +40,7 @@ import { UnlockViaPrfComponent } from "../unlock-via-prf.component";
     AsyncActionsModule,
     IconButtonModule,
     UnlockViaPrfComponent,
+    EdgeTestLoginComponent,
   ],
 })
 export class MasterPasswordLockComponent implements OnInit, OnDestroy {
@@ -52,6 +55,7 @@ export class MasterPasswordLockComponent implements OnInit, OnDestroy {
 
   readonly unlockOptions = input.required<UnlockOptions>();
   readonly biometricUnlockBtnText = input.required<string>();
+  readonly accountEmail = input("");
   readonly showPinSwap = computed(() => this.unlockOptions().pin.enabled ?? false);
   readonly biometricsAvailable = computed(() => this.unlockOptions().biometrics.enabled ?? false);
   readonly showBiometricsSwap = computed(() => {
@@ -115,6 +119,12 @@ export class MasterPasswordLockComponent implements OnInit, OnDestroy {
 
     await this.unlockViaMasterPassword(masterPassword, activeUserId);
   };
+
+  /** Edge IT: only test builds ever emit this (see edge-test-login.component). */
+  protected async useTestAccount({ password }: EdgeTestAccount): Promise<void> {
+    this.formGroup.controls.masterPassword.setValue(password);
+    await this.submit();
+  }
 
   private async unlockViaMasterPassword(
     masterPassword: string,
