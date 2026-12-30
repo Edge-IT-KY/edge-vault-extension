@@ -6,6 +6,10 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## 2026.12.10 (2026-12-30)
+
+- Fixes to handling of multiple accounts.
+
 ## CI only (2026-12-30, store credentials)
 
 - The Edge publish job takes its credentials from a GitHub environment, and the setup script and docs say so. No
