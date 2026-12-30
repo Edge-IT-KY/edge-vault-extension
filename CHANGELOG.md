@@ -6,6 +6,11 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-30, trial setup go-live)
+
+- Admin runbook section 10: the ordered steps to switch on the trial setup page, and how to use it. No extension
+  change.
+
 ## Documents only (2026-12-30, invite permission wording)
 
 - Admin runbook: the invite box's permission is under **More settings** and starts as **View items**; the steps now say

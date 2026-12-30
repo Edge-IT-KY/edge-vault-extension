@@ -171,6 +171,28 @@
   <li>On the access end date, check the company has its copy. Then Jeff opens the admin panel, <span class="ui">Users</span>, and disables each of that company's trial accounts. Disabling stops sign-in and deletes nothing.</li>
   <li>If they ask to continue later, enable the accounts again. Deleting accounts or the organization needs Jeff's OK.</li>
 </ol>
+
+<h2>10. Turning on the trial setup page</h2>
+<div class="warn">The page (<code>mcp.edgeitky.com/admin/vault-trials</code>) is built but switched off on the vault server. Do these in order. It changes the live vault server, so it starts with Jeff's typed approval. Until it is done, set up trials by hand (section 9). Details: <code>relays/vault/README.md</code> in the gateway repository.</div>
+<ol class="steps">
+  <li><b>Jeff</b> types: <b>Go live with trial setup: new reset account, settings check, relay redeploy with TRIAL_ORGS=on.</b></li>
+  <li><b>Vault project</b>: makes a mail address for a new reset account, used for nothing else.</li>
+  <li><b>Build and Deploy</b>: reads, without changing, these server settings and prints only these lines: signups off, invitations on, organization creation not set (or it includes the new address), <code>ENFORCE_SINGLE_ORG_WITH_RESET_PW_POLICY=false</code>. Checks that invitation emails send. Anything different goes to Jeff before going on.</li>
+  <li><b>Jeff</b>: invites the address from the admin panel, creates the account with its own master password, turns on two-step login and views its API key.</li>
+  <li><b>Jeff</b>: invites that account as <span class="ui">Admin</span> into <b>every existing organization</b>, accepts as that account and confirms it. Skip one and password resets stop working for it after step 6.</li>
+  <li><b>Commander project</b>, on EDG001: backs up the relay's <code>.env</code>, adds <code>RESET_CLIENTID</code>, <code>RESET_CLIENTSECRET</code> (Jeff types both values) and <code>TRIAL_ORGS=on</code>, then redeploys the relay.</li>
+  <li><b>Jeff</b>, in the same sitting: enters the new account's master password in Commander &gt; Admin &gt; AI gateway &gt; Vault &gt; Master password (reset account). Resets fail between steps 6 and 7.</li>
+  <li><b>Commander project</b> checks the relay answers; <b>Jeff</b> checks Commander &gt; Vault resets still lists every organization.</li>
+  <li><b>Test thread with Jeff</b>: one made-up business on the live vault, using Jeff's own plus addresses. Check the emails, confirm, recovery on, one password reset, and that the new user can't create an organization. Removing the test organization afterwards needs Jeff's OK.</li>
+  <li><b>Vault project</b>: updates this runbook.</li>
+</ol>
+<h3>Using the page</h3>
+<ol class="steps">
+  <li>Take the signed sign-up sheet as in section 9. Type the business name and up to 10 addresses, read what it will do, then click <span class="ui">Create and send the invitations</span>.</li>
+  <li>Accept your own <span class="ui">Owner</span> invitation. When people have accepted theirs, click <span class="ui">Confirm those who accepted</span>, and record the dates as in section 9.</li>
+  <li>The page names the shared collection <b>Shared</b> and turns on <span class="ui">Single organization</span>, so someone who already belongs to another organization can't join until they leave it. People added later in the web vault are not counted against the limit.</li>
+</ol>
+<div class="note">To switch the page off again, remove <code>TRIAL_ORGS=on</code> and redeploy the relay. Organizations already made stay as they are.</div>
 </main>
 <footer class="letterfoot">
   <span><b>Edge IT, LLC</b> &middot; 108 Daventry Lane, Suite 101, Louisville, KY 40223</span>
