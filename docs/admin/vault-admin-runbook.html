@@ -147,6 +147,26 @@
   <tr><td>Account recovery in the bundled web vault</td><td>The server side was in 1.37.5 (policy, enrollment, recover-account, email); 1.38.0 changed the policy default and the key format of new accounts (section 6). The menu labels and whether the dialog offers a two-step reset depend on the bundled web vault version.</td><td>Test steps 11 and 12</td></tr>
   <tr><td>Exact button names</td><td>Labels come from the web vault bundled with the server (2026.11.5 with 1.38.0) and may differ slightly from this runbook.</td><td>First real run</td></tr>
 </table>
+
+<h2>9. Free trial companies (60 days)</h2>
+<div class="warn"><strong>Not decided yet.</strong> Price after the trial, any user limit, the last day to claim it, whether existing clients qualify, and how long access lasts after day 60. Don't promise any of these until Jeff has settled them.</div>
+<h3>Taking a sign-up</h3>
+<ol class="steps">
+  <li>Write down the business name, the contact's name, work email and phone, and how many people will use it. Never take a password, and don't sign anyone in on a shared or booth computer. Public sign-ups stay off.</li>
+  <li>Set the company up as in sections 2, 3 and 6 (its own organization, Edge IT as Owner, the reset account as Admin), then invite the contact as in section 4.</li>
+  <li>An invitation link lasts 5 days by default (server setting <code>INVITATION_EXPIRATION_HOURS</code>). Send it when the person can act on it, and send it again if it runs out.</li>
+</ol>
+<h3>Recording the dates</h3>
+<ol class="steps">
+  <li>Add a Commander deal for the company with the trial start date (the day of the first invitation) and the end date 60 days later.</li>
+  <li>Add a Microsoft To Do reminder for Jeff due on day 45.</li>
+</ol>
+<h3>If they don't continue</h3>
+<ol class="steps">
+  <li>Tell the contact the date in writing before anything changes (an outside message: Jeff approves it).</li>
+  <li>Each person exports their own passwords (Guide 5). Edge IT, as Owner, exports the company's shared passwords as a password-protected file and hands it to the company owner, with the file password given by phone.</li>
+  <li>Don't disable or delete accounts until the company has its copy. A disabled account can't sign in to export. Deleting accounts or the organization needs Jeff's OK.</li>
+</ol>
 </main>
 <footer class="letterfoot">
   <span><b>Edge IT, LLC</b> &middot; 108 Daventry Lane, Suite 101, Louisville, KY 40223</span>
