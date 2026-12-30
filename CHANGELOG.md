@@ -6,6 +6,12 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-30, other stock emails)
+
+- `docs/admin/email-templates`: Edge IT Vault versions of the email sign-in code, protected-action code, invite
+  accepted, invite confirmed and SMTP test emails, which otherwise say "Vaultwarden". Not live until
+  `apply-stock-emails.sh` is run on the vault server. No extension change.
+
 ## Documents only (2026-12-30, Send code email)
 
 - `docs/admin/email-templates`: Edge IT Vault version of the Send verification-code email added in Vaultwarden 1.38.0,
