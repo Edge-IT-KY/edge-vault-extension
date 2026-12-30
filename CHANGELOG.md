@@ -6,6 +6,12 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-30, guide links)
+
+- The links in the guides overview PDF now open the guides on edgeitky.com/vault. Before, they pointed to files on the
+  computer that built the PDF. `build-guides.mjs` now stops if a guide has a link that would not work in a PDF.
+  No extension change.
+
 ## Documents only (2026-12-30, free trial preparation)
 
 - New user guide 5, **Take your passwords with you** (export). Admin runbook section 9 covers taking a trial sign-up,
