@@ -11,6 +11,17 @@ zeros). Run `node tools/set-version.mjs` with no argument to set the next versio
 - The Edge publish job takes its credentials from a GitHub environment, and the setup script and docs say so. No
   extension change, no version bump.
 
+## Documents only (2026-12-30, guide links)
+
+- The links in the guides overview PDF now open the guides on edgeitky.com/vault. Before, they pointed to files on the
+  computer that built the PDF. `build-guides.mjs` now stops if a guide has a link that would not work in a PDF.
+  No extension change.
+
+## Documents only (2026-12-30, free trial procedure)
+
+- Admin runbook section 9 covers the sign-up sheet, noting the first sign-in date and turning access off. No extension
+  change.
+
 ## Documents only (2026-12-30, free trial preparation)
 
 - New user guide 5, **Take your passwords with you** (export). Admin runbook section 9 covers taking a trial sign-up,

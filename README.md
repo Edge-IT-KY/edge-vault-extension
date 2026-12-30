@@ -29,7 +29,8 @@ A quick browser check of the built popup (title, branding, no upstream name): `n
 
 CI: the **Build** workflow builds both zips on every pull request and uploads them as an artifact. The **Back up to R2**
 workflow copies the source and the latest zips to the Edge IT R2 bucket `edge-code-backups` (needs the
-`CLOUDFLARE_API_TOKEN` repository secret).
+`CLOUDFLARE_API_TOKEN` secret in the GitHub environment `cloudflare`, limited to `main`;
+run it and the Chrome publish workflow from `main`).
 
 ## What changed vs upstream
 
