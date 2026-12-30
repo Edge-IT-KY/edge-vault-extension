@@ -31,7 +31,8 @@ for (const dir of dirs)
       }
       return bad;
     }, PUBLIC_PDF_BASE);
-    if (badLinks.length) throw new Error(`${file}: links that won't work in a PDF: ${badLinks.join(", ")}`);
+    if (badLinks.length)
+      throw new Error(`${file}: links that won't work in a PDF: ${badLinks.join(", ")}`);
     const out = join(dir, "pdf", file.replace(/\.html$/, ".pdf"));
     await page.pdf({ path: out, format: "Letter", printBackground: true, preferCSSPageSize: true });
     console.log(`wrote ${out}`);
