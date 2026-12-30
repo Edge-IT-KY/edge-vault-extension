@@ -54,7 +54,7 @@
 <ol class="steps">
   <li>Open the organization (product switcher &gt; <span class="ui">Admin Console</span>, then pick the organization).</li>
   <li>Go to <span class="ui">Collections</span>. If Business passwords doesn't exist, click <span class="ui">New</span> &gt; <span class="ui">Collection</span>, name it <b>Business passwords</b>, and save.</li>
-  <li>Edit the collection's <span class="ui">Access</span>: Jeff (Owner) has access to everything already. Add client users as you invite them (section 4) with <span class="ui">Can edit</span>, or <span class="ui">Can view</span> for staff who only use the passwords.</li>
+  <li>Edit the collection's <span class="ui">Access</span>: Jeff (Owner) has access to everything already. Add client users as you invite them (section 4) with <span class="ui">Edit items</span>, or <span class="ui">View items</span> for staff who only use the passwords.</li>
   <li>Personal passwords stay in each user's own vault. Only shared company logins go in Business passwords.</li>
 </ol>
 
@@ -63,7 +63,7 @@
 <ol class="steps">
   <li>In the organization, go to <span class="ui">Members</span> and click <span class="ui">Invite member</span>.</li>
   <li>Enter the person's work email. Role: <span class="ui">User</span> for most staff; <span class="ui">Manager</span> only for a client contact who should manage the collection. Don't make client users Owner or Admin.</li>
-  <li>Under <span class="ui">Collections</span>, give access to <b>Business passwords</b> (Can edit or Can view), then click <span class="ui">Save</span>.</li>
+  <li>Under <span class="ui">Collections</span>, give access to <b>Business passwords</b>. The permission is under <span class="ui">More settings</span> and starts as <span class="ui">View items</span>: change it to <span class="ui">Edit items</span> unless the person should only use the passwords. Then click <span class="ui">Save</span>.</li>
   <li>The person gets an email from noreply@edgeitky.com, clicks the link, and creates their account (Guide 2). Edge IT staff can use Microsoft sign-in; client staff whose email isn't in the edgeitky.com tenant use email + master password.</li>
   <li>When their status shows <span class="ui">Needs confirmation</span>, open the <span class="ui">&middot;&middot;&middot;</span> menu next to them and click <span class="ui">Confirm</span>. Until you confirm, they can't see Business passwords.</li>
 </ol>
@@ -123,7 +123,7 @@
 <table>
   <tr><th>#</th><th>Step</th><th>Pass if</th></tr>
   <tr><td>1</td><td>Create a test organization "Edge IT Test" with collection Business passwords (sections 2 and 3).</td><td>Org and collection exist; Jeff is Owner.</td></tr>
-  <tr><td>2</td><td>Invite the throwaway address as User with Can edit on Business passwords.</td><td>Invitation email arrives from noreply@edgeitky.com.</td></tr>
+  <tr><td>2</td><td>Invite the throwaway address as User with Edit items on Business passwords.</td><td>Invitation email arrives from noreply@edgeitky.com.</td></tr>
   <tr><td>3</td><td>Open the link in a private window and create the account with email + master password.</td><td>Account created even though signups are off.</td></tr>
   <tr><td>4</td><td>As Jeff, confirm the member. As the test user, add one fake login to Business passwords.</td><td>Jeff sees the fake login in the org vault.</td></tr>
   <tr><td>5</td><td>As the test user, turn on two-step login, then add vault-recovery@edgeitky.com as emergency contact: Takeover, 1 day.</td><td>The Emergency access page loads with no premium prompt; the invite email reaches vault-recovery.</td></tr>
@@ -150,6 +150,7 @@
 
 <h2>9. Free trial companies (60 days)</h2>
 <div class="note">The offer, its limits and its price are in the approved trial terms, which are not kept in this repository. Show nothing to a prospect until Jeff has OK'd publishing or sending it.</div>
+<p>Invite trial users as in section 4, and check the permission under <span class="ui">More settings</span> says <span class="ui">Edit items</span>.</p>
 <h3>Taking a sign-up</h3>
 <ol class="steps">
   <li>Use the trial sign-up sheet: business name, contact, work email, phone, number of users, and the contact's signature agreeing to the trial terms. Check the business qualifies and is within the user limit. Never take a password, and don't sign anyone in on a shared or booth computer. Public sign-ups stay off.</li>
