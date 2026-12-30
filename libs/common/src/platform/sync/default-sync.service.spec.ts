@@ -512,6 +512,20 @@ describe("DefaultSyncService", () => {
         );
       });
 
+      it("logs out the synced user, not the active one, when its security stamp changed", async () => {
+        const user1Sync = deferred<SyncResponse>();
+        apiService.getSync.mockReturnValueOnce(user1Sync.promise);
+        tokenService.getSecurityStamp.mockResolvedValue("old-stamp");
+
+        const user1FullSync = sut.fullSync(true);
+        await flushPromises();
+        activeAccount.next({ id: user2 } as Account);
+        user1Sync.resolve(syncResponseFor(user1));
+        await user1FullSync;
+
+        expect(logoutCallback).toHaveBeenCalledWith("invalidSecurityStamp", user1);
+      });
+
       it("does not refresh the token when a sync for the same user is already in flight", async () => {
         const user1Sync = deferred<SyncResponse>();
         apiService.getSync.mockReturnValueOnce(user1Sync.promise);
