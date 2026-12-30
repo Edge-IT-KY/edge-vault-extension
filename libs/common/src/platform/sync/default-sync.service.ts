@@ -265,7 +265,7 @@ export class DefaultSyncService extends CoreSyncService {
     const response = await this.apiService.getAccountRevisionDate(userId);
     if (response < 0 && this.logoutCallback) {
       // Account was deleted, log out now
-      await this.logoutCallback("accountDeleted");
+      await this.logoutCallback("accountDeleted", userId);
     }
 
     if (new Date(response) <= lastSync) {
@@ -278,7 +278,7 @@ export class DefaultSyncService extends CoreSyncService {
     const stamp = await this.tokenService.getSecurityStamp(response.id);
     if (stamp != null && stamp !== response.securityStamp) {
       if (this.logoutCallback != null) {
-        await this.logoutCallback("invalidSecurityStamp");
+        await this.logoutCallback("invalidSecurityStamp", response.id as UserId);
       }
 
       throw new Error("Stamp has changed");

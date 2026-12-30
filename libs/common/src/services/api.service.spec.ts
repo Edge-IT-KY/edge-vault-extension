@@ -33,7 +33,7 @@ describe("ApiService", () => {
   let appIdService: MockProxy<AppIdService>;
   let refreshAccessTokenErrorCallback: jest.Mock<void, []>;
   let logService: MockProxy<LogService>;
-  let logoutCallback: jest.Mock<Promise<void>, [reason: LogoutReason]>;
+  let logoutCallback: jest.Mock<Promise<void>, [reason: LogoutReason, userId?: UserId]>;
   let vaultTimeoutSettingsService: MockProxy<VaultTimeoutSettingsService>;
   let accountService: MockProxy<AccountService>;
   let httpOperations: MockProxy<HttpOperations>;
@@ -602,6 +602,58 @@ describe("ApiService", () => {
       expect(logoutCallback).not.toHaveBeenCalled();
     });
 
+    it.each([401, 403])(
+      "names the requesting user, not the active one, when logging out on a %s",
+      async (status) => {
+        environmentService.getEnvironment$.calledWith(testInactiveUser).mockReturnValue(
+          of({
+            getApiUrl: () => "https://example.com",
+          } satisfies Partial<Environment> as Environment),
+        );
+        tokenService.getAccessToken.calledWith(testInactiveUser).mockResolvedValue("token");
+        tokenService.tokenNeedsRefresh.calledWith(testInactiveUser).mockResolvedValue(false);
+
+        sut.nativeFetch = () =>
+          Promise.resolve({
+            ok: false,
+            status,
+            json: () => Promise.resolve({ message: "Denied" }),
+            headers: new Headers({ "content-type": "application/json" }),
+          } satisfies Partial<Response> as Response);
+
+        await expect(
+          sut.send("GET", "/something", null, testInactiveUser, true, null, null),
+        ).rejects.toMatchObject({ message: "Denied" });
+
+        expect(logoutCallback).toHaveBeenCalledTimes(1);
+        expect(logoutCallback).toHaveBeenCalledWith("invalidAccessToken", testInactiveUser);
+      },
+    );
+
+    it("names the user whose session expired when a token refresh is refused", async () => {
+      environmentService.getEnvironment$.calledWith(testInactiveUser).mockReturnValue(
+        of({
+          getIdentityUrl: () => "https://identity.example.com",
+        } satisfies Partial<Environment> as Environment),
+      );
+      tokenService.getRefreshToken.calledWith(testInactiveUser).mockResolvedValue("refresh");
+      tokenService.decodeAccessToken
+        .calledWith(testInactiveUser)
+        .mockResolvedValue({ client_id: "web" });
+
+      sut.nativeFetch = () =>
+        Promise.resolve({
+          ok: false,
+          status: 400,
+          json: () => Promise.resolve({ error: "invalid_grant" }),
+          headers: new Headers({ "content-type": "application/json" }),
+        } satisfies Partial<Response> as Response);
+
+      await expect(sut["refreshAccessToken"](testInactiveUser)).rejects.toBeDefined();
+
+      expect(logoutCallback).toHaveBeenCalledWith("sessionExpired", testInactiveUser);
+    });
+
     it("does not retry when hasResponse is false", async () => {
       environmentService.environment$ = of({
         getApiUrl: () => "https://example.com",
@@ -888,7 +940,7 @@ describe("ApiService", () => {
       ).rejects.toMatchObject({ message: "Still Unauthorized" });
 
       expect(nativeFetch).toHaveBeenCalledTimes(3);
-      expect(logoutCallback).toHaveBeenCalledWith("invalidAccessToken");
+      expect(logoutCallback).toHaveBeenCalledWith("invalidAccessToken", testActiveUser);
     });
 
     it("handles concurrent requests that both receive 401 and share token refresh", async () => {
@@ -1056,7 +1108,7 @@ describe("ApiService", () => {
         async () => await sut.send("GET", "/something", null, true, true, null, null),
       ).rejects.toMatchObject({ message: "Forbidden" });
 
-      expect(logoutCallback).toHaveBeenCalledWith("invalidAccessToken");
+      expect(logoutCallback).toHaveBeenCalledWith("invalidAccessToken", testActiveUser);
     });
 
     it("does not attempt to log out unauthenticated user", async () => {

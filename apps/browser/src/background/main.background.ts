@@ -2114,7 +2114,10 @@ export default class MainBackground {
         ? await firstValueFrom(this.accountService.nextUpAccount$.pipe(map((a) => a?.id)))
         : null;
 
-    await this.switchAccount(newActiveUser);
+    // Logging out a background account must leave the active one selected.
+    if (userBeingLoggedOut === activeUserId) {
+      await this.switchAccount(newActiveUser);
+    }
 
     // HACK: We shouldn't wait for the authentication status to change but instead subscribe to the
     // authentication status to do various actions.
@@ -2171,7 +2174,9 @@ export default class MainBackground {
       // eslint-disable-next-line @typescript-eslint/no-floating-promises
       BrowserApi.sendMessage("updateBadge");
     }
-    await this.mainContextMenuHandler?.noAccess();
+    if (userBeingLoggedOut === activeUserId) {
+      await this.mainContextMenuHandler?.noAccess();
+    }
     await this.systemService.clearPendingClipboard();
     await this.processReloadService.reloadProcess();
   }

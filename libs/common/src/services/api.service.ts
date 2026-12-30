@@ -135,7 +135,7 @@ export class ApiService implements ApiServiceAbstraction {
     private appIdService: AppIdService,
     private refreshAccessTokenErrorCallback: () => void,
     private logService: LogService,
-    private logoutCallback: (logoutReason: LogoutReason) => Promise<void>,
+    private logoutCallback: (logoutReason: LogoutReason, userId?: UserId) => Promise<void>,
     private vaultTimeoutSettingsService: VaultTimeoutSettingsService,
     private readonly accountService: AccountService,
     private readonly httpOperations: HttpOperations,
@@ -426,7 +426,7 @@ export class ApiService implements ApiServiceAbstraction {
       });
       const response = await this.nativeXMLHttpRequest(request, options.onProgress);
       if (response.status !== HttpStatusCode.Ok && response.status !== HttpStatusCode.Created) {
-        throw await this.handleApiRequestError(response, true);
+        throw await this.handleApiRequestError(response, userId);
       }
       return response;
     }
@@ -1083,7 +1083,7 @@ export class ApiService implements ApiServiceAbstraction {
     );
 
     if (response.status !== HttpStatusCode.Ok) {
-      const error = await this.handleApiRequestError(response, true);
+      const error = await this.handleApiRequestError(response, activeUser);
       return Promise.reject(error);
     }
   }
@@ -1101,7 +1101,7 @@ export class ApiService implements ApiServiceAbstraction {
     );
 
     if (response.status !== HttpStatusCode.Ok) {
-      const error = await this.handleApiRequestError(response, true);
+      const error = await this.handleApiRequestError(response, await this.getActiveUser());
       return Promise.reject(error);
     }
   }
@@ -1230,7 +1230,7 @@ export class ApiService implements ApiServiceAbstraction {
       const body = await response.json();
       return new SsoPreValidateResponse(body);
     } else {
-      const error = await this.handleApiRequestError(response, false);
+      const error = await this.handleApiRequestError(response, null);
       return Promise.reject(error);
     }
   }
@@ -1385,7 +1385,7 @@ export class ApiService implements ApiServiceAbstraction {
       );
       return refreshedTokens.accessToken;
     } else {
-      const error = await this.handleTokenRefreshRequestError(response);
+      const error = await this.handleTokenRefreshRequestError(response, userId);
       return Promise.reject(error);
     }
   }
@@ -1507,7 +1507,7 @@ export class ApiService implements ApiServiceAbstraction {
       const blob = await response.blob();
       return { blob, fileName };
     } else if (!responseIsSuccess && response.status !== HttpStatusCode.NoContent) {
-      const error = await this.handleApiRequestError(response, userIdMakingRequest != null);
+      const error = await this.handleApiRequestError(response, userIdMakingRequest);
       return Promise.reject(error);
     }
   }
@@ -1621,23 +1621,24 @@ export class ApiService implements ApiServiceAbstraction {
   /**
    * Handle an error response from a request to the Bitwarden API.
    * If the request is made with an access token (aka the user is authenticated),
-   * and we receive a 401 or 403 response, we will log the user out, as this indicates
+   * and we receive a 401 or 403 response, we will log that user out, as this indicates
    * that the access token used on the request is either expired or does not have the appropriate permissions.
    * It is unlikely that it is expired, as we attempt to refresh the token on initial failure.
    * @param response The response from the API request
-   * @param userIsAuthenticated A boolean indicating whether this is an authenticated request.
+   * @param userId The user the request was made for, or null for an unauthenticated request.
+   * This is not necessarily the active user.
    * @returns An ErrorResponse with a message based on the response status.
    */
   private async handleApiRequestError(
     response: Response,
-    userIsAuthenticated: boolean,
+    userId: UserId | null,
   ): Promise<ErrorResponse> {
     if (
-      userIsAuthenticated &&
+      userId != null &&
       (response.status === HttpStatusCode.Unauthorized ||
         response.status === HttpStatusCode.Forbidden)
     ) {
-      await this.logoutCallback("invalidAccessToken");
+      await this.logoutCallback("invalidAccessToken", userId);
     }
 
     const responseJson = await this.getJsonResponse(response);
@@ -1654,14 +1655,17 @@ export class ApiService implements ApiServiceAbstraction {
    * @param response The response from the token refresh request.
    * @returns An ErrorResponse with a message based on the response status.
    */
-  private async handleTokenRefreshRequestError(response: Response): Promise<ErrorResponse> {
+  private async handleTokenRefreshRequestError(
+    response: Response,
+    userId: UserId,
+  ): Promise<ErrorResponse> {
     const responseJson = await this.getJsonResponse(response);
 
     // IdentityServer will return an invalid_grant response if the refresh token has expired.
     // This means that the user's session has expired, and they need to log out.
     // We issue the logoutCallback() to log the user out through messaging.
     if (response.status === HttpStatusCode.BadRequest && responseJson?.error === "invalid_grant") {
-      await this.logoutCallback("sessionExpired");
+      await this.logoutCallback("sessionExpired", userId);
     }
 
     return new ErrorResponse(responseJson, response.status, true);
