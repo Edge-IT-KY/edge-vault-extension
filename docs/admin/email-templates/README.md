@@ -4,21 +4,28 @@
 override files in `/opt/vaultwarden/data/templates/email/` on the VPS: the header, footer and footer text, plus seven
 button templates recoloured from the stock ones. Those ten live only on the server.
 
-This folder holds the override added for Vaultwarden 1.38.0:
+This folder holds the overrides for the stock emails that still said "Vaultwarden" (checked against 1.38.0):
 
 | File | Email |
 |---|---|
 | `sends_otp.hbs`, `sends_otp.html.hbs` | Verification code for a **Send** that only named email addresses may open |
+| `twofactor_email.hbs`, `.html.hbs` | Sign-in code when two-step login by email is on |
+| `protected_action.hbs`, `.html.hbs` | Code that confirms a protected action in the account |
+| `invite_accepted.hbs`, `.html.hbs` | Tells the inviter that someone accepted an organization invite |
+| `invite_confirmed.hbs`, `.html.hbs` | Tells the person they were confirmed in the organization |
+| `smtp_test.hbs`, `.html.hbs` | Test email sent from the admin page |
 
-They are the stock 1.38.0 files with the product name changed to "Edge IT Vault". The header and footer come from the
-branded overrides already on the server.
+They are the stock 1.38.0 files with the product name changed to "Edge IT Vault" (and small wording to fit). The header and
+footer come from the branded overrides already on the server.
 
 ## Put it live (Build and Deploy, on the vault VPS as root)
 
-Copy `apply-sends-otp-email.sh` and both `.hbs` files into one folder, then:
+There are two scripts: `apply-sends-otp-email.sh` (the two `sends_otp` files) and `apply-stock-emails.sh` (the other
+ten). They do not depend on each other. Copy the script and its `.hbs` files into one folder, then (shown for the
+second script; the first takes the same options):
 
-    bash apply-sends-otp-email.sh            # dry run
-    bash apply-sends-otp-email.sh --apply    # copies the files, restarts the vault, rolls back if a check fails
-    bash apply-sends-otp-email.sh --undo     # removes the two files and restarts
+    bash apply-stock-emails.sh            # dry run
+    bash apply-stock-emails.sh --apply    # copies the files, restarts the vault, rolls back if a check fails
+    bash apply-stock-emails.sh --undo     # removes its files and restarts
 
-Restarting the vault takes a few seconds. After a Vaultwarden upgrade, compare both files with the new stock ones.
+Restarting the vault takes a few seconds. After a Vaultwarden upgrade, compare these files with the new stock ones.
