@@ -125,7 +125,8 @@ Partner Center: https://partner.microsoft.com/dashboard/microsoftedge/overview
    credentials himself), plus: "Open source under GPL-3.0, source at https://github.com/Edge-IT-KY/edge-vault-extension."
 6. Edge assigns its own extension ID after upload. Add it to the deploy scripts' Edge parameters.
 7. Automatic updates after that first version: Partner Center > Publish API > Create API credentials, run
-   `tools/Set-EdgeSecrets.ps1` (sets the EDGE_CLIENT_ID and EDGE_API_KEY secrets), and put the Product ID (Extension
+   `tools/Set-EdgeSecrets.ps1` (sets the EDGE_CLIENT_ID and EDGE_API_KEY secrets in the GitHub environment
+   `edge-store`, limited to `main`; run the publish workflow from `main`), and put the Product ID (Extension
    overview) in `EDGE_PRODUCT_ID` in `.github/workflows/publish-edge.yml`. From then on every version merged to main
    uploads and is submitted by itself, like Chrome. The API key expires (Partner Center shows the date): make a new
    one and run the script again.
