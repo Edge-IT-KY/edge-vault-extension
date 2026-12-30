@@ -1,10 +1,11 @@
-# Uploads the version on the chosen branch to Microsoft Edge Add-ons and submits it for certification, like
+# Uploads the version on main to Microsoft Edge Add-ons and submits it for certification, like
 # publish-chrome.yml (Jeff, 2026-12-17: "Go" on Edge + Safari). Run by the once-a-day release or by hand: Actions >
 # Publish to Edge Add-ons > Run workflow (tick "dry run" to only check). Microsoft reviews each version; it goes live once approved.
 #
 # One-time setup (Jeff): the FIRST version is submitted by hand in Partner Center (the API can only update an existing
 # extension). Then Partner Center > Microsoft Edge > Publish API > Create API credentials, and run
-# tools/Set-EdgeSecrets.ps1 to store EDGE_CLIENT_ID and EDGE_API_KEY as repo secrets (they expire; make new ones then).
+# tools/Set-EdgeSecrets.ps1 to store EDGE_CLIENT_ID and EDGE_API_KEY as secrets in the GitHub environment
+# "edge-store", limited to main (they expire; make new ones then). Run this workflow from main.
 # EDGE_PRODUCT_ID below comes from Partner Center > the extension > Extension overview. Until all three are set, this
 # workflow only warns and skips. Logic and tests: tools/edge-publish.mjs, tools/edge-publish.test.mjs.
 name: Publish to Edge Add-ons
@@ -33,6 +34,9 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    environment:
+      name: edge-store # holds EDGE_CLIENT_ID and EDGE_API_KEY; main only
+      deployment: false
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

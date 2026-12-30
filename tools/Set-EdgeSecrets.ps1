@@ -14,7 +14,8 @@
 
   What it does:
     - Asks for the Client ID and the API key. Typing shows one * per character.
-    - Sets EDGE_CLIENT_ID and EDGE_API_KEY on Edge-IT-KY/edge-vault-extension through the GitHub CLI.
+    - Sets EDGE_CLIENT_ID and EDGE_API_KEY in the GitHub environment "edge-store" on Edge-IT-KY/edge-vault-extension
+      through the GitHub CLI. Create that environment first (Settings > Environments), limited to the main branch.
       Values go to gh on stdin, never on the command line, and are not printed.
 
   Afterwards: save both in the Edge IT vault as "Microsoft Edge Add-ons API (Edge IT Vault)" with the expiry date
@@ -45,7 +46,7 @@ function Read-Masked([string]$Prompt) {
 }
 
 function Set-Secret([string]$Name, [string]$Value) {
-    $Value | gh secret set $Name --repo $Repo
+    $Value | gh secret set $Name --env edge-store --repo $Repo
     if ($LASTEXITCODE -ne 0) { throw "gh could not set $Name" }
     Write-Host "  set $Name"
 }
