@@ -6,6 +6,11 @@ Versions are Year.Month.Revision (e.g. 2026.12.1, then 2026.12.2; the revision r
 zeros). Run `node tools/set-version.mjs` with no argument to set the next version in `package.json`,
 `apps/browser/package.json`, both manifests and `package-lock.json`, then add an entry at the top of this file.
 
+## Documents only (2026-12-31, change email invite)
+
+- `docs/admin/email-templates`: the "Your Email Change" email to an invited address says "Edge IT Vault" in both parts.
+  Not live until `apply-change-email-invited.sh` is run on the vault server. No extension change.
+
 ## Documents only (2026-12-30, other stock emails)
 
 - `docs/admin/email-templates`: Edge IT Vault versions of the email sign-in code, protected-action code, invite

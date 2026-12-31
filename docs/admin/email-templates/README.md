@@ -29,3 +29,10 @@ second script; the first takes the same options):
     bash apply-stock-emails.sh --undo     # removes its files and restarts
 
 Restarting the vault takes a few seconds. After a Vaultwarden upgrade, compare these files with the new stock ones.
+
+## The "change email" invite
+
+The HTML part of `change_email_invited` is one of the recoloured templates on the server and still said "Vaultwarden";
+its plain-text part had no override. `apply-change-email-invited.sh` renames that sentence in the server's HTML file
+(a copy goes to `/opt/vaultwarden/backups/`) and adds `change_email_invited.hbs`. Copy both files into one folder and
+run it like the others: dry run, `--apply`, `--undo`.
